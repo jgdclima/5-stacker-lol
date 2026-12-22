@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22 16:17:00",
+  "generated_at": "2026-12-22 17:14:01",
   "github_repo": "jgdclima/5-stacker-lol",
   "rating_formulas": {
     "role_weights": {
@@ -5468,7 +5468,7 @@
           "tag": "2v8 Bot Kingdom",
           "avg_duo_rating": 81.2,
           "coordination_score": 87.3,
-          "favorite_combo": "Varus + Rakan",
+          "favorite_combo": "Ashe + Nautilus",
           "adc": "Leo",
           "support": "Sarah"
         }
