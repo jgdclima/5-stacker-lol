@@ -334,7 +334,7 @@
           <div class="hex-card" style="background: rgba(6, 13, 24, 0.65);">
             <div style="color: var(--cyan-bright); font-weight: 700; font-size: 0.88rem;">🔥 Pillar 2: Damage &amp; Carry Output</div>
             <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.3rem;">
-              60% Damage Per Minute (benchmarked against kit archetype: <code>780</code> Marksman, <code>760</code> Mage, <code>680</code> Assassin, <code>650</code> Splitpusher, <code>620</code> Bruiser, <code>440</code> Tank, <code>300</code> Catcher, <code>240</code> Enchanter) + 40% Team Damage Share (target <code>24%</code> carries).
+              60% Damage Per Minute (benchmarked against official LoL Wiki subclass: <code>800</code> Artillery, <code>780</code> Marksman/Battlemage, <code>740</code> Burst, <code>680</code> Assassin/Skirmisher, <code>620</code> Juggernaut, <code>600</code> Diver/Specialist, <code>420</code> Vanguard, <code>320</code> Warden/Catcher, <code>240</code> Enchanter; 60/40 blended for hybrids) + 40% Team Damage Share (target <code>24%</code> carries).
             </p>
           </div>
           <div class="hex-card" style="background: rgba(6, 13, 24, 0.65);">
@@ -378,16 +378,35 @@
                 <option value="Bot" selected>Bot (ADC)</option>
                 <option value="Support">Support</option>
               </select>
-              <span class="filter-label">Select Kit Archetype:</span>
+              <span class="filter-label">Select Official Subclass:</span>
               <select id="sim-arch" class="hex-select" onchange="updateWeightSimulator()">
-                <option value="marksman" selected>Marksman</option>
-                <option value="mage">Mage</option>
-                <option value="assassin">Assassin</option>
-                <option value="splitpusher">Splitpusher</option>
-                <option value="bruiser">Bruiser</option>
-                <option value="tank">Tank</option>
-                <option value="enchanter">Enchanter</option>
-                <option value="catcher">Catcher / Engage</option>
+                <optgroup label="Marksman">
+                  <option value="marksman" selected>Marksman</option>
+                </optgroup>
+                <optgroup label="Controller">
+                  <option value="enchanter">Enchanter</option>
+                  <option value="catcher">Catcher</option>
+                </optgroup>
+                <optgroup label="Fighter">
+                  <option value="juggernaut">Juggernaut</option>
+                  <option value="diver">Diver</option>
+                </optgroup>
+                <optgroup label="Mage">
+                  <option value="burst">Burst Mage</option>
+                  <option value="battlemage">Battlemage</option>
+                  <option value="artillery">Artillery Mage</option>
+                </optgroup>
+                <optgroup label="Slayer">
+                  <option value="assassin">Assassin</option>
+                  <option value="skirmisher">Skirmisher</option>
+                </optgroup>
+                <optgroup label="Tank">
+                  <option value="vanguard">Vanguard</option>
+                  <option value="warden">Warden</option>
+                </optgroup>
+                <optgroup label="Specialist">
+                  <option value="specialist">Specialist</option>
+                </optgroup>
               </select>
             </div>
           </div>

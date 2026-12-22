@@ -86,12 +86,28 @@ export function renderTrendsCharts(champList, filteredMatches) {
     });
   }
 
-  // Chart 3: Kit Archetype Breakdown
+  // Chart 3: Official LoL Wiki Subclass Breakdown
   const archCounts = {};
   list.forEach(c => {
     archCounts[c.archetype] = (archCounts[c.archetype] || 0) + c.picks;
   });
   const archKeys = Object.keys(archCounts);
+  const SUBCLASS_COLORS = {
+    marksman: '#c8aa6e',
+    enchanter: '#2ecc71',
+    catcher: '#14b8a6',
+    juggernaut: '#f59e0b',
+    diver: '#f97316',
+    burst: '#8b5cf6',
+    battlemage: '#6366f1',
+    artillery: '#3b82f6',
+    assassin: '#ef4444',
+    skirmisher: '#ec4899',
+    vanguard: '#0ac8b9',
+    warden: '#38bdf8',
+    specialist: '#94a3b8',
+  };
+  const fallbackPalette = ['#c8aa6e', '#0ac8b9', '#3b82f6', '#2ecc71', '#9b59b6', '#f59e0b', '#ec4899', '#64748b'];
   const ctx3 = document.getElementById('chart-archetypes');
   if (ctx3) {
     trendChartInstances.c3 = new Chart(ctx3, {
@@ -100,7 +116,7 @@ export function renderTrendsCharts(champList, filteredMatches) {
         labels: archKeys.map(k => k.toUpperCase()),
         datasets: [{
           data: archKeys.map(k => archCounts[k]),
-          backgroundColor: ['#c8aa6e', '#0ac8b9', '#3b82f6', '#2ecc71', '#9b59b6', '#f59e0b', '#ec4899', '#64748b'],
+          backgroundColor: archKeys.map((k, i) => SUBCLASS_COLORS[k] || fallbackPalette[i % fallbackPalette.length]),
           borderColor: '#091428',
           borderWidth: 2
         }]

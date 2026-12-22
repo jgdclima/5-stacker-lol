@@ -1017,7 +1017,7 @@ export function getFilteredChampionStats(data, filters, champSort) {
         map[key] = {
           champion: c,
           role,
-          archetype: p.archetype || 'bruiser',
+          archetype: p.archetype || 'diver',
           picks: 0, wins: 0, losses: 0,
           kills: 0, deaths: 0, assists: 0,
           damage: 0, cs: 0, dur: 0, ratingSum: 0,

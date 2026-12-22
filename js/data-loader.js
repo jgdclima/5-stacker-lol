@@ -33,7 +33,7 @@ function splitLegacyChampionSummaries(dataset, squadNames = null) {
     Object.entries(m.lineup || {}).forEach(([role, p]) => {
       if (!isSquadLineupEntry(p, squadNames) || !p.champion) return;
       const champ = p.champion;
-      const arch = p.archetype || 'bruiser';
+      const arch = p.archetype || 'diver';
       const kills = p.kills || 0;
       const deaths = p.deaths || 0;
       const assists = p.assists || 0;
