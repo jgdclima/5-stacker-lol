@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22 17:14:31",
+  "generated_at": "2026-12-22 17:16:49",
   "github_repo": "jgdclima/5-stacker-lol",
   "has_live_matches": true,
   "rating_formulas": {
@@ -209,7 +209,7 @@
             "result": "WIN",
             "is_remake": false,
             "mode": "Normal Draft",
-            "mvp": "Aditya"
+            "mvp": "Joao/Brazil"
           },
           {
             "match_id": "NA1_5703423257",
@@ -2841,7 +2841,7 @@
         "result": "WIN",
         "is_remake": false,
         "duration_min": 37.1,
-        "mvp": "Aditya",
+        "mvp": "Joao/Brazil",
         "squad_players": [
           "Aditya",
           "Ryan",
@@ -142194,9 +142194,64 @@
             "max_cs_advantage": 0.0,
             "max_level_lead": 0,
             "rating": 15.0,
-            "grade": "C",
+            "grade": "F",
             "archetype": "bruiser",
-            "highlight": "Bruiser Specialist"
+            "highlight": "Bruiser Specialist",
+            "short_tip": "↑ DPM (6 vs 620)",
+            "coaching": {
+              "death_penalty": 0.0,
+              "deaths_per_10m": 0.0,
+              "outcome_adj": -1.5,
+              "pillar_impacts": [
+                {
+                  "pillar": "damage",
+                  "label": "Damage Output",
+                  "score": 14.3,
+                  "weight_pct": 40.9,
+                  "impact_vs_avg": -20.7
+                },
+                {
+                  "pillar": "combat",
+                  "label": "Combat & KDA",
+                  "score": 22.0,
+                  "weight_pct": 44.7,
+                  "impact_vs_avg": -19.2
+                },
+                {
+                  "pillar": "macro_vision",
+                  "label": "CS, Vision & Macro",
+                  "score": 0.0,
+                  "weight_pct": 14.4,
+                  "impact_vs_avg": -9.4
+                }
+              ],
+              "levers": [
+                {
+                  "key": "low_dpm",
+                  "category": "Damage Output",
+                  "title": "Increase Damage Share",
+                  "observed": "6 DPM",
+                  "target": "620 DPM (bruiser)",
+                  "est_rating_gain": 9.5,
+                  "severity": "high",
+                  "detail": "Dealt 6 DPM vs. 620 bruiser target — look for safer poke/uptime in skirmishes.",
+                  "short_cue": "↑ DPM (6 vs 620)"
+                },
+                {
+                  "key": "low_vision",
+                  "category": "Vision Control",
+                  "title": "Boost Vision Score",
+                  "observed": "0.00 vis/m",
+                  "target": "0.75 vis/m (Top)",
+                  "est_rating_gain": 3.2,
+                  "severity": "high",
+                  "detail": "Vision score 0.00/min vs. 0.75/min Top target — drop wards before objective setups.",
+                  "short_cue": "↑ Vision (0.00 vs 0.75/m)"
+                }
+              ],
+              "short_tip": "↑ DPM (6 vs 620)",
+              "has_timeline": false
+            }
           },
           "Jungle": {
             "player": "Aditya",
@@ -142237,9 +142292,41 @@
             "max_cs_advantage": 0.0,
             "max_level_lead": 0,
             "rating": 15.0,
-            "grade": "C",
+            "grade": "F",
             "archetype": "bruiser",
-            "highlight": "Bruiser Specialist"
+            "highlight": "Bruiser Specialist",
+            "short_tip": "✓ Clean game — Bruiser Specialist",
+            "coaching": {
+              "death_penalty": 0.0,
+              "deaths_per_10m": 0.0,
+              "outcome_adj": -1.5,
+              "pillar_impacts": [
+                {
+                  "pillar": "damage",
+                  "label": "Damage Output",
+                  "score": 0.0,
+                  "weight_pct": 36.1,
+                  "impact_vs_avg": -23.4
+                },
+                {
+                  "pillar": "combat",
+                  "label": "Combat & KDA",
+                  "score": 22.0,
+                  "weight_pct": 46.7,
+                  "impact_vs_avg": -20.1
+                },
+                {
+                  "pillar": "macro_vision",
+                  "label": "CS, Vision & Macro",
+                  "score": 0.0,
+                  "weight_pct": 17.3,
+                  "impact_vs_avg": -11.2
+                }
+              ],
+              "levers": [],
+              "short_tip": "✓ Clean game — Bruiser Specialist",
+              "has_timeline": false
+            }
           },
           "Mid": {
             "player": "f8jole#6969",
@@ -142280,9 +142367,71 @@
             "max_cs_advantage": 0.0,
             "max_level_lead": 0,
             "rating": 26.9,
-            "grade": "C",
+            "grade": "F",
             "archetype": "mage",
-            "highlight": "Mage Specialist"
+            "highlight": "Mage Specialist",
+            "short_tip": "↑ DPM (49 vs 760)",
+            "coaching": {
+              "death_penalty": 0.0,
+              "deaths_per_10m": 0.0,
+              "outcome_adj": -1.5,
+              "pillar_impacts": [
+                {
+                  "pillar": "combat",
+                  "label": "Combat & KDA",
+                  "score": 22.0,
+                  "weight_pct": 33.0,
+                  "impact_vs_avg": -14.2
+                },
+                {
+                  "pillar": "macro_vision",
+                  "label": "CS, Vision & Macro",
+                  "score": 0.7,
+                  "weight_pct": 15.8,
+                  "impact_vs_avg": -10.2
+                },
+                {
+                  "pillar": "damage",
+                  "label": "Damage Output",
+                  "score": 43.0,
+                  "weight_pct": 44.5,
+                  "impact_vs_avg": -9.8
+                },
+                {
+                  "pillar": "frontline",
+                  "label": "Frontline & Survivability",
+                  "score": 27.8,
+                  "weight_pct": 6.7,
+                  "impact_vs_avg": -2.5
+                }
+              ],
+              "levers": [
+                {
+                  "key": "low_dpm",
+                  "category": "Damage Output",
+                  "title": "Increase Damage Share",
+                  "observed": "49 DPM",
+                  "target": "760 DPM (mage)",
+                  "est_rating_gain": 9.5,
+                  "severity": "high",
+                  "detail": "Dealt 49 DPM vs. 760 mage target — look for safer poke/uptime in skirmishes.",
+                  "short_cue": "↑ DPM (49 vs 760)"
+                },
+                {
+                  "key": "low_cspm",
+                  "category": "Economy & Farming",
+                  "title": "Raise CS/min",
+                  "observed": "0.1 CS/m",
+                  "target": "7.0 CS/m (Mid)",
+                  "est_rating_gain": 3.7,
+                  "severity": "high",
+                  "detail": "Farmed 0.1 CS/min vs. 7.0 Mid benchmark — catch side waves between fights.",
+                  "short_cue": "↑ CS/m (0.1 vs 7.0)"
+                }
+              ],
+              "short_tip": "↑ DPM (49 vs 760)",
+              "has_timeline": false
+            }
           },
           "Bot": {
             "player": "enkryptos",
@@ -142323,9 +142472,41 @@
             "max_cs_advantage": 0.0,
             "max_level_lead": 0,
             "rating": 15.0,
-            "grade": "C",
+            "grade": "F",
             "archetype": "marksman",
-            "highlight": "Marksman Specialist"
+            "highlight": "Marksman Specialist",
+            "short_tip": "✓ Clean game — Marksman Specialist",
+            "coaching": {
+              "death_penalty": 0.0,
+              "deaths_per_10m": 0.0,
+              "outcome_adj": -1.5,
+              "pillar_impacts": [
+                {
+                  "pillar": "damage",
+                  "label": "Damage Output",
+                  "score": 0.0,
+                  "weight_pct": 47.4,
+                  "impact_vs_avg": -30.8
+                },
+                {
+                  "pillar": "combat",
+                  "label": "Combat & KDA",
+                  "score": 22.0,
+                  "weight_pct": 33.4,
+                  "impact_vs_avg": -14.4
+                },
+                {
+                  "pillar": "macro_vision",
+                  "label": "CS, Vision & Macro",
+                  "score": 0.0,
+                  "weight_pct": 19.1,
+                  "impact_vs_avg": -12.4
+                }
+              ],
+              "levers": [],
+              "short_tip": "✓ Clean game — Marksman Specialist",
+              "has_timeline": false
+            }
           },
           "Support": {
             "player": "ChubbyChaser#MMMM",
@@ -142366,9 +142547,67 @@
             "max_cs_advantage": 0.0,
             "max_level_lead": 0,
             "rating": 15.0,
-            "grade": "C",
+            "grade": "F",
             "archetype": "tank",
-            "highlight": "Tank Specialist"
+            "highlight": "Tank Specialist",
+            "short_tip": "↑ Vision (0.00 vs 2.10/m)",
+            "coaching": {
+              "death_penalty": 0.0,
+              "deaths_per_10m": 0.0,
+              "outcome_adj": -1.5,
+              "pillar_impacts": [
+                {
+                  "pillar": "utility",
+                  "label": "Utility & Setup",
+                  "score": 0.0,
+                  "weight_pct": 26.3,
+                  "impact_vs_avg": -17.1
+                },
+                {
+                  "pillar": "macro_vision",
+                  "label": "CS, Vision & Macro",
+                  "score": 0.0,
+                  "weight_pct": 18.8,
+                  "impact_vs_avg": -12.2
+                },
+                {
+                  "pillar": "frontline",
+                  "label": "Frontline & Survivability",
+                  "score": 23.8,
+                  "weight_pct": 23.5,
+                  "impact_vs_avg": -9.7
+                },
+                {
+                  "pillar": "combat",
+                  "label": "Combat & KDA",
+                  "score": 22.0,
+                  "weight_pct": 21.4,
+                  "impact_vs_avg": -9.2
+                },
+                {
+                  "pillar": "damage",
+                  "label": "Damage Output",
+                  "score": 41.5,
+                  "weight_pct": 10.0,
+                  "impact_vs_avg": -2.3
+                }
+              ],
+              "levers": [
+                {
+                  "key": "low_vision",
+                  "category": "Vision Control",
+                  "title": "Boost Vision Score",
+                  "observed": "0.00 vis/m",
+                  "target": "2.10 vis/m (Support)",
+                  "est_rating_gain": 4.1,
+                  "severity": "high",
+                  "detail": "Vision score 0.00/min vs. 2.10/min Support target — drop wards before objective setups.",
+                  "short_cue": "↑ Vision (0.00 vs 2.10/m)"
+                }
+              ],
+              "short_tip": "↑ Vision (0.00 vs 2.10/m)",
+              "has_timeline": false
+            }
           }
         },
         "mvp_rating": 15.0,
@@ -144320,7 +144559,7 @@
         "accounts": [
           {
             "riot_id": "Froatsy#BGS",
-            "linked_at": "2026-12-22T17:14:30.764438"
+            "linked_at": "2026-12-22T17:16:49.258784"
           }
         ],
         "games": 22,
@@ -145028,7 +145267,7 @@
         "accounts": [
           {
             "riot_id": "Dominital#NA1",
-            "linked_at": "2026-12-22T17:14:30.764426"
+            "linked_at": "2026-12-22T17:16:49.258773"
           }
         ],
         "games": 82,
@@ -146858,7 +147097,7 @@
         "kda": 2.11,
         "avg_rating": 72.2,
         "grade": "A",
-        "mvps": 54,
+        "mvps": 55,
         "main_role": "Top",
         "kills": 1051,
         "deaths": 1168,
@@ -146901,7 +147140,7 @@
             "grade": "S+",
             "highlight": "Splitpush Titan",
             "short_tip": "↑ Pre-obj discipline (3 deaths)",
-            "is_mvp": false
+            "is_mvp": true
           },
           {
             "match_id": "NA1_5703373861",
@@ -151123,7 +151362,7 @@
         "accounts": [
           {
             "riot_id": "Cotterly#02020",
-            "linked_at": "2026-12-22T17:14:30.764406"
+            "linked_at": "2026-12-22T17:16:49.258751"
           }
         ],
         "games": 121,
@@ -153413,7 +153652,7 @@
         "accounts": [
           {
             "riot_id": "Mycroft Holmes#NA1",
-            "linked_at": "2026-12-22T17:14:30.764394"
+            "linked_at": "2026-12-22T17:16:49.258739"
           }
         ],
         "games": 110,
@@ -155694,7 +155933,7 @@
         "accounts": [
           {
             "riot_id": "Lexyg33#8183",
-            "linked_at": "2026-12-22T17:14:30.764448"
+            "linked_at": "2026-12-22T17:16:49.258794"
           }
         ],
         "games": 14,
@@ -156165,7 +156404,7 @@
         "accounts": [
           {
             "riot_id": "Ace112358#NA1",
-            "linked_at": "2026-12-22T17:14:30.764374"
+            "linked_at": "2026-12-22T17:16:49.258720"
           }
         ],
         "games": 90,
@@ -156175,7 +156414,7 @@
         "kda": 1.89,
         "avg_rating": 69.7,
         "grade": "A",
-        "mvps": 18,
+        "mvps": 17,
         "main_role": "Top",
         "kills": 501,
         "deaths": 547,
@@ -156217,7 +156456,7 @@
             "grade": "S+",
             "highlight": "Splitpush Titan",
             "short_tip": "✓ Clean game — Splitpush Titan",
-            "is_mvp": true
+            "is_mvp": false
           },
           {
             "match_id": "NA1_5700929155",
@@ -158290,7 +158529,7 @@
         "accounts": [
           {
             "riot_id": "enkryptos#NA1",
-            "linked_at": "2026-12-22T17:14:30.764416"
+            "linked_at": "2026-12-22T17:16:49.258762"
           }
         ],
         "games": 115,
@@ -161051,7 +161290,7 @@
           "tag": "2v8 Bot Kingdom",
           "avg_duo_rating": 77.5,
           "coordination_score": 76.8,
-          "favorite_combo": "Smolder + Lux",
+          "favorite_combo": "Jhin + Lux",
           "adc": "Joao/Brazil",
           "support": "enkryptos"
         },
@@ -161087,7 +161326,7 @@
           "tag": "2v8 Bot Kingdom",
           "avg_duo_rating": 84.9,
           "coordination_score": 88.4,
-          "favorite_combo": "Ezreal + Senna",
+          "favorite_combo": "Ziggs + Poppy",
           "adc": "(Ry) Zor raak",
           "support": "Joao/Brazil"
         },
@@ -161123,7 +161362,7 @@
           "tag": "2v8 Bot Kingdom",
           "avg_duo_rating": 80.2,
           "coordination_score": 86.3,
-          "favorite_combo": "Kaisa + Janna",
+          "favorite_combo": "Ashe + Zyra",
           "adc": "enkryptos",
           "support": "T-Rexa"
         },
@@ -161267,7 +161506,7 @@
           "tag": "Objective Anchors",
           "avg_duo_rating": 76.2,
           "coordination_score": 80.1,
-          "favorite_combo": "Ziggs + Thresh",
+          "favorite_combo": "Nilah + Thresh",
           "adc": "Joao/Brazil",
           "support": "Julian"
         },
@@ -161321,7 +161560,7 @@
           "tag": "Developing Chemistry",
           "avg_duo_rating": 67.5,
           "coordination_score": 72.6,
-          "favorite_combo": "Leblanc + Zoe",
+          "favorite_combo": "Tristana + Nautilus",
           "adc": "Julian",
           "support": "Joao/Brazil"
         },
@@ -161393,7 +161632,7 @@
           "tag": "2v8 Bot Kingdom",
           "avg_duo_rating": 83.7,
           "coordination_score": 80.8,
-          "favorite_combo": "Yunara + Alistar",
+          "favorite_combo": "Jinx + Soraka",
           "adc": "Aditya",
           "support": "(Ry) Zor raak"
         },
@@ -161609,7 +161848,7 @@
           "tag": "Map Terror 2v2",
           "avg_duo_rating": 77.8,
           "coordination_score": 82.3,
-          "favorite_combo": "Lux + Sejuani"
+          "favorite_combo": "Orianna + Sejuani"
         },
         {
           "pair": "Joao/Brazil (MID) & enkryptos (JNG)",
@@ -161625,7 +161864,7 @@
           "tag": "Map Terror 2v2",
           "avg_duo_rating": 81.5,
           "coordination_score": 88.2,
-          "favorite_combo": "AurelionSol + Shyvana"
+          "favorite_combo": "Sylas + JarvanIV"
         },
         {
           "pair": "neetarius (MID) & Julian (JNG)",
@@ -161673,7 +161912,7 @@
           "tag": "Objective Anchors",
           "avg_duo_rating": 70.8,
           "coordination_score": 77.9,
-          "favorite_combo": "AurelionSol + XinZhao"
+          "favorite_combo": "Lux + Shyvana"
         },
         {
           "pair": "neetarius (MID) & enkryptos (JNG)",
@@ -161705,7 +161944,7 @@
           "tag": "Objective Anchors",
           "avg_duo_rating": 70.9,
           "coordination_score": 80.6,
-          "favorite_combo": "Leblanc + Amumu"
+          "favorite_combo": "Leblanc + Mordekaiser"
         },
         {
           "pair": "Froatsy (MID) & Ryan (JNG)",
@@ -161721,7 +161960,7 @@
           "tag": "High-Impact Duo",
           "avg_duo_rating": 69.6,
           "coordination_score": 73.3,
-          "favorite_combo": "Sion + Taliyah"
+          "favorite_combo": "Sion + Vi"
         },
         {
           "pair": "Joao/Brazil (MID) & Ryan (JNG)",
@@ -161737,7 +161976,7 @@
           "tag": "Developing Chemistry",
           "avg_duo_rating": 66.4,
           "coordination_score": 71.6,
-          "favorite_combo": "Cassiopeia + Taliyah"
+          "favorite_combo": "Galio + Ivern"
         },
         {
           "pair": "enkryptos (MID) & Ryan (JNG)",
@@ -161865,7 +162104,7 @@
           "tag": "Objective Anchors",
           "avg_duo_rating": 66.7,
           "coordination_score": 78.4,
-          "favorite_combo": "Lissandra + Locke"
+          "favorite_combo": "Locke + Belveth"
         },
         {
           "pair": "Aditya (MID) & enkryptos (JNG)",
@@ -162011,7 +162250,7 @@
           "tag": "Topside Raidbosses",
           "avg_duo_rating": 78.1,
           "coordination_score": 78.6,
-          "favorite_combo": "Zaahen + Ivern"
+          "favorite_combo": "Volibear + MonkeyKing"
         },
         {
           "pair": "Joao/Brazil (TOP) & Julian (JNG)",
@@ -162027,7 +162266,7 @@
           "tag": "Topside Raidbosses",
           "avg_duo_rating": 84.8,
           "coordination_score": 89.9,
-          "favorite_combo": "Darius + JarvanIV"
+          "favorite_combo": "Malphite + JarvanIV"
         },
         {
           "pair": "Julian (TOP) & enkryptos (JNG)",
@@ -162091,7 +162330,7 @@
           "tag": "Objective Anchors",
           "avg_duo_rating": 75.5,
           "coordination_score": 78.6,
-          "favorite_combo": "Yorick + Sejuani"
+          "favorite_combo": "Camille + MonkeyKing"
         },
         {
           "pair": "Aditya (TOP) & Aurelion Swole (JNG)",
@@ -162107,7 +162346,7 @@
           "tag": "Objective Anchors",
           "avg_duo_rating": 81.7,
           "coordination_score": 80.9,
-          "favorite_combo": "Jax + Lillia"
+          "favorite_combo": "Irelia + Taric"
         },
         {
           "pair": "(Ry) Zor raak (TOP) & Ryan (JNG)",
@@ -162123,7 +162362,7 @@
           "tag": "High-Impact Duo",
           "avg_duo_rating": 72.4,
           "coordination_score": 68.7,
-          "favorite_combo": "Renekton + Taliyah"
+          "favorite_combo": "Ornn + Taliyah"
         },
         {
           "pair": "Julian (TOP) & Ryan (JNG)",
@@ -162155,7 +162394,7 @@
           "tag": "Developing Chemistry",
           "avg_duo_rating": 66.6,
           "coordination_score": 71.2,
-          "favorite_combo": "Ambessa + Trundle"
+          "favorite_combo": "DrMundo + MonkeyKing"
         },
         {
           "pair": "Joao/Brazil (TOP) & enkryptos (JNG)",
@@ -162171,7 +162410,7 @@
           "tag": "Objective Anchors",
           "avg_duo_rating": 64.0,
           "coordination_score": 80.2,
-          "favorite_combo": "Briar + Diana"
+          "favorite_combo": "Gwen + Shyvana"
         },
         {
           "pair": "Aurelion Swole (TOP) & Ryan (JNG)",
@@ -162187,7 +162426,7 @@
           "tag": "Objective Anchors",
           "avg_duo_rating": 75.9,
           "coordination_score": 74.8,
-          "favorite_combo": "Ornn + Ivern"
+          "favorite_combo": "Ornn + MonkeyKing"
         },
         {
           "pair": "Froatsy (TOP) & Ryan (JNG)",
@@ -162203,7 +162442,7 @@
           "tag": "Developing Chemistry",
           "avg_duo_rating": 63.1,
           "coordination_score": 60.8,
-          "favorite_combo": "Sion + JarvanIV"
+          "favorite_combo": "TahmKench + JarvanIV"
         },
         {
           "pair": "enkryptos (TOP) & Joao/Brazil (JNG)",
@@ -162235,7 +162474,7 @@
           "tag": "Objective Anchors",
           "avg_duo_rating": 55.3,
           "coordination_score": 79.4,
-          "favorite_combo": "Varus + Trundle"
+          "favorite_combo": "DrMundo + LeeSin"
         },
         {
           "pair": "enkryptos (TOP) & Froatsy (JNG)",
@@ -162427,7 +162666,7 @@
           "tag": "Objective Anchors",
           "avg_duo_rating": 70.0,
           "coordination_score": 80.0,
-          "favorite_combo": "Shen + Sion"
+          "favorite_combo": "Singed + Sion"
         },
         {
           "pair": "(Ry) Zor raak (TOP) & enkryptos (JNG)",
@@ -162541,7 +162780,7 @@
           "tag": "Objective Anchors",
           "avg_duo_rating": 69.9,
           "coordination_score": 80.4,
-          "favorite_combo": "Leona + Taliyah"
+          "favorite_combo": "Blitzcrank + MonkeyKing"
         },
         {
           "pair": "Julian (SUP) & Joao/Brazil (JNG)",
@@ -162557,7 +162796,7 @@
           "tag": "Objective Anchors",
           "avg_duo_rating": 63.8,
           "coordination_score": 79.1,
-          "favorite_combo": "Thresh + XinZhao"
+          "favorite_combo": "Leblanc + Mordekaiser"
         },
         {
           "pair": "T-Rexa (SUP) & enkryptos (JNG)",
@@ -162573,7 +162812,7 @@
           "tag": "Objective Anchors",
           "avg_duo_rating": 62.9,
           "coordination_score": 77.1,
-          "favorite_combo": "Nami + Hecarim"
+          "favorite_combo": "Leona + Warwick"
         },
         {
           "pair": "Joao/Brazil (SUP) & enkryptos (JNG)",
@@ -162685,7 +162924,7 @@
           "tag": "Objective Anchors",
           "avg_duo_rating": 85.9,
           "coordination_score": 94.9,
-          "favorite_combo": "Thresh + Lillia"
+          "favorite_combo": "Morgana + Lillia"
         },
         {
           "pair": "Joao/Brazil (SUP) & Julian (JNG)",
@@ -162701,7 +162940,7 @@
           "tag": "Lethal Core",
           "avg_duo_rating": 71.0,
           "coordination_score": 80.0,
-          "favorite_combo": "Swain + JarvanIV"
+          "favorite_combo": "Soraka + JarvanIV"
         },
         {
           "pair": "enkryptos (SUP) & Julian (JNG)",
@@ -162781,7 +163020,7 @@
           "tag": "Objective Anchors",
           "avg_duo_rating": 73.6,
           "coordination_score": 87.4,
-          "favorite_combo": "Nami + Skarner"
+          "favorite_combo": "Lulu + MonkeyKing"
         },
         {
           "pair": "Aurelion Swole (SUP) & Joao/Brazil (JNG)",
@@ -162829,7 +163068,7 @@
           "tag": "Objective Anchors",
           "avg_duo_rating": 69.5,
           "coordination_score": 83.6,
-          "favorite_combo": "Zyra + Sion"
+          "favorite_combo": "Morgana + Nunu"
         },
         {
           "pair": "Froatsy (SUP) & Ryan (JNG)",
@@ -162845,7 +163084,7 @@
           "tag": "Objective Anchors",
           "avg_duo_rating": 65.9,
           "coordination_score": 78.5,
-          "favorite_combo": "TahmKench + Taliyah"
+          "favorite_combo": "Thresh + Ivern"
         },
         {
           "pair": "T-Rexa (SUP) & Julian (JNG)",
@@ -162877,7 +163116,7 @@
           "tag": "Developing Chemistry",
           "avg_duo_rating": 44.6,
           "coordination_score": 68.5,
-          "favorite_combo": "Nautilus + Shen"
+          "favorite_combo": "Thresh + Diana"
         }
       ]
     },
