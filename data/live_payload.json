@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22 19:26:02",
+  "generated_at": "2026-12-22 19:27:19",
   "github_repo": "jgdclima/5-stacker-lol",
   "has_live_matches": true,
   "rating_formulas": {
@@ -149004,7 +149004,7 @@
         "accounts": [
           {
             "riot_id": "Froatsy#BGS",
-            "linked_at": "2026-12-22T19:26:02.403135"
+            "linked_at": "2026-12-22T19:27:18.645900"
           }
         ],
         "games": 22,
@@ -149712,7 +149712,7 @@
         "accounts": [
           {
             "riot_id": "Dominital#NA1",
-            "linked_at": "2026-12-22T19:26:02.403123"
+            "linked_at": "2026-12-22T19:27:18.645889"
           }
         ],
         "games": 82,
@@ -155807,7 +155807,7 @@
         "accounts": [
           {
             "riot_id": "Lexyg33#8183",
-            "linked_at": "2026-12-22T19:26:02.403145"
+            "linked_at": "2026-12-22T19:27:18.645911"
           }
         ],
         "games": 14,
@@ -156278,7 +156278,7 @@
         "accounts": [
           {
             "riot_id": "Mycroft Holmes#NA1",
-            "linked_at": "2026-12-22T19:26:02.403087"
+            "linked_at": "2026-12-22T19:27:18.645854"
           }
         ],
         "games": 110,
@@ -158559,7 +158559,7 @@
         "accounts": [
           {
             "riot_id": "Cotterly#02020",
-            "linked_at": "2026-12-22T19:26:02.403099"
+            "linked_at": "2026-12-22T19:27:18.645866"
           }
         ],
         "games": 121,
@@ -160849,7 +160849,7 @@
         "accounts": [
           {
             "riot_id": "Ace112358#NA1",
-            "linked_at": "2026-12-22T19:26:02.403064"
+            "linked_at": "2026-12-22T19:27:18.645831"
           }
         ],
         "games": 90,
@@ -162974,7 +162974,7 @@
         "accounts": [
           {
             "riot_id": "enkryptos#NA1",
-            "linked_at": "2026-12-22T19:26:02.403111"
+            "linked_at": "2026-12-22T19:27:18.645878"
           }
         ],
         "games": 115,
@@ -165735,7 +165735,7 @@
           "tag": "2v8 Bot Kingdom",
           "avg_duo_rating": 77.7,
           "coordination_score": 76.8,
-          "favorite_combo": "Smolder + Blitzcrank",
+          "favorite_combo": "Jhin + Lux",
           "adc": "Joao/Brazil",
           "support": "enkryptos"
         },
@@ -165789,7 +165789,7 @@
           "tag": "2v8 Bot Kingdom",
           "avg_duo_rating": 79.8,
           "coordination_score": 89.5,
-          "favorite_combo": "Draven + Nautilus",
+          "favorite_combo": "Jinx + Thresh",
           "adc": "Aurelion Swole",
           "support": "enkryptos"
         },
@@ -165807,7 +165807,7 @@
           "tag": "2v8 Bot Kingdom",
           "avg_duo_rating": 80.3,
           "coordination_score": 86.3,
-          "favorite_combo": "Ashe + Zyra",
+          "favorite_combo": "Kaisa + Janna",
           "adc": "enkryptos",
           "support": "T-Rexa"
         },
@@ -165861,7 +165861,7 @@
           "tag": "Objective Anchors",
           "avg_duo_rating": 74.1,
           "coordination_score": 77.6,
-          "favorite_combo": "Ashe + Thresh",
+          "favorite_combo": "Xayah + Thresh",
           "adc": "enkryptos",
           "support": "Julian"
         },
@@ -165879,7 +165879,7 @@
           "tag": "Objective Anchors",
           "avg_duo_rating": 66.8,
           "coordination_score": 74.7,
-          "favorite_combo": "Kaisa + Zoe",
+          "favorite_combo": "Kaisa + Amumu",
           "adc": "enkryptos",
           "support": "Joao/Brazil"
         },
@@ -165897,7 +165897,7 @@
           "tag": "Objective Anchors",
           "avg_duo_rating": 76.5,
           "coordination_score": 80.3,
-          "favorite_combo": "Xayah + TahmKench",
+          "favorite_combo": "Xayah + Rakan",
           "adc": "enkryptos",
           "support": "Froatsy"
         },
@@ -166005,7 +166005,7 @@
           "tag": "Developing Chemistry",
           "avg_duo_rating": 67.1,
           "coordination_score": 72.6,
-          "favorite_combo": "Tristana + Thresh",
+          "favorite_combo": "Leblanc + Zoe",
           "adc": "Julian",
           "support": "Joao/Brazil"
         },
@@ -166023,7 +166023,7 @@
           "tag": "2v8 Bot Kingdom",
           "avg_duo_rating": 86.8,
           "coordination_score": 86.2,
-          "favorite_combo": "Nilah + Nautilus",
+          "favorite_combo": "Sivir + Seraphine",
           "adc": "enkryptos",
           "support": "(Ry) Zor raak"
         },
@@ -166077,7 +166077,7 @@
           "tag": "2v8 Bot Kingdom",
           "avg_duo_rating": 83.6,
           "coordination_score": 80.8,
-          "favorite_combo": "Yunara + Alistar",
+          "favorite_combo": "Jinx + Soraka",
           "adc": "Aditya",
           "support": "(Ry) Zor raak"
         },
@@ -166277,7 +166277,7 @@
           "tag": "Map Terror 2v2",
           "avg_duo_rating": 83.9,
           "coordination_score": 89.4,
-          "favorite_combo": "Leblanc + Ivern"
+          "favorite_combo": "Leblanc + Sejuani"
         },
         {
           "pair": "Aurelion Swole (MID) & Ryan (JNG)",
@@ -166293,7 +166293,7 @@
           "tag": "Map Terror 2v2",
           "avg_duo_rating": 77.8,
           "coordination_score": 82.3,
-          "favorite_combo": "Lux + Sejuani"
+          "favorite_combo": "Orianna + Taliyah"
         },
         {
           "pair": "Joao/Brazil (MID) & enkryptos (JNG)",
@@ -166309,7 +166309,7 @@
           "tag": "Map Terror 2v2",
           "avg_duo_rating": 81.5,
           "coordination_score": 88.2,
-          "favorite_combo": "AurelionSol + Shyvana"
+          "favorite_combo": "Ezreal + Ekko"
         },
         {
           "pair": "neetarius (MID) & Julian (JNG)",
@@ -166389,7 +166389,7 @@
           "tag": "Objective Anchors",
           "avg_duo_rating": 70.4,
           "coordination_score": 80.6,
-          "favorite_combo": "Leblanc + Amumu"
+          "favorite_combo": "Leblanc + Mordekaiser"
         },
         {
           "pair": "Froatsy (MID) & Ryan (JNG)",
@@ -166405,7 +166405,7 @@
           "tag": "High-Impact Duo",
           "avg_duo_rating": 70.0,
           "coordination_score": 73.3,
-          "favorite_combo": "Sion + Sejuani"
+          "favorite_combo": "Vladimir + Taliyah"
         },
         {
           "pair": "Joao/Brazil (MID) & Ryan (JNG)",
@@ -166421,7 +166421,7 @@
           "tag": "Developing Chemistry",
           "avg_duo_rating": 66.4,
           "coordination_score": 71.6,
-          "favorite_combo": "Cassiopeia + Taliyah"
+          "favorite_combo": "Hwei + MonkeyKing"
         },
         {
           "pair": "enkryptos (MID) & Ryan (JNG)",
@@ -166533,7 +166533,7 @@
           "tag": "Objective Anchors",
           "avg_duo_rating": 81.5,
           "coordination_score": 86.8,
-          "favorite_combo": "TwistedFate + Kindred"
+          "favorite_combo": "Renekton + Lillia"
         },
         {
           "pair": "neetarius (MID) & Joao/Brazil (JNG)",
@@ -166549,7 +166549,7 @@
           "tag": "Objective Anchors",
           "avg_duo_rating": 66.9,
           "coordination_score": 78.4,
-          "favorite_combo": "Locke + Belveth"
+          "favorite_combo": "Lissandra + Locke"
         },
         {
           "pair": "Aditya (MID) & enkryptos (JNG)",
@@ -166677,7 +166677,7 @@
           "tag": "Objective Anchors",
           "avg_duo_rating": 61.9,
           "coordination_score": 74.5,
-          "favorite_combo": "Lux + Diana"
+          "favorite_combo": "Anivia + Sion"
         }
       ],
       "top_jungle": [
@@ -166695,7 +166695,7 @@
           "tag": "Topside Raidbosses",
           "avg_duo_rating": 78.0,
           "coordination_score": 78.6,
-          "favorite_combo": "Zaahen + Ivern"
+          "favorite_combo": "Zaahen + MonkeyKing"
         },
         {
           "pair": "Joao/Brazil (TOP) & Julian (JNG)",
@@ -166711,7 +166711,7 @@
           "tag": "Topside Raidbosses",
           "avg_duo_rating": 85.0,
           "coordination_score": 89.9,
-          "favorite_combo": "Sett + JarvanIV"
+          "favorite_combo": "Darius + JarvanIV"
         },
         {
           "pair": "Julian (TOP) & enkryptos (JNG)",
@@ -166727,7 +166727,7 @@
           "tag": "Topside Raidbosses",
           "avg_duo_rating": 81.4,
           "coordination_score": 85.2,
-          "favorite_combo": "Garen + Ekko"
+          "favorite_combo": "Shen + Ekko"
         },
         {
           "pair": "Aditya (TOP) & Ryan (JNG)",
@@ -166775,7 +166775,7 @@
           "tag": "Objective Anchors",
           "avg_duo_rating": 75.3,
           "coordination_score": 78.6,
-          "favorite_combo": "Camille + MonkeyKing"
+          "favorite_combo": "Yorick + Sejuani"
         },
         {
           "pair": "Aditya (TOP) & Aurelion Swole (JNG)",
@@ -166823,7 +166823,7 @@
           "tag": "High-Impact Duo",
           "avg_duo_rating": 72.1,
           "coordination_score": 68.7,
-          "favorite_combo": "Gwen + MonkeyKing"
+          "favorite_combo": "Olaf + MonkeyKing"
         },
         {
           "pair": "enkryptos (TOP) & Ryan (JNG)",
@@ -166839,7 +166839,7 @@
           "tag": "Developing Chemistry",
           "avg_duo_rating": 66.8,
           "coordination_score": 71.2,
-          "favorite_combo": "DrMundo + MonkeyKing"
+          "favorite_combo": "Ambessa + Trundle"
         },
         {
           "pair": "Joao/Brazil (TOP) & enkryptos (JNG)",
@@ -166855,7 +166855,7 @@
           "tag": "Objective Anchors",
           "avg_duo_rating": 63.5,
           "coordination_score": 80.2,
-          "favorite_combo": "Kled + Hecarim"
+          "favorite_combo": "Renekton + Ekko"
         },
         {
           "pair": "Aurelion Swole (TOP) & Ryan (JNG)",
@@ -166871,7 +166871,7 @@
           "tag": "Objective Anchors",
           "avg_duo_rating": 76.2,
           "coordination_score": 74.8,
-          "favorite_combo": "Ornn + Ivern"
+          "favorite_combo": "Anivia + Skarner"
         },
         {
           "pair": "Froatsy (TOP) & Ryan (JNG)",
@@ -166903,7 +166903,7 @@
           "tag": "Developing Chemistry",
           "avg_duo_rating": 53.0,
           "coordination_score": 66.5,
-          "favorite_combo": "Yone + Amumu"
+          "favorite_combo": "Yone + XinZhao"
         },
         {
           "pair": "enkryptos (TOP) & Julian (JNG)",
@@ -166919,7 +166919,7 @@
           "tag": "Objective Anchors",
           "avg_duo_rating": 55.2,
           "coordination_score": 79.4,
-          "favorite_combo": "Varus + Trundle"
+          "favorite_combo": "Poppy + JarvanIV"
         },
         {
           "pair": "enkryptos (TOP) & Froatsy (JNG)",
@@ -167145,7 +167145,7 @@
           "tag": "Vision & Roam Lords",
           "avg_duo_rating": 85.5,
           "coordination_score": 85.2,
-          "favorite_combo": "Seraphine + Skarner"
+          "favorite_combo": "Nautilus + Diana"
         },
         {
           "pair": "Julian (SUP) & enkryptos (JNG)",
@@ -167225,7 +167225,7 @@
           "tag": "Objective Anchors",
           "avg_duo_rating": 70.0,
           "coordination_score": 80.4,
-          "favorite_combo": "Blitzcrank + MonkeyKing"
+          "favorite_combo": "Leona + Taliyah"
         },
         {
           "pair": "Julian (SUP) & Joao/Brazil (JNG)",
@@ -167257,7 +167257,7 @@
           "tag": "Objective Anchors",
           "avg_duo_rating": 62.8,
           "coordination_score": 77.1,
-          "favorite_combo": "Nami + Hecarim"
+          "favorite_combo": "Lulu + Shyvana"
         },
         {
           "pair": "Joao/Brazil (SUP) & enkryptos (JNG)",
@@ -167385,7 +167385,7 @@
           "tag": "Lethal Core",
           "avg_duo_rating": 71.8,
           "coordination_score": 80.0,
-          "favorite_combo": "Swain + JarvanIV"
+          "favorite_combo": "Soraka + JarvanIV"
         },
         {
           "pair": "enkryptos (SUP) & Julian (JNG)",
@@ -167561,7 +167561,7 @@
           "tag": "Developing Chemistry",
           "avg_duo_rating": 45.2,
           "coordination_score": 68.5,
-          "favorite_combo": "Thresh + Diana"
+          "favorite_combo": "Nautilus + Shen"
         }
       ]
     },
