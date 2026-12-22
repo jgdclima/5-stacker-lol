@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-25 05:36:31",
+  "generated_at": "2026-12-22 16:17:00",
   "github_repo": "jgdclima/5-stacker-lol",
   "rating_formulas": {
     "role_weights": {
@@ -5586,7 +5586,7 @@
           "tag": "Lethal Core",
           "avg_duo_rating": 71.4,
           "coordination_score": 85.3,
-          "favorite_combo": "Malphite + Xin Zhao"
+          "favorite_combo": "Jax + Amumu"
         },
         {
           "pair": "David (TOP) & Alex (JNG)",
@@ -5652,7 +5652,7 @@
           "tag": "Lethal Core",
           "avg_duo_rating": 68.8,
           "coordination_score": 85.9,
-          "favorite_combo": "Nautilus + Amumu"
+          "favorite_combo": "Rakan + Xin Zhao"
         },
         {
           "pair": "Melanie (SUP) & Alex (JNG)",
