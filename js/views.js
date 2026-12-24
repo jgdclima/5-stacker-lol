@@ -1148,7 +1148,16 @@ export function updateFeedbackPreview(rawBundle) {
   const descEl = document.getElementById('fb-desc');
   if (!catEl || !titleEl || !repEl || !descEl) return;
 
-  const repo = rawBundle?.github_repo || 'jgdclima/5-stacker-lol';
+  const repo = (rawBundle?.github_repo || '').trim();
+  const previewEl = document.getElementById('fb-markdown-preview');
+  const submitLink = document.getElementById('fb-submit-link');
+  const viewIssuesLink = document.getElementById('fb-view-issues-link');
+  const faqRepoLink = document.getElementById('faq-repo-link');
+  const faqRepoName = document.getElementById('faq-repo-name');
+  if (!repo) {
+    if (previewEl) previewEl.textContent = 'GitHub feedback repository is not configured for this instance.';
+    return;
+  }
   const cat = catEl.value;
   const rawTitle = titleEl.value.trim() || 'Dashboard / Bot Suggestion';
   const reporter = repEl.value.trim() || 'Web Dashboard User';
@@ -1176,10 +1185,11 @@ export function updateFeedbackPreview(rawBundle) {
     `- **Source**: 5-Stack Coordinator Interactive Web Dashboard`
   ].join('\n');
 
-  document.getElementById('fb-markdown-preview').textContent = `Title: ${fullTitle}\nLabel: ${catMeta.label}\n\n${body}`;
+  if (previewEl) previewEl.textContent = `Title: ${fullTitle}\nLabel: ${catMeta.label}\n\n${body}`;
 
   const issueUrl = `https://github.com/${repo}/issues/new?title=${encodeURIComponent(fullTitle)}&body=${encodeURIComponent(body)}&labels=${encodeURIComponent(catMeta.label)}`;
-  document.getElementById('fb-submit-link').href = issueUrl;
-  document.getElementById('fb-view-issues-link').href = `https://github.com/${repo}/issues`;
-  document.getElementById('faq-repo-link').href = `https://github.com/${repo}/issues`;
+  if (submitLink) submitLink.href = issueUrl;
+  if (viewIssuesLink) viewIssuesLink.href = `https://github.com/${repo}/issues`;
+  if (faqRepoLink) faqRepoLink.href = `https://github.com/${repo}/issues`;
+  if (faqRepoName) faqRepoName.textContent = repo;
 }

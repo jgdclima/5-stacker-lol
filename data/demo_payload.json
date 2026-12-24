@@ -1,6 +1,15 @@
 {
-  "generated_at": "2026-12-22 19:26:40",
-  "github_repo": "jgdclima/5-stacker-lol",
+  "generated_at": "2026-12-24 21:09:54",
+  "github_repo": "",
+  "branding": {
+    "group_name": "5-Stack Squad",
+    "crest": "5S",
+    "roster_role": "LoL Squad",
+    "coordination_channel": "5-stackers",
+    "github_repo": "",
+    "default_mode": "live",
+    "telemetry_endpoint": ""
+  },
   "rating_formulas": {
     "role_weights": {
       "Top": {
@@ -5706,7 +5715,7 @@
           "tag": "2v8 Bot Kingdom",
           "avg_duo_rating": 81.0,
           "coordination_score": 87.3,
-          "favorite_combo": "Ezreal + Thresh",
+          "favorite_combo": "Ashe + Nautilus",
           "adc": "Leo",
           "support": "Sarah"
         }
@@ -5824,7 +5833,7 @@
           "tag": "Lethal Core",
           "avg_duo_rating": 71.7,
           "coordination_score": 85.3,
-          "favorite_combo": "Jax + Amumu"
+          "favorite_combo": "Malphite + Xin Zhao"
         },
         {
           "pair": "David (TOP) & Alex (JNG)",
@@ -5890,7 +5899,7 @@
           "tag": "Lethal Core",
           "avg_duo_rating": 68.8,
           "coordination_score": 85.9,
-          "favorite_combo": "Nautilus + Amumu"
+          "favorite_combo": "Rakan + Xin Zhao"
         },
         {
           "pair": "Melanie (SUP) & Alex (JNG)",

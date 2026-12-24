@@ -152,7 +152,7 @@ function normalizePayload(payload) {
 function emptyLiveDataset() {
   return {
     is_demo: false,
-    group_name: '5 Stackers',
+    group_name: '5-Stack Squad',
     kpis: {
       total_matches: 0,
       wins: 0,
@@ -224,7 +224,8 @@ export async function loadDashboardData() {
 
       return normalizePayload({
         generated_at: livePayload?.generated_at || demoPayload?.generated_at || fallbackBundle.generated_at || '',
-        github_repo: base?.github_repo || fallbackBundle.github_repo || 'jgdclima/5-stacker-lol',
+        github_repo: base?.github_repo ?? fallbackBundle.github_repo ?? '',
+        branding: livePayload?.branding || demoPayload?.branding || fallbackBundle.branding || {},
         has_live_matches: Boolean(hasLiveMatches),
         rating_formulas: demoPayload?.rating_formulas || livePayload?.rating_formulas || fallbackBundle.rating_formulas || {},
         live: liveDataset,

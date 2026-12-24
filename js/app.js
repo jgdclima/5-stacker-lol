@@ -65,8 +65,39 @@ function renderAll() {
   renderTrendsTab(data, filters, champSort, currentTab);
 }
 
+function sendWebBeacon(eventName, details = {}) {
+  const endpoint = (RAW_BUNDLE?.branding?.telemetry_endpoint || '').trim().replace(/\/+$/, '');
+  if (!endpoint || !/^https?:\/\//i.test(endpoint)) return;
+  const payload = JSON.stringify({
+    type: 'web_event',
+    event: eventName,
+    mode: details.mode || datasetMode,
+    tab: details.tab || currentTab
+  });
+  const url = `${endpoint}/ingest`;
+  try {
+    if (navigator.sendBeacon) {
+      const blob = new Blob([payload], { type: 'application/json' });
+      navigator.sendBeacon(url, blob);
+    } else {
+      fetch(url, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: payload,
+        keepalive: true
+      }).catch(() => {});
+    }
+  } catch (_) {
+    // Telemetry must never break the dashboard
+  }
+}
+
 function setDatasetMode(mode) {
+  const prevMode = datasetMode;
   datasetMode = mode === 'live' ? 'live' : 'demo';
+  if (prevMode !== datasetMode && RAW_BUNDLE) {
+    sendWebBeacon('mode_switch', { mode: datasetMode, tab: currentTab });
+  }
   closePlayerModal();
   document.getElementById('btn-mode-live')?.classList.toggle('active', datasetMode === 'live');
   document.getElementById('btn-mode-demo')?.classList.toggle('active', datasetMode === 'demo');
@@ -79,8 +110,8 @@ function setDatasetMode(mode) {
     if (datasetMode === 'demo') {
       banner.style.display = 'flex';
       bannerText.textContent = RAW_BUNDLE.has_live_matches
-        ? 'Viewing rich portfolio Demo Preview data. Click "View Live Server Data" to inspect actual synced squad records.'
-        : 'Viewing portfolio Demo Preview data (live server currently has 0 synced matches). Explore all charts, Squad Builder, and leaderboards below.';
+        ? 'Viewing sample Demo Preview data. Click "View Live Server Data" to inspect actual synced squad records.'
+        : 'Viewing sample Demo Preview data (live server currently has 0 synced matches). Explore all charts, Squad Builder, and leaderboards below.';
       bannerBtn.textContent = 'View Live Server Data';
       bannerBtn.onclick = () => setDatasetMode('live');
     } else if (!RAW_BUNDLE.has_live_matches) {
@@ -94,10 +125,19 @@ function setDatasetMode(mode) {
   }
 
   const data = getActiveData();
+  const branding = RAW_BUNDLE.branding || {};
   const groupEl = document.getElementById('header-group-name');
   if (groupEl) {
-    groupEl.textContent = data.group_name || '5 Stackers';
+    groupEl.textContent = branding.group_name || data.group_name || '5-Stack Squad';
   }
+  const crestEl = document.getElementById('header-crest');
+  if (crestEl && branding.crest) {
+    crestEl.textContent = branding.crest;
+  }
+  const roleLabel = branding.roster_role ? `@${branding.roster_role}` : '@LoL Squad';
+  document.querySelectorAll('[data-roster-role]').forEach(el => {
+    el.textContent = roleLabel;
+  });
 
   const playerSelect = document.getElementById('filter-player');
   if (playerSelect) {
@@ -122,8 +162,12 @@ function setDatasetMode(mode) {
 }
 
 function switchTab(tabId, scrollAnchor = null) {
+  const prevTab = currentTab;
   const targetTab = VALID_TABS.has(tabId) ? tabId : 'overview';
   currentTab = targetTab;
+  if (prevTab !== targetTab && RAW_BUNDLE) {
+    sendWebBeacon('tab_view', { mode: datasetMode, tab: targetTab });
+  }
 
   document.querySelectorAll('.nav-tab').forEach(btn => {
     btn.classList.toggle('active', btn.dataset.tab === targetTab);
@@ -275,10 +319,24 @@ async function initDashboard() {
     updatedEl.textContent = RAW_BUNDLE.generated_at ? `Synced ${RAW_BUNDLE.generated_at}` : 'Ready';
   }
 
-  // Default to 'demo' unless '?mode=live' is explicitly passed
+  // Hide GitHub feedback button/section if no repository is configured
+  const hasRepo = Boolean((RAW_BUNDLE.github_repo || '').trim());
+  const fbBtn = document.getElementById('header-feedback-btn');
+  const fbSection = document.getElementById('feedback-anchor');
+  if (fbBtn) fbBtn.style.display = hasRepo ? '' : 'none';
+  if (fbSection) fbSection.style.display = hasRepo ? '' : 'none';
+
+  // Default to 'live' when live data exists (or explicitly requested), otherwise fall back to 'demo'
   const params = new URLSearchParams(window.location.search);
   const requestedMode = (params.get('mode') || '').toLowerCase();
-  datasetMode = requestedMode === 'live' ? 'live' : 'demo';
+  const cfgDefault = (RAW_BUNDLE.branding?.default_mode || 'live').toLowerCase();
+  if (requestedMode === 'live' || requestedMode === 'demo') {
+    datasetMode = requestedMode;
+  } else if (cfgDefault === 'live' && RAW_BUNDLE.has_live_matches) {
+    datasetMode = 'live';
+  } else {
+    datasetMode = 'demo';
+  }
 
   const requestedTab = (params.get('tab') || '').toLowerCase();
   if (VALID_TABS.has(requestedTab)) {
@@ -290,6 +348,7 @@ async function initDashboard() {
   switchTab(currentTab);
   updateWeightSimulator(RAW_BUNDLE);
   updateFeedbackPreview(RAW_BUNDLE);
+  sendWebBeacon('page_view', { mode: datasetMode, tab: currentTab });
 }
 
 window.addEventListener('DOMContentLoaded', initDashboard);

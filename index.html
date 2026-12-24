@@ -13,9 +13,9 @@
   <header class="top-header">
     <div class="header-inner">
       <div class="brand">
-        <div class="brand-crest">5S</div>
+        <div class="brand-crest" id="header-crest">5S</div>
         <div>
-          <div class="brand-title" id="header-group-name">5 Stackers</div>
+          <div class="brand-title" id="header-group-name">5-Stack Squad</div>
           <div class="brand-subtitle">
             <span>5-Stack Coordinator Hub</span>
             <span>•</span>
@@ -35,14 +35,11 @@
       </nav>
 
       <div class="header-controls">
-        <a class="case-study-pill" href="./case-study.html">
-          💼 Case Study
-        </a>
         <div class="data-mode-switch" title="Switch between live bot data and rich demonstration data">
           <button class="mode-btn" id="btn-mode-demo" onclick="setDatasetMode('demo')">Demo Preview</button>
           <button class="mode-btn" id="btn-mode-live" onclick="setDatasetMode('live')">Live Data</button>
         </div>
-        <button class="gh-feedback-top-btn" onclick="switchTab('faq', 'feedback-anchor')">
+        <button class="gh-feedback-top-btn" id="header-feedback-btn" onclick="switchTab('faq', 'feedback-anchor')">
           💡 Submit Feedback
         </button>
       </div>
@@ -155,7 +152,7 @@
     <!-- TAB 3: PLAYERS -->
     <section id="tab-players" class="tab-panel">
       <div class="section-header" style="margin-top: 0;">
-        <div class="section-title">🛡️ @LOLers Roster Cards (Click a player for 6-Pillar Radar &amp; Head-to-Head Comparison)</div>
+        <div class="section-title">🛡️ <span data-roster-role>@LoL Squad</span> Roster Cards (Click a player for 6-Pillar Radar &amp; Head-to-Head Comparison)</div>
       </div>
       <div id="players-cards-grid" class="grid-3" style="margin-bottom: 1.75rem;"></div>
 
@@ -287,7 +284,7 @@
       <div class="faq-section">
         <h3>📡 1. How the Bot Gets Its Data &amp; Syncs Matches</h3>
         <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 0.9rem;">
-          The 5-Stack Coordinator combines real-time Discord session state on a Synology NAS Docker container with official <strong>Riot Games Developer API</strong> telemetry stored in <code>data/league_stats.json</code>, automatically publishing privacy-sanitized JSON to GitHub Pages whenever new matches are recorded:
+          The 5-Stack Coordinator combines real-time Discord session state on your own PC, Docker container, or server with official <strong>Riot Games Developer API</strong> telemetry stored in <code>data/league_stats.json</code>, served via the built-in web server or published as privacy-sanitized JSON to GitHub Pages whenever new matches are recorded:
         </p>
         <div class="grid-3">
           <div class="hex-card" style="background: rgba(6, 13, 24, 0.65);">
@@ -305,7 +302,7 @@
           <div class="hex-card" style="background: rgba(6, 13, 24, 0.65);">
             <div style="color: var(--gold-bright); font-weight: 700; margin-bottom: 0.35rem;">🛡️ 3. Privacy-Sanitized Public Sync</div>
             <p style="font-size: 0.82rem; color: var(--text-muted);">
-              Whenever <strong>2 or more linked @LOLers members</strong> play on the same team, the match is scored by the Holistic Rating Engine, synced to the 4 Living Synergy Threads, stripped of raw Discord IDs &amp; Riot <code>PUUID</code>s, and pushed to <code>gh-pages</code>.
+              Whenever <strong>2 or more linked <span data-roster-role>@LoL Squad</span> members</strong> play on the same team, the match is scored by the Holistic Rating Engine, synced to the 4 Living Synergy Threads, and stripped of raw Discord IDs &amp; Riot <code>PUUID</code>s before publishing.
             </p>
           </div>
         </div>
@@ -435,7 +432,7 @@
       <div class="faq-section" id="feedback-anchor" style="border-color: var(--cyan-bright);">
         <h3>💡 4. Submit Feedback &amp; Automatically Open a GitHub Issue</h3>
         <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1.1rem;">
-          Have a feature request, bug report, or UX suggestion for the Discord bot or this web dashboard? Fill out the form below to open a pre-formatted GitHub Issue directly on <a id="faq-repo-link" href="https://github.com/jgdclima/5-stacker-lol/issues" target="_blank" rel="noopener"><code>jgdclima/5-stacker-lol</code></a>, or use the <code>/feedback</code> slash command / <strong>💡 Feedback</strong> button on any session card in Discord (which creates the GitHub Issue automatically via <code>github_tickets.py</code>!).
+          Have a feature request, bug report, or UX suggestion for the Discord bot or this web dashboard? Fill out the form below to open a pre-formatted GitHub Issue directly on <a id="faq-repo-link" href="#" target="_blank" rel="noopener"><code id="faq-repo-name">your GitHub repository</code></a>, or use the <code>/feedback</code> slash command / <strong>💡 Feedback</strong> button on any session card in Discord.
         </p>
 
         <div class="feedback-form-grid">
@@ -461,10 +458,10 @@
               <textarea id="fb-desc" placeholder="Describe what you'd like to see, steps to reproduce a bug, or how the dashboard/bot can be improved..." oninput="updateFeedbackPreview()"></textarea>
             </div>
             <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center;">
-              <a id="fb-submit-link" class="btn-gold" href="https://github.com/jgdclima/5-stacker-lol/issues/new" target="_blank" rel="noopener">
+              <a id="fb-submit-link" class="btn-gold" href="#" target="_blank" rel="noopener">
                 🚀 Create GitHub Issue
               </a>
-              <a id="fb-view-issues-link" class="gh-feedback-top-btn" href="https://github.com/jgdclima/5-stacker-lol/issues" target="_blank" rel="noopener">
+              <a id="fb-view-issues-link" class="gh-feedback-top-btn" href="#" target="_blank" rel="noopener">
                 📋 View Existing Issues
               </a>
             </div>
@@ -490,7 +487,7 @@
   </div>
 
   <footer>
-    5-Stack Coordinator • Modular Hextech Analytics Hub • <a href="./case-study.html">Product &amp; Analytics Case Study</a> • <a href="https://jgdclima.github.io/portfolio/projects/" target="_blank" rel="noopener">Portfolio Projects</a>
+    <span id="footer-group-name">5-Stack Coordinator</span> • Modular Hextech Analytics Hub
   </footer>
 
   <!-- Zero-CORS file:// fallback bundle (over HTTP/GitHub Pages, live_payload.json & demo_payload.json are fetched fresh) -->

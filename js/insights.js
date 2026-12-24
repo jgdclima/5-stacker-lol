@@ -86,7 +86,7 @@ export function computeExecutiveInsights(data, filteredMatchesOpt = null) {
       id: 'role-scarcity-empty',
       category: 'Roster & Role Coverage',
       metric: '0 Members',
-      title: 'Awaiting @LOLers Roster Sync',
+      title: 'Awaiting Squad Roster Sync',
       summary: 'Link Riot IDs via /link-riot or switch to Demo Preview to inspect role coverage bottlenecks.',
       tone: 'gold'
     });
@@ -177,7 +177,7 @@ export function computeExecutiveInsights(data, filteredMatchesOpt = null) {
       category: 'Duo Chemistry Anchor',
       metric: '0 Duos',
       title: 'Living Duo Chemistry Ready',
-      summary: 'Play 2+ games with linked @LOLers members to populate the 4 Bayesian-dampened map partnership leaderboards.',
+      summary: 'Play 2+ games with linked squad members to populate the 4 Bayesian-dampened map partnership leaderboards.',
       tone: 'cyan'
     });
   }
