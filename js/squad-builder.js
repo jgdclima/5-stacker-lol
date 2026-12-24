@@ -7,6 +7,7 @@
 import {
   buildRoleMatchIndex,
   escapeHtml,
+  escapeJsAttr,
   getSquadPlayerNameSet,
   gradeClass,
   resolvePlayerRoles,
@@ -276,7 +277,7 @@ export function renderSquadBuilderTab(data) {
     const isSelected = selectedPlayerNames.includes(p.name);
     const { primary_role, secondary_role } = resolvePlayerRoles(p, roleIndex[p.name]);
     return `
-      <button class="builder-player-btn ${isSelected ? 'selected' : ''}" onclick="toggleBuilderPlayer('${escapeHtml(p.name)}')">
+      <button class="builder-player-btn ${isSelected ? 'selected' : ''}" onclick="toggleBuilderPlayer('${escapeJsAttr(p.name)}')">
         <div>
           <div style="font-weight: 700; color: var(--gold-bright);">${isSelected ? '✅ ' : ''}${escapeHtml(p.name)}</div>
           <div style="font-size: 0.72rem; color: var(--text-muted);">${escapeHtml(primary_role)} / ${escapeHtml(secondary_role)}</div>
@@ -309,7 +310,7 @@ export function renderSquadBuilderTab(data) {
             <span class="role-badge">${escapeHtml(role)}</span>
             <span class="badge ${slot.fitClass}">${escapeHtml(slot.fitLabel)}</span>
           </div>
-          <div style="font-size: 1.08rem; font-weight: 800; color: var(--gold-bright); margin-top: 0.25rem; cursor: pointer;" onclick="openPlayerModal('${escapeHtml(slot.playerName)}')">
+          <div style="font-size: 1.08rem; font-weight: 800; color: var(--gold-bright); margin-top: 0.25rem; cursor: pointer;" onclick="openPlayerModal('${escapeJsAttr(slot.playerName)}')">
             ${escapeHtml(slot.playerName)}
           </div>
           <div style="font-size: 0.78rem; color: var(--text-muted);">

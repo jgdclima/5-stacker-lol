@@ -7,7 +7,22 @@ export function escapeHtml(str) {
     .replace(/&/g, '&amp;')
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;');
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+/**
+ * Safely escapes a string for interpolation inside a single-quoted JS string
+ * literal placed within a double-quoted HTML attribute (e.g. onclick="fn('...')").
+ */
+export function escapeJsAttr(str) {
+  return escapeHtml(
+    String(str ?? '')
+      .replace(/\\/g, '\\\\')
+      .replace(/'/g, "\\'")
+      .replace(/\r/g, '\\r')
+      .replace(/\n/g, '\\n')
+  );
 }
 
 export function gradeClass(grade) {

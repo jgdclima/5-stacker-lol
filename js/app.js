@@ -3,6 +3,7 @@
  */
 
 import { loadDashboardData } from './data-loader.js';
+import { escapeHtml } from './utils.js';
 import {
   renderOverviewTab,
   renderSessionsTab,
@@ -309,7 +310,7 @@ async function initDashboard() {
     console.error(err);
     const main = document.querySelector('main.main-container');
     if (main) {
-      main.innerHTML = `<div class="hex-card empty-state">${err.message}</div>`;
+      main.innerHTML = `<div class="hex-card empty-state">${escapeHtml(err.message)}</div>`;
     }
     return;
   }

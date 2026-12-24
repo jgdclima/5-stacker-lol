@@ -4,6 +4,7 @@
 
 import {
   escapeHtml,
+  escapeJsAttr,
   getSquadPlayerNameSet,
   gradeClass,
   isSquadLineupEntry,
@@ -237,7 +238,7 @@ export function renderOverviewTab(data, filters) {
 
   // 4. Top Players & Top Synergies Mini Lists
   const topPlayersHtml = (data.players || []).filter(p => p.games > 0).slice(0, 5).map((p, idx) => `
-    <div onclick="openPlayerModal('${escapeHtml(p.name)}')" style="display: flex; align-items: center; justify-content: space-between; padding: 0.55rem 0.65rem; border-bottom: 1px solid var(--border-subtle); cursor: pointer;">
+    <div onclick="openPlayerModal('${escapeJsAttr(p.name)}')" style="display: flex; align-items: center; justify-content: space-between; padding: 0.55rem 0.65rem; border-bottom: 1px solid var(--border-subtle); cursor: pointer;">
       <div style="display: flex; align-items: center; gap: 0.65rem;">
         <span style="font-weight: 800; color: var(--gold-primary); width: 20px;">#${idx + 1}</span>
         <div>
@@ -301,7 +302,7 @@ export function renderOverviewTab(data, filters) {
       const kda = ((p.kills + p.assists) / Math.max(1, p.deaths)).toFixed(2);
       const isMvp = isSquad && p.player === m.mvp;
       const playerLabel = isSquad
-        ? `<strong style="cursor: pointer; color: var(--gold-bright);" onclick="openPlayerModal('${escapeHtml(p.player)}')">${escapeHtml(p.player)}</strong>`
+        ? `<strong style="cursor: pointer; color: var(--gold-bright);" onclick="openPlayerModal('${escapeJsAttr(p.player)}')">${escapeHtml(p.player)}</strong>`
         : `<span style="color: var(--text-dim);">${escapeHtml(p.player)}</span> <span style="font-size: 0.7rem; color: var(--text-dim);">(Random)</span>`;
       const shortTip = isSquad ? (p.short_tip || p.coaching?.short_tip || '') : '';
       const tipTone = shortTip.startsWith('✓') ? 'clean' : 'improve';
@@ -358,7 +359,7 @@ export function renderOverviewTab(data, filters) {
             <div style="display: flex; align-items: center; justify-content: space-between; gap: 0.4rem; flex-wrap: wrap;">
               <div>
                 <span class="role-badge">${escapeHtml(role)}</span>
-                <strong style="color: var(--gold-bright); cursor: pointer;" onclick="openPlayerModal('${escapeHtml(p.player)}')">${escapeHtml(p.player)}</strong>
+                <strong style="color: var(--gold-bright); cursor: pointer;" onclick="openPlayerModal('${escapeJsAttr(p.player)}')">${escapeHtml(p.player)}</strong>
                 <span style="font-size: 0.74rem; color: var(--text-muted);">(${escapeHtml(p.champion)})</span>
               </div>
               <div style="display: flex; gap: 0.3rem; flex-wrap: wrap; align-items: center;">
@@ -483,7 +484,7 @@ export function renderSessionsTab(data, filters) {
           <div class="filter-label" style="margin-bottom: 0.35rem;">Confirmed Starters (${starters.length}/5)</div>
           <div style="display: flex; flex-wrap: wrap; gap: 0.4rem;">
             ${starters.length > 0 ? starters.map(p => `
-              <span class="player-chip" onclick="openPlayerModal('${escapeHtml(p.name)}')" style="cursor: pointer;">
+              <span class="player-chip" onclick="openPlayerModal('${escapeJsAttr(p.name)}')" style="cursor: pointer;">
                 <span class="role-badge">${escapeHtml(p.role_pref)}</span>
                 <strong>${escapeHtml(p.name)}</strong>
               </span>
@@ -553,7 +554,7 @@ export function renderPlayersTab(data, filters, playerSort) {
   cardsGrid.innerHTML = players.map(p => {
     const riotIds = (p.accounts || []).map(a => a.riot_id).filter(Boolean);
     return `
-      <div class="hex-card interactive" onclick="openPlayerModal('${escapeHtml(p.name)}')">
+      <div class="hex-card interactive" onclick="openPlayerModal('${escapeJsAttr(p.name)}')">
         <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 0.75rem; margin-bottom: 0.75rem;">
           <div style="display: flex; align-items: center; gap: 0.75rem;">
             <div class="brand-crest" style="width: 40px; height: 40px; font-size: 1rem;">
@@ -604,7 +605,7 @@ export function renderPlayersTab(data, filters, playerSort) {
 
   const tbody = document.getElementById('players-table-body');
   tbody.innerHTML = players.map((p, idx) => `
-    <tr onclick="openPlayerModal('${escapeHtml(p.name)}')" style="cursor: pointer;">
+    <tr onclick="openPlayerModal('${escapeJsAttr(p.name)}')" style="cursor: pointer;">
       <td><strong>#${idx + 1}</strong></td>
       <td>
         <strong style="color: var(--gold-bright);">${escapeHtml(p.name)}</strong>
