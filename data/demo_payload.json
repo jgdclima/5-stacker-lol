@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 23:29:56",
+  "generated_at": "2026-12-25 00:12:34",
   "github_repo": "",
   "branding": {
     "group_name": "5-Stack Squad",
@@ -702,8 +702,8 @@
             "archetype": "marksman",
             "parent_class": "Marksman",
             "archetype_label": "Marksman",
-            "highlight": "Splitpush Titan",
-            "short_tip": "✓ Clean game — Splitpush Titan",
+            "highlight": "Hypercarry DPS",
+            "short_tip": "✓ Clean game — Hypercarry DPS",
             "coaching": {
               "death_penalty": 0.0,
               "deaths_per_10m": 0.63,
@@ -753,7 +753,7 @@
                 }
               ],
               "levers": [],
-              "short_tip": "✓ Clean game — Splitpush Titan",
+              "short_tip": "✓ Clean game — Hypercarry DPS",
               "has_timeline": false
             },
             "pillars": {
@@ -787,8 +787,8 @@
             "archetype": "enchanter",
             "parent_class": "Controller",
             "archetype_label": "Enchanter",
-            "highlight": "Peel & Enchanter Carry",
-            "short_tip": "✓ Clean game — Peel & Enchanter Carry",
+            "highlight": "Clutch Guardian",
+            "short_tip": "✓ Clean game — Clutch Guardian",
             "coaching": {
               "death_penalty": 0.0,
               "deaths_per_10m": 0.32,
@@ -824,7 +824,7 @@
                 }
               ],
               "levers": [],
-              "short_tip": "✓ Clean game — Peel & Enchanter Carry",
+              "short_tip": "✓ Clean game — Clutch Guardian",
               "has_timeline": false
             },
             "pillars": {
@@ -1178,8 +1178,8 @@
             "archetype": "enchanter",
             "parent_class": "Controller",
             "archetype_label": "Enchanter",
-            "highlight": "Peel & Enchanter Carry",
-            "short_tip": "✓ Clean game — Peel & Enchanter Carry",
+            "highlight": "Clutch Guardian",
+            "short_tip": "✓ Clean game — Clutch Guardian",
             "coaching": {
               "death_penalty": 0.0,
               "deaths_per_10m": 0.71,
@@ -1215,7 +1215,7 @@
                 }
               ],
               "levers": [],
-              "short_tip": "✓ Clean game — Peel & Enchanter Carry",
+              "short_tip": "✓ Clean game — Clutch Guardian",
               "has_timeline": false
             },
             "pillars": {
@@ -1575,8 +1575,8 @@
             "archetype": "catcher",
             "parent_class": "Controller",
             "archetype_label": "Catcher",
-            "highlight": "Map Omnipresence",
-            "short_tip": "✓ Clean game — Map Omnipresence",
+            "highlight": "Clutch Guardian",
+            "short_tip": "✓ Clean game — Clutch Guardian",
             "coaching": {
               "death_penalty": 0.0,
               "deaths_per_10m": 0.58,
@@ -1612,7 +1612,7 @@
                 }
               ],
               "levers": [],
-              "short_tip": "✓ Clean game — Map Omnipresence",
+              "short_tip": "✓ Clean game — Clutch Guardian",
               "has_timeline": false
             },
             "pillars": {
@@ -1835,8 +1835,8 @@
             "archetype": "burst",
             "parent_class": "Mage",
             "archetype_label": "Burst Mage",
-            "highlight": "Burst Mage Specialist",
-            "short_tip": "✓ Clean game — Burst Mage Specialist",
+            "highlight": "Solid Contributor",
+            "short_tip": "✓ Clean game — Solid Contributor",
             "coaching": {
               "death_penalty": 0.0,
               "deaths_per_10m": 1.09,
@@ -1872,7 +1872,7 @@
                 }
               ],
               "levers": [],
-              "short_tip": "✓ Clean game — Burst Mage Specialist",
+              "short_tip": "✓ Clean game — Solid Contributor",
               "has_timeline": false
             },
             "pillars": {
@@ -1900,8 +1900,8 @@
             "archetype": "marksman",
             "parent_class": "Marksman",
             "archetype_label": "Marksman",
-            "highlight": "Hypercarry DPS",
-            "short_tip": "✓ Clean game — Hypercarry DPS",
+            "highlight": "Ace in Defeat",
+            "short_tip": "✓ Clean game — Ace in Defeat",
             "coaching": {
               "death_penalty": 0.0,
               "deaths_per_10m": 0.82,
@@ -1944,7 +1944,7 @@
                 }
               ],
               "levers": [],
-              "short_tip": "✓ Clean game — Hypercarry DPS",
+              "short_tip": "✓ Clean game — Ace in Defeat",
               "has_timeline": false
             },
             "pillars": {
@@ -1974,8 +1974,8 @@
             "archetype": "enchanter",
             "parent_class": "Controller",
             "archetype_label": "Enchanter",
-            "highlight": "Peel & Enchanter Carry",
-            "short_tip": "✓ Clean game — Peel & Enchanter Carry",
+            "highlight": "Clutch Guardian",
+            "short_tip": "✓ Clean game — Clutch Guardian",
             "coaching": {
               "death_penalty": 0.0,
               "deaths_per_10m": 1.09,
@@ -2011,7 +2011,7 @@
                 }
               ],
               "levers": [],
-              "short_tip": "✓ Clean game — Peel & Enchanter Carry",
+              "short_tip": "✓ Clean game — Clutch Guardian",
               "has_timeline": false
             },
             "pillars": {
@@ -2055,8 +2055,8 @@
             "archetype": "warden",
             "parent_class": "Tank",
             "archetype_label": "Warden",
-            "highlight": "Peel & Enchanter Carry",
-            "short_tip": "✓ Clean game — Peel & Enchanter Carry",
+            "highlight": "Clutch Guardian",
+            "short_tip": "✓ Clean game — Clutch Guardian",
             "coaching": {
               "death_penalty": 0.0,
               "deaths_per_10m": 0.34,
@@ -2099,7 +2099,7 @@
                 }
               ],
               "levers": [],
-              "short_tip": "✓ Clean game — Peel & Enchanter Carry",
+              "short_tip": "✓ Clean game — Clutch Guardian",
               "has_timeline": false
             },
             "pillars": {
@@ -2438,8 +2438,8 @@
             "archetype": "skirmisher",
             "parent_class": "Slayer",
             "archetype_label": "Skirmisher",
-            "highlight": "Splitpush Titan",
-            "short_tip": "✓ Clean game — Splitpush Titan",
+            "highlight": "Unkillable Frontline",
+            "short_tip": "✓ Clean game — Unkillable Frontline",
             "coaching": {
               "death_penalty": 0.0,
               "deaths_per_10m": 0.62,
@@ -2489,7 +2489,7 @@
                 }
               ],
               "levers": [],
-              "short_tip": "✓ Clean game — Splitpush Titan",
+              "short_tip": "✓ Clean game — Unkillable Frontline",
               "has_timeline": false
             },
             "pillars": {
@@ -2523,7 +2523,7 @@
             "archetype": "vanguard",
             "parent_class": "Tank",
             "archetype_label": "Vanguard",
-            "highlight": "Objective Commander",
+            "highlight": "Unkillable Frontline",
             "short_tip": "↑ Objective pressure (48/100)",
             "coaching": {
               "death_penalty": 0.0,
@@ -2914,8 +2914,8 @@
             "archetype": "diver",
             "parent_class": "Fighter",
             "archetype_label": "Diver",
-            "highlight": "Objective Commander",
-            "short_tip": "✓ Clean game — Objective Commander",
+            "highlight": "Hypercarry DPS",
+            "short_tip": "✓ Clean game — Hypercarry DPS",
             "coaching": {
               "death_penalty": 0.0,
               "deaths_per_10m": 0.75,
@@ -2958,7 +2958,7 @@
                 }
               ],
               "levers": [],
-              "short_tip": "✓ Clean game — Objective Commander",
+              "short_tip": "✓ Clean game — Hypercarry DPS",
               "has_timeline": false
             },
             "pillars": {
@@ -2987,8 +2987,8 @@
             "archetype": "burst",
             "parent_class": "Mage",
             "archetype_label": "Burst Mage",
-            "highlight": "Deathless Precision",
-            "short_tip": "✓ Clean game — Deathless Precision",
+            "highlight": "Solid Contributor",
+            "short_tip": "✓ Clean game — Solid Contributor",
             "coaching": {
               "death_penalty": 0.0,
               "deaths_per_10m": 0.38,
@@ -3024,7 +3024,7 @@
                 }
               ],
               "levers": [],
-              "short_tip": "✓ Clean game — Deathless Precision",
+              "short_tip": "✓ Clean game — Solid Contributor",
               "has_timeline": false
             },
             "pillars": {
@@ -3053,8 +3053,8 @@
             "archetype": "marksman",
             "parent_class": "Marksman",
             "archetype_label": "Marksman",
-            "highlight": "Splitpush Titan",
-            "short_tip": "✓ Clean game — Splitpush Titan",
+            "highlight": "Hypercarry DPS",
+            "short_tip": "✓ Clean game — Hypercarry DPS",
             "coaching": {
               "death_penalty": 0.0,
               "deaths_per_10m": 0.38,
@@ -3097,7 +3097,7 @@
                 }
               ],
               "levers": [],
-              "short_tip": "✓ Clean game — Splitpush Titan",
+              "short_tip": "✓ Clean game — Hypercarry DPS",
               "has_timeline": false
             },
             "pillars": {
@@ -3127,8 +3127,8 @@
             "archetype": "enchanter",
             "parent_class": "Controller",
             "archetype_label": "Enchanter",
-            "highlight": "Peel & Enchanter Carry",
-            "short_tip": "✓ Clean game — Peel & Enchanter Carry",
+            "highlight": "Clutch Guardian",
+            "short_tip": "✓ Clean game — Clutch Guardian",
             "coaching": {
               "death_penalty": 0.0,
               "deaths_per_10m": 0.38,
@@ -3164,7 +3164,7 @@
                 }
               ],
               "levers": [],
-              "short_tip": "✓ Clean game — Peel & Enchanter Carry",
+              "short_tip": "✓ Clean game — Clutch Guardian",
               "has_timeline": false
             },
             "pillars": {
@@ -3281,7 +3281,7 @@
             "archetype": "diver",
             "parent_class": "Fighter",
             "archetype_label": "Diver",
-            "highlight": "Diver Specialist",
+            "highlight": "Grey Screen Tourist",
             "short_tip": "↑ Objective pressure (11/100)",
             "coaching": {
               "death_penalty": 0.0,
@@ -3386,8 +3386,8 @@
             "secondary_archetype": "skirmisher",
             "parent_class": "Mage",
             "archetype_label": "Burst Mage/Skirmisher",
-            "highlight": "Burst Mage Specialist",
-            "short_tip": "✓ Clean game — Burst Mage Specialist",
+            "highlight": "Solid Contributor",
+            "short_tip": "✓ Clean game — Solid Contributor",
             "coaching": {
               "death_penalty": 0.0,
               "deaths_per_10m": 1.49,
@@ -3423,7 +3423,7 @@
                 }
               ],
               "levers": [],
-              "short_tip": "✓ Clean game — Burst Mage Specialist",
+              "short_tip": "✓ Clean game — Solid Contributor",
               "has_timeline": false
             },
             "pillars": {
@@ -3451,8 +3451,8 @@
             "secondary_archetype": "artillery",
             "parent_class": "Marksman",
             "archetype_label": "Marksman/Artillery Mage",
-            "highlight": "Marksman Specialist",
-            "short_tip": "✓ Clean game — Marksman Specialist",
+            "highlight": "Ace in Defeat",
+            "short_tip": "✓ Clean game — Ace in Defeat",
             "coaching": {
               "death_penalty": 0.0,
               "deaths_per_10m": 1.19,
@@ -3488,7 +3488,7 @@
                 }
               ],
               "levers": [],
-              "short_tip": "✓ Clean game — Marksman Specialist",
+              "short_tip": "✓ Clean game — Ace in Defeat",
               "has_timeline": false
             },
             "pillars": {
@@ -3517,8 +3517,8 @@
             "archetype": "catcher",
             "parent_class": "Controller",
             "archetype_label": "Catcher",
-            "highlight": "Map Omnipresence",
-            "short_tip": "✓ Clean game — Map Omnipresence",
+            "highlight": "Solid Contributor",
+            "short_tip": "✓ Clean game — Solid Contributor",
             "coaching": {
               "death_penalty": 0.0,
               "deaths_per_10m": 1.49,
@@ -3554,7 +3554,7 @@
                 }
               ],
               "levers": [],
-              "short_tip": "✓ Clean game — Map Omnipresence",
+              "short_tip": "✓ Clean game — Solid Contributor",
               "has_timeline": false
             },
             "pillars": {
@@ -3623,8 +3623,8 @@
             "assists": 9,
             "rating": 88.3,
             "grade": "S+",
-            "highlight": "Splitpush Titan",
-            "short_tip": "✓ Clean game — Splitpush Titan",
+            "highlight": "Hypercarry DPS",
+            "short_tip": "✓ Clean game — Hypercarry DPS",
             "is_mvp": false
           },
           {
@@ -3655,8 +3655,8 @@
             "assists": 6,
             "rating": 80.8,
             "grade": "S",
-            "highlight": "Hypercarry DPS",
-            "short_tip": "✓ Clean game — Hypercarry DPS",
+            "highlight": "Ace in Defeat",
+            "short_tip": "✓ Clean game — Ace in Defeat",
             "is_mvp": true
           },
           {
@@ -3687,8 +3687,8 @@
             "assists": 8,
             "rating": 90.1,
             "grade": "S+",
-            "highlight": "Splitpush Titan",
-            "short_tip": "✓ Clean game — Splitpush Titan",
+            "highlight": "Hypercarry DPS",
+            "short_tip": "✓ Clean game — Hypercarry DPS",
             "is_mvp": true
           }
         ],
@@ -3893,8 +3893,8 @@
             "assists": 19,
             "rating": 88.5,
             "grade": "S+",
-            "highlight": "Peel & Enchanter Carry",
-            "short_tip": "✓ Clean game — Peel & Enchanter Carry",
+            "highlight": "Clutch Guardian",
+            "short_tip": "✓ Clean game — Clutch Guardian",
             "is_mvp": false
           },
           {
@@ -4131,8 +4131,8 @@
             "assists": 11,
             "rating": 87.5,
             "grade": "S",
-            "highlight": "Objective Commander",
-            "short_tip": "✓ Clean game — Objective Commander",
+            "highlight": "Hypercarry DPS",
+            "short_tip": "✓ Clean game — Hypercarry DPS",
             "is_mvp": false
           }
         ],
@@ -4311,8 +4311,8 @@
             "assists": 7,
             "rating": 78.3,
             "grade": "A+",
-            "highlight": "Marksman Specialist",
-            "short_tip": "✓ Clean game — Marksman Specialist",
+            "highlight": "Ace in Defeat",
+            "short_tip": "✓ Clean game — Ace in Defeat",
             "is_mvp": true
           }
         ],
@@ -4507,8 +4507,8 @@
             "assists": 7,
             "rating": 76.5,
             "grade": "A+",
-            "highlight": "Burst Mage Specialist",
-            "short_tip": "✓ Clean game — Burst Mage Specialist",
+            "highlight": "Solid Contributor",
+            "short_tip": "✓ Clean game — Solid Contributor",
             "is_mvp": false
           },
           {
@@ -4539,8 +4539,8 @@
             "assists": 13,
             "rating": 83.0,
             "grade": "S",
-            "highlight": "Deathless Precision",
-            "short_tip": "✓ Clean game — Deathless Precision",
+            "highlight": "Solid Contributor",
+            "short_tip": "✓ Clean game — Solid Contributor",
             "is_mvp": false
           }
         ],
@@ -4729,8 +4729,8 @@
             "assists": 6,
             "rating": 77.5,
             "grade": "A+",
-            "highlight": "Burst Mage Specialist",
-            "short_tip": "✓ Clean game — Burst Mage Specialist",
+            "highlight": "Solid Contributor",
+            "short_tip": "✓ Clean game — Solid Contributor",
             "is_mvp": false
           }
         ],
@@ -4893,8 +4893,8 @@
             "assists": 26,
             "rating": 88.7,
             "grade": "S+",
-            "highlight": "Peel & Enchanter Carry",
-            "short_tip": "✓ Clean game — Peel & Enchanter Carry",
+            "highlight": "Clutch Guardian",
+            "short_tip": "✓ Clean game — Clutch Guardian",
             "is_mvp": false
           },
           {
@@ -4909,8 +4909,8 @@
             "assists": 22,
             "rating": 86.6,
             "grade": "S",
-            "highlight": "Peel & Enchanter Carry",
-            "short_tip": "✓ Clean game — Peel & Enchanter Carry",
+            "highlight": "Clutch Guardian",
+            "short_tip": "✓ Clean game — Clutch Guardian",
             "is_mvp": false
           },
           {
@@ -4925,8 +4925,8 @@
             "assists": 16,
             "rating": 66.0,
             "grade": "A",
-            "highlight": "Peel & Enchanter Carry",
-            "short_tip": "✓ Clean game — Peel & Enchanter Carry",
+            "highlight": "Clutch Guardian",
+            "short_tip": "✓ Clean game — Clutch Guardian",
             "is_mvp": false
           },
           {
@@ -4957,8 +4957,8 @@
             "assists": 23,
             "rating": 80.5,
             "grade": "S",
-            "highlight": "Peel & Enchanter Carry",
-            "short_tip": "✓ Clean game — Peel & Enchanter Carry",
+            "highlight": "Clutch Guardian",
+            "short_tip": "✓ Clean game — Clutch Guardian",
             "is_mvp": false
           }
         ],
@@ -5131,8 +5131,8 @@
             "assists": 6,
             "rating": 88.1,
             "grade": "S+",
-            "highlight": "Splitpush Titan",
-            "short_tip": "✓ Clean game — Splitpush Titan",
+            "highlight": "Unkillable Frontline",
+            "short_tip": "✓ Clean game — Unkillable Frontline",
             "is_mvp": false
           },
           {
@@ -5311,8 +5311,8 @@
             "assists": 23,
             "rating": 82.9,
             "grade": "S",
-            "highlight": "Map Omnipresence",
-            "short_tip": "✓ Clean game — Map Omnipresence",
+            "highlight": "Clutch Guardian",
+            "short_tip": "✓ Clean game — Clutch Guardian",
             "is_mvp": false
           },
           {
@@ -5343,8 +5343,8 @@
             "assists": 14,
             "rating": 65.5,
             "grade": "A",
-            "highlight": "Map Omnipresence",
-            "short_tip": "✓ Clean game — Map Omnipresence",
+            "highlight": "Solid Contributor",
+            "short_tip": "✓ Clean game — Solid Contributor",
             "is_mvp": false
           }
         ],
@@ -5523,7 +5523,7 @@
             "assists": 19,
             "rating": 78.9,
             "grade": "A+",
-            "highlight": "Objective Commander",
+            "highlight": "Unkillable Frontline",
             "short_tip": "↑ Objective pressure (48/100)",
             "is_mvp": false
           },
@@ -5539,7 +5539,7 @@
             "assists": 7,
             "rating": 46.7,
             "grade": "C",
-            "highlight": "Diver Specialist",
+            "highlight": "Grey Screen Tourist",
             "short_tip": "↑ Objective pressure (11/100)",
             "is_mvp": false
           }
@@ -5899,7 +5899,7 @@
           "tag": "Lethal Core",
           "avg_duo_rating": 68.8,
           "coordination_score": 85.9,
-          "favorite_combo": "Rakan + Xin Zhao"
+          "favorite_combo": "Nautilus + Amumu"
         },
         {
           "pair": "Melanie (SUP) & Alex (JNG)",
