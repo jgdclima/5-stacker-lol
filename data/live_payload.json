@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25 05:23:33",
+  "generated_at": "2026-12-25 05:55:33",
   "github_repo": "jgdclima/5-stacker-lol",
   "branding": {
     "group_name": "5-Stack Squad",
@@ -364,12 +364,12 @@
     "is_demo": false,
     "group_name": "5 Stackers",
     "kpis": {
-      "total_matches": 219,
+      "total_matches": 220,
       "remakes": 4,
-      "wins": 104,
+      "wins": 105,
       "losses": 115,
-      "win_rate": 47.5,
-      "streak_type": "LOSS",
+      "win_rate": 47.7,
+      "streak_type": "WIN",
       "streak_count": 1,
       "active_sessions_count": 1,
       "total_sessions_count": 38
@@ -400,11 +400,11 @@
         ],
         "reminder_sent": true,
         "activity_log": [
-          "<t:1798167859:t> ⚔️ **Session is now IN PROGRESS!**",
           "<t:1798169233:t> 🎮 Match recorded: **WIN** (MVP: **Aurelion Swole**)",
           "<t:1798171273:t> 🎮 Match recorded: **LOSS** (MVP: **Aurelion Swole**)",
           "<t:1798173433:t> 🎮 Match recorded: **WIN** (MVP: **Aurelion Swole**)",
-          "<t:1798176193:t> 🎮 Match recorded: **LOSS** (MVP: **Aurelion Swole**)"
+          "<t:1798176193:t> 🎮 Match recorded: **LOSS** (MVP: **Aurelion Swole**)",
+          "<t:1798178113:t> 🎮 Match recorded: **WIN** (MVP: **Aurelion Swole**)"
         ],
         "session_matches": [
           {
@@ -431,6 +431,13 @@
           {
             "match_id": "NA1_5705146129",
             "result": "LOSS",
+            "is_remake": false,
+            "mode": "Normal Draft",
+            "mvp": "Aurelion Swole"
+          },
+          {
+            "match_id": "NA1_5705177171",
+            "result": "WIN",
             "is_remake": false,
             "mode": "Normal Draft",
             "mvp": "Aurelion Swole"
@@ -2414,6 +2421,672 @@
       }
     ],
     "matches": [
+      {
+        "match_id": "NA1_5705177171",
+        "date": "2026-12-25 05:53",
+        "mode": "Normal Draft",
+        "queue_id": 400,
+        "is_summoners_rift": true,
+        "result": "WIN",
+        "is_remake": false,
+        "duration_min": 16.7,
+        "mvp": "Aurelion Swole",
+        "squad_players": [
+          "enkryptos",
+          "Aditya",
+          "Aurelion Swole"
+        ],
+        "lineup": {
+          "Top": {
+            "player": "Bahboi#NA1",
+            "is_squad": false,
+            "champion": "Riven",
+            "kills": 5,
+            "deaths": 2,
+            "assists": 0,
+            "damage": 9656,
+            "cs": 124,
+            "vision": 10,
+            "gold_earned": 7776,
+            "damage_taken": 11688,
+            "damage_mitigated": 10546,
+            "objective_damage": 8383,
+            "turret_damage": 8383,
+            "turret_takedowns": 1,
+            "turret_plates": 8,
+            "cc_score": 14,
+            "effective_heal_shield": 0.0,
+            "wards_placed": 6,
+            "wards_killed": 0,
+            "control_wards_placed": 0,
+            "kill_participation": 0.833,
+            "team_damage_pct": 0.457,
+            "damage_taken_pct": 0.297,
+            "solo_kills": 5,
+            "outnumbered_kills": 0,
+            "dragon_takedowns": 0,
+            "baron_takedowns": 0,
+            "rift_herald_takedowns": 0,
+            "void_monster_kills": 0,
+            "objectives_stolen": 0,
+            "save_ally_from_death": 0,
+            "immobilize_and_kill_with_ally": 0,
+            "pick_kill_with_ally": 0,
+            "laning_gold_xp_advantage": 1,
+            "max_cs_advantage": 97.0,
+            "max_level_lead": 8,
+            "timeline": {
+              "early_deaths": 2,
+              "mid_deaths": 0,
+              "late_deaths": 0,
+              "pre_objective_deaths": 1,
+              "gold_diff_10": 2390,
+              "cs_diff_10": 53,
+              "gold_diff_15": 4216,
+              "cs_diff_15": 84
+            },
+            "rating": 88.8,
+            "role_rating": 87.5,
+            "archetype_rating": 90.4,
+            "grade": "S+",
+            "archetype": "skirmisher",
+            "parent_class": "Slayer",
+            "archetype_label": "Skirmisher",
+            "highlight": "Lane Bully",
+            "short_tip": "✓ Clean game — Lane Bully",
+            "coaching": {
+              "death_penalty": 0.0,
+              "deaths_per_10m": 1.2,
+              "outcome_adj": 2.5,
+              "pillar_impacts": [
+                {
+                  "pillar": "utility",
+                  "label": "Utility & Setup",
+                  "score": 29.5,
+                  "weight_pct": 6.2,
+                  "impact_vs_avg": -2.2
+                },
+                {
+                  "pillar": "macro_vision",
+                  "label": "CS, Vision & Macro",
+                  "score": 84.8,
+                  "weight_pct": 8.0,
+                  "impact_vs_avg": 1.6
+                },
+                {
+                  "pillar": "frontline",
+                  "label": "Frontline & Survivability",
+                  "score": 85.3,
+                  "weight_pct": 16.6,
+                  "impact_vs_avg": 3.4
+                },
+                {
+                  "pillar": "damage",
+                  "label": "Damage Output",
+                  "score": 79.8,
+                  "weight_pct": 23.6,
+                  "impact_vs_avg": 3.5
+                },
+                {
+                  "pillar": "objective",
+                  "label": "Objectives & Turrets",
+                  "score": 95.8,
+                  "weight_pct": 20.9,
+                  "impact_vs_avg": 6.4
+                },
+                {
+                  "pillar": "combat",
+                  "label": "Combat & KDA",
+                  "score": 100.0,
+                  "weight_pct": 24.7,
+                  "impact_vs_avg": 8.6
+                }
+              ],
+              "levers": [],
+              "short_tip": "✓ Clean game — Lane Bully",
+              "has_timeline": true
+            },
+            "pillars": {
+              "combat": 100.0,
+              "damage": 79.8,
+              "objective": 95.8,
+              "frontline": 85.3,
+              "utility": 29.5,
+              "macro_vision": 84.8
+            }
+          },
+          "Jungle": {
+            "player": "enkryptos",
+            "is_squad": true,
+            "champion": "Amumu",
+            "kills": 1,
+            "deaths": 0,
+            "assists": 0,
+            "damage": 800,
+            "cs": 129,
+            "vision": 14,
+            "gold_earned": 5865,
+            "damage_taken": 9321,
+            "damage_mitigated": 7343,
+            "objective_damage": 26287,
+            "turret_damage": 0,
+            "turret_takedowns": 0,
+            "turret_plates": 0,
+            "cc_score": 4,
+            "effective_heal_shield": 0.0,
+            "wards_placed": 5,
+            "wards_killed": 1,
+            "control_wards_placed": 0,
+            "kill_participation": 0.167,
+            "team_damage_pct": 0.038,
+            "damage_taken_pct": 0.237,
+            "solo_kills": 0,
+            "outnumbered_kills": 0,
+            "dragon_takedowns": 1,
+            "baron_takedowns": 0,
+            "rift_herald_takedowns": 1,
+            "void_monster_kills": 4,
+            "objectives_stolen": 0,
+            "save_ally_from_death": 0,
+            "immobilize_and_kill_with_ally": 1,
+            "pick_kill_with_ally": 1,
+            "laning_gold_xp_advantage": 0,
+            "max_cs_advantage": 23.0,
+            "max_level_lead": 2,
+            "timeline": {
+              "early_deaths": 0,
+              "mid_deaths": 0,
+              "late_deaths": 0,
+              "pre_objective_deaths": 0,
+              "gold_diff_10": 370,
+              "cs_diff_10": 22,
+              "gold_diff_15": -76,
+              "cs_diff_15": 6
+            },
+            "rating": 52.8,
+            "role_rating": 53.1,
+            "archetype_rating": 52.4,
+            "grade": "C",
+            "archetype": "vanguard",
+            "parent_class": "Tank",
+            "archetype_label": "Vanguard",
+            "highlight": "AFK Farming",
+            "short_tip": "✓ Clean game — AFK Farming",
+            "coaching": {
+              "death_penalty": 0.0,
+              "deaths_per_10m": 0.0,
+              "outcome_adj": 2.5,
+              "pillar_impacts": [
+                {
+                  "pillar": "utility",
+                  "label": "Utility & Setup",
+                  "score": 14.3,
+                  "weight_pct": 14.7,
+                  "impact_vs_avg": -7.5
+                },
+                {
+                  "pillar": "damage",
+                  "label": "Damage Output",
+                  "score": 17.2,
+                  "weight_pct": 11.3,
+                  "impact_vs_avg": -5.4
+                },
+                {
+                  "pillar": "combat",
+                  "label": "Combat & KDA",
+                  "score": 40.4,
+                  "weight_pct": 20.2,
+                  "impact_vs_avg": -5.0
+                },
+                {
+                  "pillar": "frontline",
+                  "label": "Frontline & Survivability",
+                  "score": 64.8,
+                  "weight_pct": 21.9,
+                  "impact_vs_avg": -0.0
+                },
+                {
+                  "pillar": "objective",
+                  "label": "Objectives & Turrets",
+                  "score": 72.0,
+                  "weight_pct": 22.8,
+                  "impact_vs_avg": 1.6
+                },
+                {
+                  "pillar": "macro_vision",
+                  "label": "CS, Vision & Macro",
+                  "score": 82.1,
+                  "weight_pct": 9.1,
+                  "impact_vs_avg": 1.6
+                }
+              ],
+              "levers": [],
+              "short_tip": "✓ Clean game — AFK Farming",
+              "has_timeline": true
+            },
+            "pillars": {
+              "combat": 40.4,
+              "damage": 17.2,
+              "objective": 72.0,
+              "frontline": 64.8,
+              "utility": 14.3,
+              "macro_vision": 82.1
+            }
+          },
+          "Mid": {
+            "player": "Aditya",
+            "is_squad": true,
+            "champion": "Syndra",
+            "kills": 0,
+            "deaths": 4,
+            "assists": 0,
+            "damage": 4600,
+            "cs": 118,
+            "vision": 1,
+            "gold_earned": 5160,
+            "damage_taken": 8038,
+            "damage_mitigated": 3051,
+            "objective_damage": 3024,
+            "turret_damage": 3024,
+            "turret_takedowns": 0,
+            "turret_plates": 3,
+            "cc_score": 11,
+            "effective_heal_shield": 0.0,
+            "wards_placed": 3,
+            "wards_killed": 0,
+            "control_wards_placed": 0,
+            "kill_participation": 0.0,
+            "team_damage_pct": 0.218,
+            "damage_taken_pct": 0.205,
+            "solo_kills": 0,
+            "outnumbered_kills": 0,
+            "dragon_takedowns": 0,
+            "baron_takedowns": 0,
+            "rift_herald_takedowns": 0,
+            "void_monster_kills": 0,
+            "objectives_stolen": 0,
+            "save_ally_from_death": 0,
+            "immobilize_and_kill_with_ally": 0,
+            "pick_kill_with_ally": 0,
+            "laning_gold_xp_advantage": 0,
+            "max_cs_advantage": 4.0,
+            "max_level_lead": 1,
+            "timeline": {
+              "early_deaths": 4,
+              "mid_deaths": 0,
+              "late_deaths": 0,
+              "pre_objective_deaths": 1,
+              "gold_diff_10": -1218,
+              "cs_diff_10": -28,
+              "gold_diff_15": -2289,
+              "cs_diff_15": -32
+            },
+            "rating": 37.7,
+            "role_rating": 37.9,
+            "archetype_rating": 37.6,
+            "grade": "F",
+            "archetype": "burst",
+            "parent_class": "Mage",
+            "archetype_label": "Burst Mage",
+            "highlight": "Backpack",
+            "short_tip": "↑ Early lane (-2289g @15m)",
+            "coaching": {
+              "death_penalty": 2.6,
+              "deaths_per_10m": 2.4,
+              "outcome_adj": 2.5,
+              "pillar_impacts": [
+                {
+                  "pillar": "combat",
+                  "label": "Combat & KDA",
+                  "score": 14.6,
+                  "weight_pct": 26.0,
+                  "impact_vs_avg": -13.1
+                },
+                {
+                  "pillar": "damage",
+                  "label": "Damage Output",
+                  "score": 45.8,
+                  "weight_pct": 33.8,
+                  "impact_vs_avg": -6.5
+                },
+                {
+                  "pillar": "utility",
+                  "label": "Utility & Setup",
+                  "score": 27.4,
+                  "weight_pct": 12.0,
+                  "impact_vs_avg": -4.5
+                },
+                {
+                  "pillar": "macro_vision",
+                  "label": "CS, Vision & Macro",
+                  "score": 50.9,
+                  "weight_pct": 12.0,
+                  "impact_vs_avg": -1.7
+                },
+                {
+                  "pillar": "frontline",
+                  "label": "Frontline & Survivability",
+                  "score": 43.2,
+                  "weight_pct": 5.1,
+                  "impact_vs_avg": -1.1
+                },
+                {
+                  "pillar": "objective",
+                  "label": "Objectives & Turrets",
+                  "score": 62.5,
+                  "weight_pct": 11.1,
+                  "impact_vs_avg": -0.3
+                }
+              ],
+              "levers": [
+                {
+                  "key": "lane_deficit_15",
+                  "category": "Laning Phase (0–15m)",
+                  "title": "Tighten Early Laning",
+                  "observed": "-2289g @15m",
+                  "target": "Even or ahead @15m",
+                  "est_rating_gain": 6.5,
+                  "severity": "high",
+                  "detail": "Fell behind lane opponent by -2289g @15m; focus on wave control and early recall timings.",
+                  "short_cue": "↑ Early lane (-2289g @15m)"
+                },
+                {
+                  "key": "low_dpm",
+                  "category": "Damage Output",
+                  "title": "Increase Damage Share",
+                  "observed": "275 DPM",
+                  "target": "740 DPM (burst)",
+                  "est_rating_gain": 5.5,
+                  "severity": "high",
+                  "detail": "Dealt 275 DPM vs. 740 burst target — look for safer poke/uptime in skirmishes.",
+                  "short_cue": "↑ DPM (275 vs 740)"
+                },
+                {
+                  "key": "low_vision",
+                  "category": "Vision Control",
+                  "title": "Boost Vision Score",
+                  "observed": "0.06 vis/m",
+                  "target": "0.80 vis/m (Mid)",
+                  "est_rating_gain": 2.8,
+                  "severity": "high",
+                  "detail": "Vision score 0.06/min vs. 0.80/min Mid target — drop wards before objective setups.",
+                  "short_cue": "↑ Vision (0.06 vs 0.80/m)"
+                }
+              ],
+              "short_tip": "↑ Early lane (-2289g @15m)",
+              "has_timeline": true
+            },
+            "pillars": {
+              "combat": 14.6,
+              "damage": 45.8,
+              "objective": 62.5,
+              "frontline": 43.2,
+              "utility": 27.4,
+              "macro_vision": 50.9
+            }
+          },
+          "Bot": {
+            "player": "benji#VID",
+            "is_squad": false,
+            "champion": "Caitlyn",
+            "kills": 0,
+            "deaths": 1,
+            "assists": 1,
+            "damage": 3452,
+            "cs": 165,
+            "vision": 3,
+            "gold_earned": 6637,
+            "damage_taken": 5100,
+            "damage_mitigated": 2001,
+            "objective_damage": 8322,
+            "turret_damage": 8322,
+            "turret_takedowns": 1,
+            "turret_plates": 6,
+            "cc_score": 1,
+            "effective_heal_shield": 134.2,
+            "wards_placed": 5,
+            "wards_killed": 0,
+            "control_wards_placed": 0,
+            "kill_participation": 0.167,
+            "team_damage_pct": 0.163,
+            "damage_taken_pct": 0.13,
+            "solo_kills": 0,
+            "outnumbered_kills": 0,
+            "dragon_takedowns": 0,
+            "baron_takedowns": 0,
+            "rift_herald_takedowns": 0,
+            "void_monster_kills": 0,
+            "objectives_stolen": 0,
+            "save_ally_from_death": 0,
+            "immobilize_and_kill_with_ally": 0,
+            "pick_kill_with_ally": 1,
+            "laning_gold_xp_advantage": 0,
+            "max_cs_advantage": 25.0,
+            "max_level_lead": 1,
+            "timeline": {
+              "early_deaths": 1,
+              "mid_deaths": 0,
+              "late_deaths": 0,
+              "pre_objective_deaths": 0,
+              "gold_diff_10": -522,
+              "cs_diff_10": 11,
+              "gold_diff_15": 260,
+              "cs_diff_15": 22
+            },
+            "rating": 50.7,
+            "role_rating": 50.2,
+            "archetype_rating": 51.3,
+            "grade": "C",
+            "archetype": "marksman",
+            "parent_class": "Marksman",
+            "archetype_label": "Marksman",
+            "highlight": "AFK Farming",
+            "short_tip": "↑ DPM (207 vs 780)",
+            "coaching": {
+              "death_penalty": 0.0,
+              "deaths_per_10m": 0.6,
+              "outcome_adj": 2.5,
+              "pillar_impacts": [
+                {
+                  "pillar": "damage",
+                  "label": "Damage Output",
+                  "score": 33.6,
+                  "weight_pct": 36.9,
+                  "impact_vs_avg": -11.6
+                },
+                {
+                  "pillar": "combat",
+                  "label": "Combat & KDA",
+                  "score": 40.1,
+                  "weight_pct": 26.0,
+                  "impact_vs_avg": -6.5
+                },
+                {
+                  "pillar": "utility",
+                  "label": "Utility & Setup",
+                  "score": 9.1,
+                  "weight_pct": 5.1,
+                  "impact_vs_avg": -2.9
+                },
+                {
+                  "pillar": "frontline",
+                  "label": "Frontline & Survivability",
+                  "score": 42.7,
+                  "weight_pct": 3.1,
+                  "impact_vs_avg": -0.7
+                },
+                {
+                  "pillar": "macro_vision",
+                  "label": "CS, Vision & Macro",
+                  "score": 70.7,
+                  "weight_pct": 14.9,
+                  "impact_vs_avg": 0.8
+                },
+                {
+                  "pillar": "objective",
+                  "label": "Objectives & Turrets",
+                  "score": 93.2,
+                  "weight_pct": 14.0,
+                  "impact_vs_avg": 3.9
+                }
+              ],
+              "levers": [
+                {
+                  "key": "low_dpm",
+                  "category": "Damage Output",
+                  "title": "Increase Damage Share",
+                  "observed": "207 DPM",
+                  "target": "780 DPM (marksman)",
+                  "est_rating_gain": 7.1,
+                  "severity": "high",
+                  "detail": "Dealt 207 DPM vs. 780 marksman target — look for safer poke/uptime in skirmishes.",
+                  "short_cue": "↑ DPM (207 vs 780)"
+                },
+                {
+                  "key": "low_vision",
+                  "category": "Vision Control",
+                  "title": "Boost Vision Score",
+                  "observed": "0.18 vis/m",
+                  "target": "0.75 vis/m (Bot)",
+                  "est_rating_gain": 2.5,
+                  "severity": "high",
+                  "detail": "Vision score 0.18/min vs. 0.75/min Bot target — drop wards before objective setups.",
+                  "short_cue": "↑ Vision (0.18 vs 0.75/m)"
+                }
+              ],
+              "short_tip": "↑ DPM (207 vs 780)",
+              "has_timeline": true
+            },
+            "pillars": {
+              "combat": 40.1,
+              "damage": 33.6,
+              "objective": 93.2,
+              "frontline": 42.7,
+              "utility": 9.1,
+              "macro_vision": 70.7
+            }
+          },
+          "Support": {
+            "player": "Aurelion Swole",
+            "is_squad": true,
+            "champion": "Nami",
+            "kills": 0,
+            "deaths": 1,
+            "assists": 1,
+            "damage": 2629,
+            "cs": 26,
+            "vision": 47,
+            "gold_earned": 4026,
+            "damage_taken": 5145,
+            "damage_mitigated": 2329,
+            "objective_damage": 2913,
+            "turret_damage": 320,
+            "turret_takedowns": 0,
+            "turret_plates": 2,
+            "cc_score": 7,
+            "effective_heal_shield": 1550.6,
+            "wards_placed": 18,
+            "wards_killed": 7,
+            "control_wards_placed": 2,
+            "kill_participation": 0.167,
+            "team_damage_pct": 0.124,
+            "damage_taken_pct": 0.131,
+            "solo_kills": 0,
+            "outnumbered_kills": 0,
+            "dragon_takedowns": 1,
+            "baron_takedowns": 0,
+            "rift_herald_takedowns": 1,
+            "void_monster_kills": 1,
+            "objectives_stolen": 0,
+            "save_ally_from_death": 0,
+            "immobilize_and_kill_with_ally": 1,
+            "pick_kill_with_ally": 1,
+            "laning_gold_xp_advantage": 0,
+            "max_cs_advantage": 1.0,
+            "max_level_lead": 1,
+            "timeline": {
+              "early_deaths": 1,
+              "mid_deaths": 0,
+              "late_deaths": 0,
+              "pre_objective_deaths": 0,
+              "gold_diff_10": -287,
+              "cs_diff_10": -1,
+              "gold_diff_15": -733,
+              "cs_diff_15": -25
+            },
+            "rating": 54.3,
+            "role_rating": 55.3,
+            "archetype_rating": 53.0,
+            "grade": "C",
+            "archetype": "enchanter",
+            "parent_class": "Controller",
+            "archetype_label": "Enchanter",
+            "highlight": "Backpack",
+            "short_tip": "✓ Clean game — Backpack",
+            "coaching": {
+              "death_penalty": 0.0,
+              "deaths_per_10m": 0.6,
+              "outcome_adj": 2.5,
+              "pillar_impacts": [
+                {
+                  "pillar": "utility",
+                  "label": "Utility & Setup",
+                  "score": 25.7,
+                  "weight_pct": 33.4,
+                  "impact_vs_avg": -13.1
+                },
+                {
+                  "pillar": "combat",
+                  "label": "Combat & KDA",
+                  "score": 38.5,
+                  "weight_pct": 19.1,
+                  "impact_vs_avg": -5.1
+                },
+                {
+                  "pillar": "frontline",
+                  "label": "Frontline & Survivability",
+                  "score": 45.3,
+                  "weight_pct": 9.3,
+                  "impact_vs_avg": -1.8
+                },
+                {
+                  "pillar": "objective",
+                  "label": "Objectives & Turrets",
+                  "score": 59.2,
+                  "weight_pct": 7.1,
+                  "impact_vs_avg": -0.4
+                },
+                {
+                  "pillar": "damage",
+                  "label": "Damage Output",
+                  "score": 65.4,
+                  "weight_pct": 6.2,
+                  "impact_vs_avg": 0.0
+                },
+                {
+                  "pillar": "macro_vision",
+                  "label": "CS, Vision & Macro",
+                  "score": 94.0,
+                  "weight_pct": 24.9,
+                  "impact_vs_avg": 7.2
+                }
+              ],
+              "levers": [],
+              "short_tip": "✓ Clean game — Backpack",
+              "has_timeline": true
+            },
+            "pillars": {
+              "combat": 38.5,
+              "damage": 65.4,
+              "objective": 59.2,
+              "frontline": 45.3,
+              "utility": 25.7,
+              "macro_vision": 94.0
+            }
+          }
+        },
+        "mvp_rating": 54.3
+      },
       {
         "match_id": "NA1_5705146129",
         "date": "2026-12-25 05:22",
@@ -151038,26 +151711,42 @@
             "linked_at": "2026-11-15T05:30:10.091062"
           }
         ],
-        "games": 49,
-        "wins": 24,
+        "games": 50,
+        "wins": 25,
         "losses": 25,
-        "win_rate": 49.0,
-        "kda": 2.99,
-        "avg_rating": 82.4,
+        "win_rate": 50.0,
+        "kda": 2.98,
+        "avg_rating": 81.8,
         "grade": "S",
-        "mvps": 31,
+        "mvps": 32,
         "main_role": "Bot",
         "kills": 350,
-        "deaths": 266,
-        "assists": 445,
+        "deaths": 267,
+        "assists": 446,
         "roles_played": {
-          "Support": 10,
+          "Support": 11,
           "Mid": 11,
           "Top": 7,
           "Jungle": 6,
           "Bot": 15
         },
         "recent_matches": [
+          {
+            "match_id": "NA1_5705177171",
+            "date": "2026-12-25 05:53",
+            "mode": "Normal Draft",
+            "result": "WIN",
+            "role": "Support",
+            "champion": "Nami",
+            "kills": 0,
+            "deaths": 1,
+            "assists": 1,
+            "rating": 54.3,
+            "grade": "C",
+            "highlight": "Backpack",
+            "short_tip": "✓ Clean game — Backpack",
+            "is_mvp": true
+          },
           {
             "match_id": "NA1_5705146129",
             "date": "2026-12-25 05:22",
@@ -151844,12 +152533,12 @@
           }
         ],
         "pillars_avg": {
-          "combat": 82.0,
-          "damage": 83.9,
-          "objective": 83.8,
-          "frontline": 76.8,
-          "utility": 74.0,
-          "macro_vision": 84.3
+          "combat": 81.1,
+          "damage": 83.5,
+          "objective": 83.3,
+          "frontline": 76.1,
+          "utility": 73.0,
+          "macro_vision": 84.5
         },
         "champion_pool": [
           {
@@ -152153,6 +152842,21 @@
             "primary_role": "Support"
           },
           {
+            "champion": "Nami",
+            "role": "Support",
+            "archetype": "enchanter",
+            "games": 1,
+            "wins": 1,
+            "losses": 0,
+            "win_rate": 100.0,
+            "kda": 1.0,
+            "avg_kills": 0.0,
+            "avg_deaths": 1.0,
+            "avg_assists": 1.0,
+            "avg_rating": 54.3,
+            "primary_role": "Support"
+          },
+          {
             "champion": "Nasus",
             "role": "Top",
             "archetype": "juggernaut",
@@ -152185,8 +152889,8 @@
         ],
         "coaching": {
           "player": "Aurelion Swole",
-          "games_analyzed": 49,
-          "wins": 24,
+          "games_analyzed": 50,
+          "wins": 25,
           "losses": 25,
           "top_focus_areas": [
             {
@@ -152194,46 +152898,46 @@
               "category": "Late-Game Positioning",
               "title": "Protect Late-Game Life",
               "occurrences": 17,
-              "games_analyzed": 49,
-              "frequency_pct": 34.7,
+              "games_analyzed": 50,
+              "frequency_pct": 34.0,
               "avg_est_gain": 4.5,
               "priority_score": 76.5,
-              "summary": "Flagged in 17/49 games (35%), avg +4.5 rating upside. Recorded 2 deaths past 25 minutes — late picks swing Baron/Soul fights."
+              "summary": "Flagged in 17/50 games (34%), avg +4.5 rating upside. Recorded 2 deaths past 25 minutes — late picks swing Baron/Soul fights."
             },
             {
               "key": "excess_deaths",
               "category": "Survivability",
               "title": "Cut Excess Deaths",
               "occurrences": 11,
-              "games_analyzed": 49,
-              "frequency_pct": 22.4,
+              "games_analyzed": 50,
+              "frequency_pct": 22.0,
               "avg_est_gain": 5.1,
               "priority_score": 56.1,
-              "summary": "Flagged in 11/49 games (22%), avg +5.1 rating upside. Died 2.4/10m (threshold 2.0/10m), directly costing -2.1 rating pts."
+              "summary": "Flagged in 11/50 games (22%), avg +5.1 rating upside. Died 2.4/10m (threshold 2.0/10m), directly costing -2.1 rating pts."
             },
             {
               "key": "pre_obj_deaths",
               "category": "Objective Timing",
               "title": "Avoid Pre-Objective Deaths",
               "occurrences": 9,
-              "games_analyzed": 49,
-              "frequency_pct": 18.4,
+              "games_analyzed": 50,
+              "frequency_pct": 18.0,
               "avg_est_gain": 5.1,
               "priority_score": 45.9,
-              "summary": "Flagged in 9/49 games (18%), avg +5.1 rating upside. Died 2 times within 60s before an epic monster — avoid face-checking or overextending on spawn timers."
+              "summary": "Flagged in 9/50 games (18%), avg +5.1 rating upside. Died 2 times within 60s before an epic monster — avoid face-checking or overextending on spawn timers."
             }
           ],
           "win_vs_loss": {
             "wins": {
-              "games": 24,
-              "avg_rating": 90.3,
-              "deaths_per_10m": 1.28,
+              "games": 25,
+              "avg_rating": 88.8,
+              "deaths_per_10m": 1.26,
               "cspm": 7.9,
-              "vspm": 1.1,
-              "kp_pct": 55.5,
-              "dpm": 929.0,
-              "gold_diff_15": 526.0,
-              "cs_diff_15": 13.1
+              "vspm": 1.16,
+              "kp_pct": 53.9,
+              "dpm": 898.0,
+              "gold_diff_15": 442.0,
+              "cs_diff_15": 10.5
             },
             "losses": {
               "games": 25,
@@ -152249,23 +152953,23 @@
             "biggest_loss_drop": "Deaths jump from 1.3 to 2.2/10m in losses"
           },
           "death_profile": {
-            "games_with_timeline": 29,
-            "early_deaths_avg": 1.62,
-            "mid_deaths_avg": 2.14,
-            "late_deaths_avg": 1.52,
-            "pre_objective_deaths_avg": 1.14,
-            "avg_gold_diff_10": 196.0,
-            "avg_cs_diff_10": 3.6,
-            "avg_gold_diff_15": 388.0,
-            "avg_cs_diff_15": 9.1
+            "games_with_timeline": 30,
+            "early_deaths_avg": 1.6,
+            "mid_deaths_avg": 2.07,
+            "late_deaths_avg": 1.47,
+            "pre_objective_deaths_avg": 1.1,
+            "avg_gold_diff_10": 180.0,
+            "avg_cs_diff_10": 3.4,
+            "avg_gold_diff_15": 351.0,
+            "avg_cs_diff_15": 7.9
           },
           "role_fit": {
             "primary_role": "Bot",
             "on_role_games": 15,
-            "off_role_games": 34,
+            "off_role_games": 35,
             "on_role_avg": 84.5,
-            "off_role_avg": 81.5,
-            "delta": 3.0
+            "off_role_avg": 80.7,
+            "delta": 3.8
           },
           "champion_fit": {
             "best_pick": {
@@ -152295,7 +152999,7 @@
         "accounts": [
           {
             "riot_id": "Froatsy#BGS",
-            "linked_at": "2026-12-25T05:23:32.707816"
+            "linked_at": "2026-12-25T05:55:32.626939"
           }
         ],
         "games": 22,
@@ -153003,7 +153707,7 @@
         "accounts": [
           {
             "riot_id": "Dominital#NA1",
-            "linked_at": "2026-12-25T05:23:32.707804"
+            "linked_at": "2026-12-25T05:55:32.626929"
           }
         ],
         "games": 82,
@@ -159098,7 +159802,7 @@
         "accounts": [
           {
             "riot_id": "Lexyg33#8183",
-            "linked_at": "2026-12-25T05:23:32.707833"
+            "linked_at": "2026-12-25T05:55:32.626951"
           }
         ],
         "games": 14,
@@ -159569,7 +160273,7 @@
         "accounts": [
           {
             "riot_id": "Mycroft Holmes#NA1",
-            "linked_at": "2026-12-25T05:23:32.707769"
+            "linked_at": "2026-12-25T05:55:32.626877"
           }
         ],
         "games": 110,
@@ -161850,7 +162554,7 @@
         "accounts": [
           {
             "riot_id": "Cotterly#02020",
-            "linked_at": "2026-12-25T05:23:32.707781"
+            "linked_at": "2026-12-25T05:55:32.626890"
           }
         ],
         "games": 122,
@@ -164156,28 +164860,44 @@
         "accounts": [
           {
             "riot_id": "Ace112358#NA1",
-            "linked_at": "2026-12-25T05:23:32.707746"
+            "linked_at": "2026-12-25T05:55:32.626831"
           }
         ],
-        "games": 91,
-        "wins": 44,
+        "games": 92,
+        "wins": 45,
         "losses": 47,
-        "win_rate": 48.4,
-        "kda": 1.86,
-        "avg_rating": 69.2,
+        "win_rate": 48.9,
+        "kda": 1.85,
+        "avg_rating": 68.8,
         "grade": "A",
         "mvps": 14,
         "main_role": "Top",
         "kills": 506,
-        "deaths": 559,
+        "deaths": 563,
         "assists": 536,
         "roles_played": {
+          "Mid": 12,
           "Top": 40,
           "Bot": 39,
-          "Mid": 11,
           "Jungle": 1
         },
         "recent_matches": [
+          {
+            "match_id": "NA1_5705177171",
+            "date": "2026-12-25 05:53",
+            "mode": "Normal Draft",
+            "result": "WIN",
+            "role": "Mid",
+            "champion": "Syndra",
+            "kills": 0,
+            "deaths": 4,
+            "assists": 0,
+            "rating": 37.7,
+            "grade": "F",
+            "highlight": "Backpack",
+            "short_tip": "↑ Early lane (-2289g @15m)",
+            "is_mvp": false
+          },
           {
             "match_id": "NA1_5705146129",
             "date": "2026-12-25 05:22",
@@ -165636,12 +166356,12 @@
           }
         ],
         "pillars_avg": {
-          "combat": 64.2,
-          "damage": 69.1,
-          "objective": 86.5,
-          "frontline": 70.9,
-          "utility": 53.8,
-          "macro_vision": 71.0
+          "combat": 63.6,
+          "damage": 68.9,
+          "objective": 86.2,
+          "frontline": 70.6,
+          "utility": 53.5,
+          "macro_vision": 70.8
         },
         "champion_pool": [
           {
@@ -165750,6 +166470,21 @@
             "primary_role": "Mid"
           },
           {
+            "champion": "Syndra",
+            "role": "Mid",
+            "archetype": "burst",
+            "games": 3,
+            "wins": 3,
+            "losses": 0,
+            "win_rate": 100.0,
+            "kda": 1.25,
+            "avg_kills": 3.3,
+            "avg_deaths": 6.7,
+            "avg_assists": 5.0,
+            "avg_rating": 53.8,
+            "primary_role": "Mid"
+          },
+          {
             "champion": "Galio",
             "role": "Mid",
             "archetype": "warden",
@@ -165808,21 +166543,6 @@
             "avg_assists": 8.0,
             "avg_rating": 69.5,
             "primary_role": "Top"
-          },
-          {
-            "champion": "Syndra",
-            "role": "Mid",
-            "archetype": "burst",
-            "games": 2,
-            "wins": 2,
-            "losses": 0,
-            "win_rate": 100.0,
-            "kda": 1.56,
-            "avg_kills": 5.0,
-            "avg_deaths": 8.0,
-            "avg_assists": 7.5,
-            "avg_rating": 61.9,
-            "primary_role": "Mid"
           },
           {
             "champion": "TwistedFate",
@@ -166187,8 +166907,8 @@
         ],
         "coaching": {
           "player": "Aditya",
-          "games_analyzed": 91,
-          "wins": 44,
+          "games_analyzed": 92,
+          "wins": 45,
           "losses": 47,
           "top_focus_areas": [
             {
@@ -166196,46 +166916,46 @@
               "category": "Survivability",
               "title": "Cut Excess Deaths",
               "occurrences": 27,
-              "games_analyzed": 91,
-              "frequency_pct": 29.7,
+              "games_analyzed": 92,
+              "frequency_pct": 29.3,
               "avg_est_gain": 5.1,
               "priority_score": 137.7,
-              "summary": "Flagged in 27/91 games (30%), avg +5.1 rating upside. Died 3.7/10m (threshold 2.0/10m), directly costing -7.8 rating pts."
+              "summary": "Flagged in 27/92 games (29%), avg +5.1 rating upside. Died 3.7/10m (threshold 2.0/10m), directly costing -7.8 rating pts."
             },
             {
               "key": "low_dpm",
               "category": "Damage Output",
               "title": "Increase Damage Share",
-              "occurrences": 34,
-              "games_analyzed": 91,
-              "frequency_pct": 37.4,
+              "occurrences": 35,
+              "games_analyzed": 92,
+              "frequency_pct": 38.0,
               "avg_est_gain": 3.6,
-              "priority_score": 122.4,
-              "summary": "Flagged in 34/91 games (37%), avg +3.6 rating upside. Dealt 479 DPM vs. 740 burst target — look for safer poke/uptime in skirmishes."
+              "priority_score": 126.0,
+              "summary": "Flagged in 35/92 games (38%), avg +3.6 rating upside. Dealt 275 DPM vs. 740 burst target — look for safer poke/uptime in skirmishes."
             },
             {
               "key": "low_vision",
               "category": "Vision Control",
               "title": "Boost Vision Score",
-              "occurrences": 48,
-              "games_analyzed": 91,
-              "frequency_pct": 52.7,
-              "avg_est_gain": 1.8,
-              "priority_score": 86.4,
-              "summary": "Flagged in 48/91 games (53%), avg +1.8 rating upside. Vision score 0.49/min vs. 0.75/min Top target — drop wards before objective setups."
+              "occurrences": 49,
+              "games_analyzed": 92,
+              "frequency_pct": 53.3,
+              "avg_est_gain": 1.9,
+              "priority_score": 93.1,
+              "summary": "Flagged in 49/92 games (53%), avg +1.9 rating upside. Vision score 0.06/min vs. 0.80/min Mid target — drop wards before objective setups."
             }
           ],
           "win_vs_loss": {
             "wins": {
-              "games": 44,
-              "avg_rating": 78.3,
-              "deaths_per_10m": 1.53,
+              "games": 45,
+              "avg_rating": 77.4,
+              "deaths_per_10m": 1.55,
               "cspm": 7.3,
-              "vspm": 0.58,
-              "kp_pct": 35.8,
-              "dpm": 739.0,
-              "gold_diff_15": -259.0,
-              "cs_diff_15": -2.6
+              "vspm": 0.56,
+              "kp_pct": 35.0,
+              "dpm": 728.0,
+              "gold_diff_15": -356.0,
+              "cs_diff_15": -4.0
             },
             "losses": {
               "games": 47,
@@ -166248,26 +166968,26 @@
               "gold_diff_15": -462.0,
               "cs_diff_15": -4.9
             },
-            "biggest_loss_drop": "Deaths jump from 1.5 to 2.3/10m in losses"
+            "biggest_loss_drop": "Deaths jump from 1.6 to 2.3/10m in losses"
           },
           "death_profile": {
-            "games_with_timeline": 31,
-            "early_deaths_avg": 2.03,
-            "mid_deaths_avg": 2.16,
-            "late_deaths_avg": 1.81,
+            "games_with_timeline": 32,
+            "early_deaths_avg": 2.09,
+            "mid_deaths_avg": 2.09,
+            "late_deaths_avg": 1.75,
             "pre_objective_deaths_avg": 1.19,
-            "avg_gold_diff_10": -285.0,
-            "avg_cs_diff_10": -3.0,
-            "avg_gold_diff_15": -331.0,
-            "avg_cs_diff_15": -3.4
+            "avg_gold_diff_10": -314.0,
+            "avg_cs_diff_10": -3.8,
+            "avg_gold_diff_15": -392.0,
+            "avg_cs_diff_15": -4.3
           },
           "role_fit": {
             "primary_role": "Top",
             "on_role_games": 40,
-            "off_role_games": 51,
+            "off_role_games": 52,
             "on_role_avg": 74.7,
-            "off_role_avg": 64.8,
-            "delta": 9.9
+            "off_role_avg": 64.3,
+            "delta": 10.4
           },
           "champion_fit": {
             "best_pick": {
@@ -166278,11 +166998,11 @@
               "avg_rating": 82.4
             },
             "weakest_pick": {
-              "champion": "Draven",
-              "role": "Bot",
-              "games": 2,
-              "win_rate": 50.0,
-              "avg_rating": 57.0
+              "champion": "Syndra",
+              "role": "Mid",
+              "games": 3,
+              "win_rate": 100.0,
+              "avg_rating": 53.8
             }
           }
         }
@@ -166297,29 +167017,45 @@
         "accounts": [
           {
             "riot_id": "enkryptos#NA1",
-            "linked_at": "2026-12-25T05:23:32.707793"
+            "linked_at": "2026-12-25T05:55:32.626919"
           }
         ],
-        "games": 118,
-        "wins": 56,
+        "games": 119,
+        "wins": 57,
         "losses": 62,
-        "win_rate": 47.5,
+        "win_rate": 47.9,
         "kda": 2.07,
-        "avg_rating": 68.6,
+        "avg_rating": 68.5,
         "grade": "A",
         "mvps": 20,
         "main_role": "Bot",
-        "kills": 703,
+        "kills": 704,
         "deaths": 810,
         "assists": 976,
         "roles_played": {
+          "Jungle": 28,
           "Bot": 30,
-          "Jungle": 27,
           "Mid": 16,
           "Support": 23,
           "Top": 22
         },
         "recent_matches": [
+          {
+            "match_id": "NA1_5705177171",
+            "date": "2026-12-25 05:53",
+            "mode": "Normal Draft",
+            "result": "WIN",
+            "role": "Jungle",
+            "champion": "Amumu",
+            "kills": 1,
+            "deaths": 0,
+            "assists": 0,
+            "rating": 52.8,
+            "grade": "C",
+            "highlight": "AFK Farming",
+            "short_tip": "✓ Clean game — AFK Farming",
+            "is_mvp": false
+          },
           {
             "match_id": "NA1_5705112222",
             "date": "2026-12-25 04:37",
@@ -168210,12 +168946,12 @@
           }
         ],
         "pillars_avg": {
-          "combat": 68.4,
-          "damage": 71.4,
+          "combat": 68.2,
+          "damage": 71.0,
           "objective": 79.1,
-          "frontline": 69.9,
-          "utility": 64.1,
-          "macro_vision": 69.1
+          "frontline": 69.8,
+          "utility": 63.7,
+          "macro_vision": 69.2
         },
         "champion_pool": [
           {
@@ -168804,6 +169540,21 @@
             "primary_role": "Top"
           },
           {
+            "champion": "Amumu",
+            "role": "Jungle",
+            "archetype": "vanguard",
+            "games": 1,
+            "wins": 1,
+            "losses": 0,
+            "win_rate": 100.0,
+            "kda": 1.0,
+            "avg_kills": 1.0,
+            "avg_deaths": 0.0,
+            "avg_assists": 0.0,
+            "avg_rating": 52.8,
+            "primary_role": "Jungle"
+          },
+          {
             "champion": "Vi",
             "role": "Jungle",
             "archetype": "diver",
@@ -168971,8 +169722,8 @@
         ],
         "coaching": {
           "player": "enkryptos",
-          "games_analyzed": 118,
-          "wins": 56,
+          "games_analyzed": 119,
+          "wins": 57,
           "losses": 62,
           "top_focus_areas": [
             {
@@ -168980,46 +169731,46 @@
               "category": "Survivability",
               "title": "Cut Excess Deaths",
               "occurrences": 52,
-              "games_analyzed": 118,
-              "frequency_pct": 44.1,
+              "games_analyzed": 119,
+              "frequency_pct": 43.7,
               "avg_est_gain": 6.6,
               "priority_score": 343.2,
-              "summary": "Flagged in 52/118 games (44%), avg +6.6 rating upside. Died 2.5/10m (threshold 2.0/10m), directly costing -3.0 rating pts."
+              "summary": "Flagged in 52/119 games (44%), avg +6.6 rating upside. Died 2.5/10m (threshold 2.0/10m), directly costing -3.0 rating pts."
             },
             {
               "key": "pre_obj_deaths",
               "category": "Objective Timing",
               "title": "Avoid Pre-Objective Deaths",
               "occurrences": 22,
-              "games_analyzed": 118,
-              "frequency_pct": 18.6,
+              "games_analyzed": 119,
+              "frequency_pct": 18.5,
               "avg_est_gain": 5.2,
               "priority_score": 114.4,
-              "summary": "Flagged in 22/118 games (19%), avg +5.2 rating upside. Died 5 times within 60s before an epic monster — avoid face-checking or overextending on spawn timers."
+              "summary": "Flagged in 22/119 games (18%), avg +5.2 rating upside. Died 5 times within 60s before an epic monster — avoid face-checking or overextending on spawn timers."
             },
             {
               "key": "late_deaths",
               "category": "Late-Game Positioning",
               "title": "Protect Late-Game Life",
               "occurrences": 20,
-              "games_analyzed": 118,
-              "frequency_pct": 16.9,
+              "games_analyzed": 119,
+              "frequency_pct": 16.8,
               "avg_est_gain": 5.4,
               "priority_score": 108.0,
-              "summary": "Flagged in 20/118 games (17%), avg +5.4 rating upside. Recorded 3 deaths past 25 minutes — late picks swing Baron/Soul fights."
+              "summary": "Flagged in 20/119 games (17%), avg +5.4 rating upside. Recorded 3 deaths past 25 minutes — late picks swing Baron/Soul fights."
             }
           ],
           "win_vs_loss": {
             "wins": {
-              "games": 56,
-              "avg_rating": 79.3,
-              "deaths_per_10m": 1.79,
-              "cspm": 6.6,
-              "vspm": 0.96,
-              "kp_pct": 48.4,
-              "dpm": 676.0,
-              "gold_diff_15": 258.0,
-              "cs_diff_15": -4.7
+              "games": 57,
+              "avg_rating": 78.9,
+              "deaths_per_10m": 1.76,
+              "cspm": 6.7,
+              "vspm": 0.95,
+              "kp_pct": 47.8,
+              "dpm": 665.0,
+              "gold_diff_15": 245.0,
+              "cs_diff_15": -4.3
             },
             "losses": {
               "games": 62,
@@ -169035,23 +169786,23 @@
             "biggest_loss_drop": "Deaths jump from 1.8 to 2.8/10m in losses"
           },
           "death_profile": {
-            "games_with_timeline": 46,
-            "early_deaths_avg": 2.22,
-            "mid_deaths_avg": 2.7,
-            "late_deaths_avg": 1.67,
-            "pre_objective_deaths_avg": 1.78,
-            "avg_gold_diff_10": -48.0,
-            "avg_cs_diff_10": -0.1,
-            "avg_gold_diff_15": 10.0,
-            "avg_cs_diff_15": -2.0
+            "games_with_timeline": 47,
+            "early_deaths_avg": 2.17,
+            "mid_deaths_avg": 2.64,
+            "late_deaths_avg": 1.64,
+            "pre_objective_deaths_avg": 1.74,
+            "avg_gold_diff_10": -39.0,
+            "avg_cs_diff_10": 0.4,
+            "avg_gold_diff_15": 8.0,
+            "avg_cs_diff_15": -1.8
           },
           "role_fit": {
             "primary_role": "Bot",
             "on_role_games": 30,
-            "off_role_games": 88,
+            "off_role_games": 89,
             "on_role_avg": 72.6,
-            "off_role_avg": 67.3,
-            "delta": 5.3
+            "off_role_avg": 67.1,
+            "delta": 5.5
           },
           "champion_fit": {
             "best_pick": {
@@ -169942,16 +170693,16 @@
           "pair": "Aditya (MID) & enkryptos (JNG)",
           "player_a": "Aditya",
           "player_b": "enkryptos",
-          "games": 1,
-          "wins": 1,
+          "games": 2,
+          "wins": 2,
           "losses": 0,
           "win_rate": 100.0,
-          "combined_kda": 1.15,
-          "synergy_score": 52.2,
+          "combined_kda": 0.94,
+          "synergy_score": 53.1,
           "tier": "B Tier",
           "tag": "Objective Anchors",
-          "avg_duo_rating": 56.0,
-          "coordination_score": 63.9,
+          "avg_duo_rating": 50.6,
+          "coordination_score": 49.5,
           "favorite_combo": "Galio + Diana"
         },
         {
@@ -170805,6 +171556,22 @@
           "avg_duo_rating": 85.0,
           "coordination_score": 82.2,
           "favorite_combo": "Lux + Zac"
+        },
+        {
+          "pair": "Aurelion Swole (SUP) & enkryptos (JNG)",
+          "player_a": "Aurelion Swole",
+          "player_b": "enkryptos",
+          "games": 1,
+          "wins": 1,
+          "losses": 0,
+          "win_rate": 100.0,
+          "combined_kda": 2.0,
+          "synergy_score": 54.4,
+          "tier": "B Tier",
+          "tag": "Objective Anchors",
+          "avg_duo_rating": 53.5,
+          "coordination_score": 54.2,
+          "favorite_combo": "Nami + Amumu"
         },
         {
           "pair": "Julian (SUP) & Aditya (JNG)",
@@ -172188,6 +172955,34 @@
         }
       },
       {
+        "champion": "Nami",
+        "role": "Support",
+        "archetype": "enchanter",
+        "picks": 6,
+        "wins": 2,
+        "losses": 4,
+        "win_rate": 33.3,
+        "kda": 3.05,
+        "avg_kills": 1.0,
+        "avg_deaths": 3.2,
+        "avg_assists": 8.7,
+        "dpm": 281.0,
+        "cspm": 1.1,
+        "vspm": 2.26,
+        "avg_rating": 69.1,
+        "grade": "A",
+        "primary_role": "Support",
+        "roles": {
+          "Support": 6
+        },
+        "top_pilot": "T-Rexa",
+        "pilots": {
+          "Aurelion Swole": 1,
+          "T-Rexa": 4,
+          "Joao/Brazil": 1
+        }
+      },
+      {
         "champion": "Braum",
         "role": "Support",
         "archetype": "warden",
@@ -172292,6 +173087,34 @@
         "pilots": {
           "neetarius": 4,
           "Aditya": 1
+        }
+      },
+      {
+        "champion": "Syndra",
+        "role": "Mid",
+        "archetype": "burst",
+        "picks": 5,
+        "wins": 4,
+        "losses": 1,
+        "win_rate": 80.0,
+        "kda": 0.98,
+        "avg_kills": 3.8,
+        "avg_deaths": 8.4,
+        "avg_assists": 4.4,
+        "dpm": 572.0,
+        "cspm": 6.1,
+        "vspm": 0.64,
+        "avg_rating": 49.2,
+        "grade": "C",
+        "primary_role": "Mid",
+        "roles": {
+          "Mid": 5
+        },
+        "top_pilot": "Aditya",
+        "pilots": {
+          "Aditya": 3,
+          "Joao/Brazil": 1,
+          "enkryptos": 1
         }
       },
       {
@@ -172487,33 +173310,6 @@
         }
       },
       {
-        "champion": "Nami",
-        "role": "Support",
-        "archetype": "enchanter",
-        "picks": 5,
-        "wins": 1,
-        "losses": 4,
-        "win_rate": 20.0,
-        "kda": 3.17,
-        "avg_kills": 1.2,
-        "avg_deaths": 3.6,
-        "avg_assists": 10.2,
-        "dpm": 294.0,
-        "cspm": 1.0,
-        "vspm": 2.21,
-        "avg_rating": 72.0,
-        "grade": "A",
-        "primary_role": "Support",
-        "roles": {
-          "Support": 5
-        },
-        "top_pilot": "T-Rexa",
-        "pilots": {
-          "T-Rexa": 4,
-          "Joao/Brazil": 1
-        }
-      },
-      {
         "champion": "Zoe",
         "role": "Support",
         "archetype": "burst",
@@ -172647,34 +173443,6 @@
           "T-Rexa": 1,
           "(Ry) Zor raak": 1,
           "Joao/Brazil": 2
-        }
-      },
-      {
-        "champion": "Syndra",
-        "role": "Mid",
-        "archetype": "burst",
-        "picks": 4,
-        "wins": 3,
-        "losses": 1,
-        "win_rate": 75.0,
-        "kda": 1.08,
-        "avg_kills": 4.8,
-        "avg_deaths": 9.5,
-        "avg_assists": 5.5,
-        "dpm": 608.0,
-        "cspm": 6.0,
-        "vspm": 0.71,
-        "avg_rating": 52.0,
-        "grade": "C",
-        "primary_role": "Mid",
-        "roles": {
-          "Mid": 4
-        },
-        "top_pilot": "Aditya",
-        "pilots": {
-          "Joao/Brazil": 1,
-          "Aditya": 2,
-          "enkryptos": 1
         }
       },
       {
@@ -173397,6 +174165,34 @@
         "pilots": {
           "enkryptos": 1,
           "Joao/Brazil": 2
+        }
+      },
+      {
+        "champion": "Amumu",
+        "role": "Jungle",
+        "archetype": "vanguard",
+        "picks": 3,
+        "wins": 1,
+        "losses": 2,
+        "win_rate": 33.3,
+        "kda": 1.64,
+        "avg_kills": 2.7,
+        "avg_deaths": 4.7,
+        "avg_assists": 5.0,
+        "dpm": 356.0,
+        "cspm": 5.6,
+        "vspm": 0.69,
+        "avg_rating": 55.2,
+        "grade": "B",
+        "primary_role": "Jungle",
+        "roles": {
+          "Jungle": 3
+        },
+        "top_pilot": "enkryptos",
+        "pilots": {
+          "enkryptos": 1,
+          "Ryan": 1,
+          "Joao/Brazil": 1
         }
       },
       {
@@ -174162,33 +174958,6 @@
         "top_pilot": "Julian",
         "pilots": {
           "Julian": 2
-        }
-      },
-      {
-        "champion": "Amumu",
-        "role": "Jungle",
-        "archetype": "vanguard",
-        "picks": 2,
-        "wins": 0,
-        "losses": 2,
-        "win_rate": 0.0,
-        "kda": 1.57,
-        "avg_kills": 3.5,
-        "avg_deaths": 7.0,
-        "avg_assists": 7.5,
-        "dpm": 453.0,
-        "cspm": 4.9,
-        "vspm": 0.64,
-        "avg_rating": 56.4,
-        "grade": "B",
-        "primary_role": "Jungle",
-        "roles": {
-          "Jungle": 2
-        },
-        "top_pilot": "Ryan",
-        "pilots": {
-          "Ryan": 1,
-          "Joao/Brazil": 1
         }
       },
       {
@@ -175867,10 +176636,10 @@
       },
       {
         "archetype": "vanguard",
-        "picks": 105,
-        "wins": 45,
-        "win_rate": 42.9,
-        "avg_rating": 76.4
+        "picks": 106,
+        "wins": 46,
+        "win_rate": 43.4,
+        "avg_rating": 76.1
       },
       {
         "archetype": "diver",
@@ -175881,10 +176650,10 @@
       },
       {
         "archetype": "burst",
-        "picks": 84,
-        "wins": 41,
-        "win_rate": 48.8,
-        "avg_rating": 70.2
+        "picks": 85,
+        "wins": 42,
+        "win_rate": 49.4,
+        "avg_rating": 69.8
       },
       {
         "archetype": "assassin",
@@ -175930,10 +176699,10 @@
       },
       {
         "archetype": "enchanter",
-        "picks": 27,
-        "wins": 12,
-        "win_rate": 44.4,
-        "avg_rating": 77.7
+        "picks": 28,
+        "wins": 13,
+        "win_rate": 46.4,
+        "avg_rating": 76.8
       },
       {
         "archetype": "specialist",
@@ -175956,25 +176725,25 @@
         "wins": 80
       },
       "Jungle": {
-        "games": 184,
-        "wins": 80
+        "games": 185,
+        "wins": 81
       },
       "Mid": {
-        "games": 166,
-        "wins": 80
+        "games": 167,
+        "wins": 81
       },
       "Bot": {
         "games": 138,
         "wins": 67
       },
       "Support": {
-        "games": 138,
-        "wins": 66
+        "games": 139,
+        "wins": 67
       }
     },
     "squad_coaching": {
-      "games_analyzed": 219,
-      "squad_appearances": 800,
+      "games_analyzed": 220,
+      "squad_appearances": 803,
       "avg_death_penalty": 2.06,
       "top_leaks": [
         {
@@ -175982,7 +176751,7 @@
           "category": "Survivability",
           "title": "Cut Excess Deaths",
           "occurrences": 266,
-          "rate_pct": 33.2,
+          "rate_pct": 33.1,
           "avg_est_gain": 5.8,
           "total_points_impact": 1543.7,
           "top_affected_players": [
@@ -176026,16 +176795,16 @@
           "key": "low_dpm",
           "category": "Damage Output",
           "title": "Increase Damage Share",
-          "occurrences": 151,
+          "occurrences": 152,
           "rate_pct": 18.9,
           "avg_est_gain": 3.2,
-          "total_points_impact": 485.8,
+          "total_points_impact": 491.3,
           "top_affected_players": [
             "Aditya",
             "enkryptos",
             "Ryan"
           ],
-          "summary": "Appears in 151 squad game-slots (19%), costing ~3.2 rating pts when triggered."
+          "summary": "Appears in 152 squad game-slots (19%), costing ~3.2 rating pts when triggered."
         }
       ]
     }
