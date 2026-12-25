@@ -24,14 +24,15 @@
         </div>
       </div>
 
-      <nav class="nav-tabs" role="tablist">
-        <button class="nav-tab active" data-tab="overview">⚡ Overview</button>
-        <button class="nav-tab" data-tab="sessions">📅 Sessions</button>
-        <button class="nav-tab" data-tab="players">🛡️ Players</button>
-        <button class="nav-tab" data-tab="synergies">🤝 Synergies</button>
-        <button class="nav-tab" data-tab="builder">🧠 Squad Builder</button>
-        <button class="nav-tab" data-tab="trends">📈 Meta &amp; Trends</button>
-        <button class="nav-tab" data-tab="faq">📖 FAQ &amp; Feedback</button>
+      <nav class="nav-tabs" aria-label="Dashboard sections">
+        <button type="button" class="nav-tab active" data-tab="overview" id="nav-tab-overview" aria-selected="true">⚡ Overview</button>
+        <button type="button" class="nav-tab" data-tab="sessions" id="nav-tab-sessions" aria-selected="false">📅 Sessions</button>
+        <button type="button" class="nav-tab" data-tab="players" id="nav-tab-players" aria-selected="false">🛡️ Players</button>
+        <button type="button" class="nav-tab" data-tab="badges" id="nav-tab-badges" aria-selected="false">🏅 Badges</button>
+        <button type="button" class="nav-tab" data-tab="synergies" id="nav-tab-synergies" aria-selected="false">🤝 Synergies</button>
+        <button type="button" class="nav-tab" data-tab="builder" id="nav-tab-builder" aria-selected="false">🧠 Squad Builder</button>
+        <button type="button" class="nav-tab" data-tab="trends" id="nav-tab-trends" aria-selected="false">📈 Meta &amp; Trends</button>
+        <button type="button" class="nav-tab" data-tab="faq" id="nav-tab-faq" aria-selected="false">📖 FAQ &amp; Feedback</button>
       </nav>
 
       <div class="header-controls">
@@ -180,6 +181,29 @@
           <tbody id="players-table-body"></tbody>
         </table>
       </div>
+    </section>
+
+    <!-- TAB 3.5: BADGES LEADERBOARD -->
+    <section id="tab-badges" class="tab-panel" role="tabpanel" aria-labelledby="nav-tab-badges">
+      <div class="section-header" style="margin-top: 0;">
+        <div class="section-title">🏅 Squad Highlight Badge Leaderboards</div>
+        <div class="filter-group">
+          <div class="role-pills" id="badge-category-pills" aria-label="Filter badges by category">
+            <button type="button" class="role-pill active" data-badge-cat="ALL" aria-pressed="true" onclick="setBadgeCategory('ALL')">All (23)</button>
+            <button type="button" class="role-pill" data-badge-cat="positive" aria-pressed="false" onclick="setBadgeCategory('positive')">✨ Positive (13)</button>
+            <button type="button" class="role-pill" data-badge-cat="struggle" aria-pressed="false" onclick="setBadgeCategory('struggle')">💀 Banter / Struggle (8)</button>
+            <button type="button" class="role-pill" data-badge-cat="neutral" aria-pressed="false" onclick="setBadgeCategory('neutral')">😐 Neutral (2)</button>
+          </div>
+          <div class="data-mode-switch" id="badge-sort-toggle" aria-label="Rank badge leaders by">
+            <button type="button" class="mode-btn active" data-badge-sort="count" aria-pressed="true" onclick="setBadgeSortMode('count')">Count</button>
+            <button type="button" class="mode-btn" data-badge-sort="rate" aria-pressed="false" onclick="setBadgeSortMode('rate')">% of Games</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="badges-mode-note" class="badges-mode-note"></div>
+      <div class="kpi-grid" id="badges-kpi-grid"></div>
+      <div id="badges-sections-root"></div>
     </section>
 
     <!-- TAB 4: SYNERGIES -->

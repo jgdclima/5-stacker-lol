@@ -122,27 +122,37 @@ code {
 /* Nav Tabs */
 .nav-tabs {
   display: flex;
-  flex-wrap: wrap;
-  gap: 0.3rem;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  scrollbar-width: none;
+  max-width: 100%;
+  gap: 0.28rem;
   background: rgba(6, 13, 24, 0.65);
   padding: 0.3rem;
   border-radius: var(--radius-md);
   border: 1px solid var(--border-subtle);
 }
 
+.nav-tabs::-webkit-scrollbar {
+  display: none;
+}
+
 .nav-tab {
+  position: relative;
+  flex: none;
   background: transparent;
   border: 1px solid transparent;
   color: var(--text-muted);
-  padding: 0.48rem 0.82rem;
+  padding: 0.48rem 0.78rem;
   border-radius: 7px;
   font-size: 0.84rem;
   font-weight: 600;
   cursor: pointer;
-  transition: all 0.18s ease;
+  white-space: nowrap;
+  transition: color 0.18s ease, background 0.18s ease, border-color 0.18s ease;
   display: flex;
   align-items: center;
-  gap: 0.4rem;
+  gap: 0.38rem;
 }
 
 .nav-tab:hover {
@@ -150,11 +160,28 @@ code {
   background: rgba(200, 170, 110, 0.08);
 }
 
-.nav-tab.active {
+.nav-tab.active,
+.nav-tab[aria-selected="true"] {
   background: linear-gradient(135deg, rgba(200, 170, 110, 0.22), rgba(10, 200, 185, 0.12));
   color: var(--gold-bright);
   border-color: var(--gold-primary);
   box-shadow: 0 0 12px rgba(200, 170, 110, 0.18);
+}
+
+.nav-tab.active::after,
+.nav-tab[aria-selected="true"]::after {
+  content: "";
+  position: absolute;
+  inset: auto 0.55rem 0.12rem;
+  border-block-end: 2px solid var(--cyan-bright);
+}
+
+.nav-tab:focus-visible,
+.role-pill:focus-visible,
+.mode-btn:focus-visible,
+.badge-player-btn:focus-visible {
+  outline: 2px solid var(--cyan-bright);
+  outline-offset: 2px;
 }
 
 /* Header Right Controls */
@@ -674,6 +701,262 @@ input[type="range"] {
   background: rgba(10, 200, 185, 0.11);
   color: var(--cyan-bright);
   border: 1px solid rgba(10, 200, 185, 0.28);
+}
+
+.highlight-chip.positive {
+  background: rgba(10, 200, 185, 0.13);
+  color: var(--cyan-bright);
+  border-color: rgba(10, 200, 185, 0.36);
+}
+
+.highlight-chip.struggle {
+  background: rgba(231, 76, 60, 0.14);
+  color: #fca5a5;
+  border-color: rgba(231, 76, 60, 0.4);
+}
+
+.highlight-chip.neutral {
+  background: rgba(148, 163, 184, 0.12);
+  color: var(--text-muted);
+  border-color: rgba(148, 163, 184, 0.3);
+}
+
+/* Player Card Badge Row */
+.player-badge-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-bottom: 0.7rem;
+}
+
+/* Badges Leaderboard Tab */
+.badges-mode-note {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-bottom: 0.9rem;
+}
+
+.badges-section {
+  margin-bottom: 1.75rem;
+}
+
+.badges-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(295px, 1fr));
+  gap: 1rem;
+}
+
+.badge-lb-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-top: 3px solid var(--cyan-bright);
+  border-radius: var(--radius-lg);
+  padding: 1rem 1.05rem;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.badge-lb-card.positive {
+  border-top-color: var(--cyan-bright);
+}
+
+.badge-lb-card.struggle {
+  border-top-color: var(--loss-red);
+}
+
+.badge-lb-card.neutral {
+  border-top-color: var(--text-dim);
+}
+
+.badge-lb-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.6rem;
+}
+
+.badge-lb-title {
+  font-size: 0.98rem;
+  font-weight: 800;
+  color: var(--gold-bright);
+  line-height: 1.25;
+}
+
+.badge-total-pill {
+  flex-shrink: 0;
+  background: rgba(6, 13, 24, 0.8);
+  border: 1px solid var(--border-gold);
+  color: var(--gold-bright);
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 0.16rem 0.5rem;
+  border-radius: 999px;
+}
+
+.badge-lb-desc {
+  font-size: 0.77rem;
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+
+.badge-leader-block {
+  background: rgba(6, 13, 24, 0.75);
+  border: 1px solid rgba(10, 200, 185, 0.32);
+  border-radius: 9px;
+  padding: 0.55rem 0.7rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.badge-leader-block.struggle {
+  border-color: rgba(231, 76, 60, 0.38);
+}
+
+.badge-leader-block.neutral {
+  border-color: rgba(148, 163, 184, 0.28);
+}
+
+.badge-leader-eyebrow {
+  font-size: 0.66rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--gold-primary);
+}
+
+.badge-leader-row,
+.badge-runner-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 0.82rem;
+}
+
+.badge-runners-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.28rem;
+  padding-top: 0.25rem;
+}
+
+.badge-runner-left {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-width: 0;
+}
+
+.badge-runner-rank {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--text-dim);
+  min-width: 1.4rem;
+}
+
+.badge-player-btn {
+  background: transparent;
+  border: none;
+  padding: 0.1rem 0;
+  font: inherit;
+  color: var(--text-main);
+  font-weight: 600;
+  cursor: pointer;
+  text-align: left;
+  transition: color 0.15s ease;
+}
+
+.badge-player-btn:hover {
+  color: var(--cyan-bright);
+  text-decoration: underline;
+}
+
+.badge-player-btn.leader {
+  color: var(--gold-bright);
+  font-weight: 800;
+}
+
+.badge-earner-metric {
+  white-space: nowrap;
+  font-size: 0.8rem;
+  color: var(--text-main);
+}
+
+.badge-earner-sub {
+  font-size: 0.72rem;
+  color: var(--text-dim);
+}
+
+.badge-empty-note {
+  font-size: 0.78rem;
+  color: var(--text-dim);
+  background: rgba(6, 13, 24, 0.45);
+  border: 1px dashed var(--border-subtle);
+  border-radius: 8px;
+  padding: 0.55rem 0.7rem;
+}
+
+/* Player Modal Badge Breakdown */
+.modal-badge-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.85rem;
+}
+
+.modal-badge-group {
+  background: rgba(11, 22, 38, 0.72);
+  border: 1px solid var(--border-subtle);
+  border-top: 2px solid var(--cyan-bright);
+  border-radius: 9px;
+  padding: 0.7rem 0.8rem;
+}
+
+.modal-badge-group.struggle {
+  border-top-color: var(--loss-red);
+}
+
+.modal-badge-group.neutral {
+  border-top-color: var(--text-dim);
+}
+
+.modal-badge-group-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--gold-primary);
+  margin-bottom: 0.5rem;
+}
+
+.modal-badge-total {
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: none;
+}
+
+.modal-badge-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.38rem;
+}
+
+.modal-badge-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem;
+}
+
+.modal-badge-stat {
+  font-size: 0.76rem;
+  color: var(--text-main);
+  white-space: nowrap;
 }
 
 /* Tables */
