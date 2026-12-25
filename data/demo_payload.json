@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25 01:10:59",
+  "generated_at": "2026-12-25 06:34:10",
   "github_repo": "",
   "branding": {
     "group_name": "5-Stack Squad",
@@ -577,9 +577,9 @@
             "turret_takedowns": 2,
             "cc_score": 48,
             "immobilize_and_kill_with_ally": 7,
-            "rating": 89.2,
-            "role_rating": 89.4,
-            "archetype_rating": 89.0,
+            "rating": 89.0,
+            "role_rating": 89.2,
+            "archetype_rating": 88.8,
             "grade": "S+",
             "archetype": "vanguard",
             "parent_class": "Tank",
@@ -588,6 +588,8 @@
             "short_tip": "✓ Clean game — Unkillable Frontline",
             "coaching": {
               "death_penalty": 0.0,
+              "throw_penalty": 0.0,
+              "impact_bonus": 0.0,
               "deaths_per_10m": 0.32,
               "outcome_adj": 2.5,
               "pillar_impacts": [
@@ -608,9 +610,9 @@
                 {
                   "pillar": "macro_vision",
                   "label": "CS, Vision & Macro",
-                  "score": 79.9,
+                  "score": 80.7,
                   "weight_pct": 8.0,
-                  "impact_vs_avg": 1.2
+                  "impact_vs_avg": 1.3
                 },
                 {
                   "pillar": "damage",
@@ -622,9 +624,9 @@
                 {
                   "pillar": "combat",
                   "label": "Combat & KDA",
-                  "score": 93.7,
+                  "score": 92.6,
                   "weight_pct": 20.2,
-                  "impact_vs_avg": 5.8
+                  "impact_vs_avg": 5.6
                 },
                 {
                   "pillar": "frontline",
@@ -639,12 +641,12 @@
               "has_timeline": false
             },
             "pillars": {
-              "combat": 93.7,
+              "combat": 92.6,
               "damage": 94.2,
               "objective": 70.3,
               "frontline": 95.8,
               "utility": 73.7,
-              "macro_vision": 79.9
+              "macro_vision": 80.7
             }
           },
           "Jungle": {
@@ -666,9 +668,9 @@
             "void_monster_kills": 5,
             "cc_score": 32,
             "pick_kill_with_ally": 6,
-            "rating": 84.4,
-            "role_rating": 83.4,
-            "archetype_rating": 85.5,
+            "rating": 83.7,
+            "role_rating": 82.8,
+            "archetype_rating": 84.8,
             "grade": "S",
             "archetype": "diver",
             "parent_class": "Fighter",
@@ -677,6 +679,8 @@
             "short_tip": "✓ Clean game — Objective Commander",
             "coaching": {
               "death_penalty": 0.0,
+              "throw_penalty": 0.0,
+              "impact_bonus": 0.0,
               "deaths_per_10m": 0.63,
               "outcome_adj": 2.5,
               "pillar_impacts": [
@@ -690,7 +694,7 @@
                 {
                   "pillar": "macro_vision",
                   "label": "CS, Vision & Macro",
-                  "score": 80.0,
+                  "score": 80.2,
                   "weight_pct": 8.6,
                   "impact_vs_avg": 1.3
                 },
@@ -718,9 +722,9 @@
                 {
                   "pillar": "combat",
                   "label": "Combat & KDA",
-                  "score": 96.5,
+                  "score": 93.5,
                   "weight_pct": 23.8,
-                  "impact_vs_avg": 7.5
+                  "impact_vs_avg": 6.8
                 }
               ],
               "levers": [],
@@ -728,12 +732,12 @@
               "has_timeline": false
             },
             "pillars": {
-              "combat": 96.5,
+              "combat": 93.5,
               "damage": 82.2,
               "objective": 72.0,
               "frontline": 82.0,
               "utility": 72.6,
-              "macro_vision": 80.0
+              "macro_vision": 80.2
             }
           },
           "Mid": {
@@ -762,6 +766,8 @@
             "short_tip": "✓ Clean game — Hypercarry DPS",
             "coaching": {
               "death_penalty": 0.0,
+              "throw_penalty": 0.0,
+              "impact_bonus": 0.0,
               "deaths_per_10m": 0.32,
               "outcome_adj": 2.5,
               "pillar_impacts": [
@@ -789,9 +795,9 @@
                 {
                   "pillar": "macro_vision",
                   "label": "CS, Vision & Macro",
-                  "score": 82.8,
+                  "score": 83.4,
                   "weight_pct": 12.0,
-                  "impact_vs_avg": 2.1
+                  "impact_vs_avg": 2.2
                 },
                 {
                   "pillar": "damage",
@@ -803,9 +809,9 @@
                 {
                   "pillar": "combat",
                   "label": "Combat & KDA",
-                  "score": 100.0,
+                  "score": 99.7,
                   "weight_pct": 26.0,
-                  "impact_vs_avg": 9.1
+                  "impact_vs_avg": 9.0
                 }
               ],
               "levers": [],
@@ -813,12 +819,12 @@
               "has_timeline": false
             },
             "pillars": {
-              "combat": 100.0,
+              "combat": 99.7,
               "damage": 82.8,
               "objective": 47.0,
               "frontline": 45.2,
               "utility": 67.0,
-              "macro_vision": 82.8
+              "macro_vision": 83.4
             }
           },
           "Bot": {
@@ -835,9 +841,9 @@
             "turret_damage": 9400,
             "turret_takedowns": 4,
             "solo_kills": 1,
-            "rating": 88.3,
+            "rating": 88.2,
             "role_rating": 87.6,
-            "archetype_rating": 89.1,
+            "archetype_rating": 89.0,
             "grade": "S+",
             "archetype": "marksman",
             "parent_class": "Marksman",
@@ -846,6 +852,8 @@
             "short_tip": "✓ Clean game — Hypercarry DPS",
             "coaching": {
               "death_penalty": 0.0,
+              "throw_penalty": 0.0,
+              "impact_bonus": 0.0,
               "deaths_per_10m": 0.63,
               "outcome_adj": 2.5,
               "pillar_impacts": [
@@ -873,9 +881,9 @@
                 {
                   "pillar": "macro_vision",
                   "label": "CS, Vision & Macro",
-                  "score": 83.5,
+                  "score": 83.1,
                   "weight_pct": 14.9,
-                  "impact_vs_avg": 2.8
+                  "impact_vs_avg": 2.7
                 },
                 {
                   "pillar": "combat",
@@ -902,7 +910,7 @@
               "objective": 55.0,
               "frontline": 39.5,
               "utility": 65.8,
-              "macro_vision": 83.5
+              "macro_vision": 83.1
             }
           },
           "Support": {
@@ -920,9 +928,9 @@
             "save_ally_from_death": 3,
             "wards_killed": 11,
             "control_wards_placed": 6,
-            "rating": 88.7,
-            "role_rating": 88.3,
-            "archetype_rating": 89.2,
+            "rating": 88.5,
+            "role_rating": 88.0,
+            "archetype_rating": 89.0,
             "grade": "S+",
             "archetype": "enchanter",
             "parent_class": "Controller",
@@ -931,6 +939,8 @@
             "short_tip": "✓ Clean game — Clutch Guardian",
             "coaching": {
               "death_penalty": 0.0,
+              "throw_penalty": 0.0,
+              "impact_bonus": 0.0,
               "deaths_per_10m": 0.32,
               "outcome_adj": 2.5,
               "pillar_impacts": [
@@ -944,16 +954,16 @@
                 {
                   "pillar": "macro_vision",
                   "label": "CS, Vision & Macro",
-                  "score": 84.2,
+                  "score": 83.6,
                   "weight_pct": 29.8,
-                  "impact_vs_avg": 5.7
+                  "impact_vs_avg": 5.5
                 },
                 {
                   "pillar": "combat",
                   "label": "Combat & KDA",
-                  "score": 97.0,
+                  "score": 96.7,
                   "weight_pct": 22.9,
-                  "impact_vs_avg": 7.3
+                  "impact_vs_avg": 7.2
                 },
                 {
                   "pillar": "utility",
@@ -968,16 +978,16 @@
               "has_timeline": false
             },
             "pillars": {
-              "combat": 97.0,
+              "combat": 96.7,
               "damage": 60.6,
               "utility": 86.3,
-              "macro_vision": 84.2
+              "macro_vision": 83.6
             }
           }
         },
         "is_remake": false,
         "mvp": "David",
-        "mvp_rating": 89.2
+        "mvp_rating": 89.0
       },
       {
         "match_id": "NA1_510011",
@@ -1001,9 +1011,9 @@
             "damage_mitigated": 27800,
             "turret_damage": 5600,
             "solo_kills": 2,
-            "rating": 84.0,
-            "role_rating": 84.1,
-            "archetype_rating": 83.8,
+            "rating": 83.0,
+            "role_rating": 83.1,
+            "archetype_rating": 82.8,
             "grade": "S",
             "archetype": "juggernaut",
             "parent_class": "Fighter",
@@ -1012,6 +1022,8 @@
             "short_tip": "✓ Clean game — Unkillable Frontline",
             "coaching": {
               "death_penalty": 0.0,
+              "throw_penalty": 0.0,
+              "impact_bonus": 0.0,
               "deaths_per_10m": 0.71,
               "outcome_adj": 2.5,
               "pillar_impacts": [
@@ -1053,9 +1065,9 @@
                 {
                   "pillar": "combat",
                   "label": "Combat & KDA",
-                  "score": 97.5,
+                  "score": 92.9,
                   "weight_pct": 22.0,
-                  "impact_vs_avg": 7.2
+                  "impact_vs_avg": 6.1
                 }
               ],
               "levers": [],
@@ -1063,7 +1075,7 @@
               "has_timeline": false
             },
             "pillars": {
-              "combat": 97.5,
+              "combat": 92.9,
               "damage": 89.6,
               "objective": 56.4,
               "frontline": 91.1,
@@ -1088,9 +1100,9 @@
             "baron_takedowns": 1,
             "void_monster_kills": 4,
             "immobilize_and_kill_with_ally": 8,
-            "rating": 80.9,
-            "role_rating": 79.7,
-            "archetype_rating": 82.4,
+            "rating": 80.5,
+            "role_rating": 79.3,
+            "archetype_rating": 81.9,
             "grade": "S",
             "archetype": "diver",
             "parent_class": "Fighter",
@@ -1099,6 +1111,8 @@
             "short_tip": "✓ Clean game — Objective Commander",
             "coaching": {
               "death_penalty": 0.0,
+              "throw_penalty": 0.0,
+              "impact_bonus": 0.0,
               "deaths_per_10m": 0.71,
               "outcome_adj": 2.5,
               "pillar_impacts": [
@@ -1112,7 +1126,7 @@
                 {
                   "pillar": "macro_vision",
                   "label": "CS, Vision & Macro",
-                  "score": 79.9,
+                  "score": 80.6,
                   "weight_pct": 8.6,
                   "impact_vs_avg": 1.3
                 },
@@ -1140,9 +1154,9 @@
                 {
                   "pillar": "combat",
                   "label": "Combat & KDA",
-                  "score": 95.4,
+                  "score": 93.3,
                   "weight_pct": 23.8,
-                  "impact_vs_avg": 7.2
+                  "impact_vs_avg": 6.7
                 }
               ],
               "levers": [],
@@ -1150,12 +1164,12 @@
               "has_timeline": false
             },
             "pillars": {
-              "combat": 95.4,
+              "combat": 93.3,
               "damage": 73.8,
               "objective": 72.0,
               "frontline": 90.1,
               "utility": 45.9,
-              "macro_vision": 79.9
+              "macro_vision": 80.6
             }
           },
           "Mid": {
@@ -1173,7 +1187,7 @@
             "solo_kills": 2,
             "rating": 91.7,
             "role_rating": 91.7,
-            "archetype_rating": 91.7,
+            "archetype_rating": 91.8,
             "grade": "S+",
             "archetype": "burst",
             "parent_class": "Mage",
@@ -1182,6 +1196,8 @@
             "short_tip": "✓ Clean game — Hypercarry DPS",
             "coaching": {
               "death_penalty": 0.0,
+              "throw_penalty": 0.0,
+              "impact_bonus": 0.0,
               "deaths_per_10m": 0.36,
               "outcome_adj": 2.5,
               "pillar_impacts": [
@@ -1195,7 +1211,7 @@
                 {
                   "pillar": "macro_vision",
                   "label": "CS, Vision & Macro",
-                  "score": 86.4,
+                  "score": 86.7,
                   "weight_pct": 14.3,
                   "impact_vs_avg": 3.1
                 },
@@ -1222,7 +1238,7 @@
               "combat": 100.0,
               "damage": 90.5,
               "utility": 64.7,
-              "macro_vision": 86.4
+              "macro_vision": 86.7
             }
           },
           "Bot": {
@@ -1236,9 +1252,9 @@
             "cs": 218,
             "vision": 23,
             "turret_damage": 6200,
-            "rating": 83.5,
-            "role_rating": 83.3,
-            "archetype_rating": 83.8,
+            "rating": 82.6,
+            "role_rating": 82.3,
+            "archetype_rating": 82.8,
             "grade": "S",
             "archetype": "marksman",
             "parent_class": "Marksman",
@@ -1247,6 +1263,8 @@
             "short_tip": "✓ Clean game — Hypercarry DPS",
             "coaching": {
               "death_penalty": 0.0,
+              "throw_penalty": 0.0,
+              "impact_bonus": 0.0,
               "deaths_per_10m": 0.71,
               "outcome_adj": 2.5,
               "pillar_impacts": [
@@ -1267,7 +1285,7 @@
                 {
                   "pillar": "macro_vision",
                   "label": "CS, Vision & Macro",
-                  "score": 81.7,
+                  "score": 81.6,
                   "weight_pct": 15.4,
                   "impact_vs_avg": 2.6
                 },
@@ -1281,9 +1299,9 @@
                 {
                   "pillar": "combat",
                   "label": "Combat & KDA",
-                  "score": 97.2,
+                  "score": 93.8,
                   "weight_pct": 26.8,
-                  "impact_vs_avg": 8.6
+                  "impact_vs_avg": 7.7
                 }
               ],
               "levers": [],
@@ -1291,11 +1309,11 @@
               "has_timeline": false
             },
             "pillars": {
-              "combat": 97.2,
+              "combat": 93.8,
               "damage": 83.6,
               "objective": 50.5,
               "utility": 60.7,
-              "macro_vision": 81.7
+              "macro_vision": 81.6
             }
           },
           "Support": {
@@ -1311,9 +1329,9 @@
             "effective_heal_shield": 9800,
             "cc_score": 34,
             "save_ally_from_death": 2,
-            "rating": 86.6,
-            "role_rating": 86.5,
-            "archetype_rating": 86.6,
+            "rating": 86.4,
+            "role_rating": 86.3,
+            "archetype_rating": 86.5,
             "grade": "S",
             "archetype": "enchanter",
             "parent_class": "Controller",
@@ -1322,6 +1340,8 @@
             "short_tip": "✓ Clean game — Clutch Guardian",
             "coaching": {
               "death_penalty": 0.0,
+              "throw_penalty": 0.0,
+              "impact_bonus": 0.0,
               "deaths_per_10m": 0.71,
               "outcome_adj": 2.5,
               "pillar_impacts": [
@@ -1342,9 +1362,9 @@
                 {
                   "pillar": "combat",
                   "label": "Combat & KDA",
-                  "score": 93.3,
+                  "score": 92.6,
                   "weight_pct": 22.9,
-                  "impact_vs_avg": 6.5
+                  "impact_vs_avg": 6.3
                 },
                 {
                   "pillar": "utility",
@@ -1359,7 +1379,7 @@
               "has_timeline": false
             },
             "pillars": {
-              "combat": 93.3,
+              "combat": 92.6,
               "damage": 74.1,
               "utility": 84.0,
               "macro_vision": 79.6
@@ -1392,9 +1412,9 @@
             "damage_mitigated": 26100,
             "turret_damage": 6800,
             "cc_score": 36,
-            "rating": 80.4,
-            "role_rating": 80.8,
-            "archetype_rating": 79.8,
+            "rating": 80.1,
+            "role_rating": 80.6,
+            "archetype_rating": 79.5,
             "grade": "S",
             "archetype": "specialist",
             "parent_class": "Specialist",
@@ -1403,6 +1423,8 @@
             "short_tip": "✓ Clean game — Unkillable Frontline",
             "coaching": {
               "death_penalty": 0.0,
+              "throw_penalty": 0.0,
+              "impact_bonus": 0.0,
               "deaths_per_10m": 0.88,
               "outcome_adj": 2.5,
               "pillar_impacts": [
@@ -1423,9 +1445,9 @@
                 {
                   "pillar": "macro_vision",
                   "label": "CS, Vision & Macro",
-                  "score": 77.2,
+                  "score": 77.5,
                   "weight_pct": 7.7,
-                  "impact_vs_avg": 0.9
+                  "impact_vs_avg": 1.0
                 },
                 {
                   "pillar": "damage",
@@ -1444,9 +1466,9 @@
                 {
                   "pillar": "combat",
                   "label": "Combat & KDA",
-                  "score": 88.9,
+                  "score": 87.5,
                   "weight_pct": 22.4,
-                  "impact_vs_avg": 5.3
+                  "impact_vs_avg": 5.0
                 }
               ],
               "levers": [],
@@ -1454,12 +1476,12 @@
               "has_timeline": false
             },
             "pillars": {
-              "combat": 88.9,
+              "combat": 87.5,
               "damage": 82.8,
               "objective": 68.7,
               "frontline": 84.2,
               "utility": 47.4,
-              "macro_vision": 77.2
+              "macro_vision": 77.5
             }
           },
           "Jungle": {
@@ -1479,9 +1501,9 @@
             "baron_takedowns": 1,
             "cc_score": 52,
             "immobilize_and_kill_with_ally": 10,
-            "rating": 88.1,
-            "role_rating": 86.6,
-            "archetype_rating": 89.9,
+            "rating": 88.2,
+            "role_rating": 86.7,
+            "archetype_rating": 90.0,
             "grade": "S+",
             "archetype": "vanguard",
             "parent_class": "Tank",
@@ -1490,15 +1512,17 @@
             "short_tip": "✓ Clean game — Objective Commander",
             "coaching": {
               "death_penalty": 0.0,
+              "throw_penalty": 0.0,
+              "impact_bonus": 0.0,
               "deaths_per_10m": 0.29,
               "outcome_adj": 2.5,
               "pillar_impacts": [
                 {
                   "pillar": "macro_vision",
                   "label": "CS, Vision & Macro",
-                  "score": 76.7,
+                  "score": 78.0,
                   "weight_pct": 9.1,
-                  "impact_vs_avg": 1.1
+                  "impact_vs_avg": 1.2
                 },
                 {
                   "pillar": "objective",
@@ -1531,7 +1555,7 @@
                 {
                   "pillar": "combat",
                   "label": "Combat & KDA",
-                  "score": 98.1,
+                  "score": 98.0,
                   "weight_pct": 20.2,
                   "impact_vs_avg": 6.7
                 }
@@ -1541,12 +1565,12 @@
               "has_timeline": false
             },
             "pillars": {
-              "combat": 98.1,
+              "combat": 98.0,
               "damage": 88.9,
               "objective": 72.0,
               "frontline": 94.6,
               "utility": 78.9,
-              "macro_vision": 76.7
+              "macro_vision": 78.0
             }
           },
           "Mid": {
@@ -1560,9 +1584,9 @@
             "cs": 254,
             "vision": 28,
             "turret_damage": 4800,
-            "rating": 82.8,
-            "role_rating": 82.7,
-            "archetype_rating": 82.9,
+            "rating": 81.8,
+            "role_rating": 81.7,
+            "archetype_rating": 81.9,
             "grade": "S",
             "archetype": "battlemage",
             "parent_class": "Mage",
@@ -1571,6 +1595,8 @@
             "short_tip": "✓ Clean game — Hypercarry DPS",
             "coaching": {
               "death_penalty": 0.0,
+              "throw_penalty": 0.0,
+              "impact_bonus": 0.0,
               "deaths_per_10m": 0.58,
               "outcome_adj": 2.5,
               "pillar_impacts": [
@@ -1591,7 +1617,7 @@
                 {
                   "pillar": "macro_vision",
                   "label": "CS, Vision & Macro",
-                  "score": 80.1,
+                  "score": 79.9,
                   "weight_pct": 12.0,
                   "impact_vs_avg": 1.8
                 },
@@ -1605,9 +1631,9 @@
                 {
                   "pillar": "combat",
                   "label": "Combat & KDA",
-                  "score": 97.5,
+                  "score": 93.9,
                   "weight_pct": 27.2,
-                  "impact_vs_avg": 8.8
+                  "impact_vs_avg": 7.9
                 }
               ],
               "levers": [],
@@ -1615,11 +1641,11 @@
               "has_timeline": false
             },
             "pillars": {
-              "combat": 97.5,
+              "combat": 93.9,
               "damage": 86.2,
               "objective": 46.1,
               "utility": 61.2,
-              "macro_vision": 80.1
+              "macro_vision": 79.9
             }
           },
           "Bot": {
@@ -1644,6 +1670,8 @@
             "short_tip": "✓ Clean game — Hypercarry DPS",
             "coaching": {
               "death_penalty": 0.0,
+              "throw_penalty": 0.0,
+              "impact_bonus": 0.0,
               "deaths_per_10m": 0.29,
               "outcome_adj": 2.5,
               "pillar_impacts": [
@@ -1664,7 +1692,7 @@
                 {
                   "pillar": "macro_vision",
                   "label": "CS, Vision & Macro",
-                  "score": 77.5,
+                  "score": 77.2,
                   "weight_pct": 15.4,
                   "impact_vs_avg": 1.9
                 },
@@ -1692,7 +1720,7 @@
               "damage": 88.2,
               "objective": 49.6,
               "utility": 62.8,
-              "macro_vision": 77.5
+              "macro_vision": 77.2
             }
           },
           "Support": {
@@ -1719,6 +1747,8 @@
             "short_tip": "✓ Clean game — Clutch Guardian",
             "coaching": {
               "death_penalty": 0.0,
+              "throw_penalty": 0.0,
+              "impact_bonus": 0.0,
               "deaths_per_10m": 0.58,
               "outcome_adj": 2.5,
               "pillar_impacts": [
@@ -1765,7 +1795,7 @@
         },
         "is_remake": false,
         "mvp": "Marcus",
-        "mvp_rating": 88.1
+        "mvp_rating": 88.2
       },
       {
         "match_id": "NA1_510009",
@@ -1788,9 +1818,9 @@
             "damage_taken": 41200,
             "damage_mitigated": 48900,
             "cc_score": 41,
-            "rating": 77.3,
-            "role_rating": 78.6,
-            "archetype_rating": 75.8,
+            "rating": 78.1,
+            "role_rating": 79.5,
+            "archetype_rating": 76.5,
             "grade": "A+",
             "archetype": "vanguard",
             "parent_class": "Tank",
@@ -1799,6 +1829,8 @@
             "short_tip": "✓ Clean game — Unkillable Frontline",
             "coaching": {
               "death_penalty": 0.0,
+              "throw_penalty": 0.0,
+              "impact_bonus": 0.0,
               "deaths_per_10m": 1.36,
               "outcome_adj": -1.5,
               "pillar_impacts": [
@@ -1812,16 +1844,16 @@
                 {
                   "pillar": "macro_vision",
                   "label": "CS, Vision & Macro",
-                  "score": 71.3,
+                  "score": 72.3,
                   "weight_pct": 9.7,
-                  "impact_vs_avg": 0.6
+                  "impact_vs_avg": 0.7
                 },
                 {
                   "pillar": "combat",
                   "label": "Combat & KDA",
-                  "score": 74.2,
+                  "score": 77.4,
                   "weight_pct": 24.4,
-                  "impact_vs_avg": 2.2
+                  "impact_vs_avg": 3.0
                 },
                 {
                   "pillar": "damage",
@@ -1843,11 +1875,11 @@
               "has_timeline": false
             },
             "pillars": {
-              "combat": 74.2,
+              "combat": 77.4,
               "damage": 88.1,
               "frontline": 94.1,
               "utility": 46.4,
-              "macro_vision": 71.3
+              "macro_vision": 72.3
             }
           },
           "Jungle": {
@@ -1864,9 +1896,9 @@
             "damage_mitigated": 36200,
             "dragon_takedowns": 1,
             "cc_score": 44,
-            "rating": 58.3,
-            "role_rating": 53.5,
-            "archetype_rating": 64.2,
+            "rating": 59.1,
+            "role_rating": 54.3,
+            "archetype_rating": 64.8,
             "grade": "B",
             "archetype": "vanguard",
             "parent_class": "Tank",
@@ -1875,6 +1907,8 @@
             "short_tip": "↑ Objective pressure (11/100)",
             "coaching": {
               "death_penalty": 0.0,
+              "throw_penalty": 0.0,
+              "impact_bonus": 0.0,
               "deaths_per_10m": 1.63,
               "outcome_adj": -1.5,
               "pillar_impacts": [
@@ -1895,16 +1929,9 @@
                 {
                   "pillar": "macro_vision",
                   "label": "CS, Vision & Macro",
-                  "score": 66.7,
+                  "score": 67.5,
                   "weight_pct": 9.1,
                   "impact_vs_avg": 0.2
-                },
-                {
-                  "pillar": "combat",
-                  "label": "Combat & KDA",
-                  "score": 75.2,
-                  "weight_pct": 20.2,
-                  "impact_vs_avg": 2.1
                 },
                 {
                   "pillar": "damage",
@@ -1912,6 +1939,13 @@
                   "score": 87.3,
                   "weight_pct": 11.3,
                   "impact_vs_avg": 2.5
+                },
+                {
+                  "pillar": "combat",
+                  "label": "Combat & KDA",
+                  "score": 78.4,
+                  "weight_pct": 20.2,
+                  "impact_vs_avg": 2.7
                 },
                 {
                   "pillar": "frontline",
@@ -1949,12 +1983,12 @@
               "has_timeline": false
             },
             "pillars": {
-              "combat": 75.2,
+              "combat": 78.4,
               "damage": 87.3,
               "objective": 10.9,
               "frontline": 86.6,
               "utility": 49.3,
-              "macro_vision": 66.7
+              "macro_vision": 67.5
             }
           },
           "Mid": {
@@ -1968,9 +2002,9 @@
             "cs": 242,
             "vision": 28,
             "solo_kills": 1,
-            "rating": 76.5,
-            "role_rating": 76.5,
-            "archetype_rating": 76.6,
+            "rating": 75.9,
+            "role_rating": 75.9,
+            "archetype_rating": 76.0,
             "grade": "A+",
             "archetype": "burst",
             "parent_class": "Mage",
@@ -1979,6 +2013,8 @@
             "short_tip": "✓ Clean game — Solid Contributor",
             "coaching": {
               "death_penalty": 0.0,
+              "throw_penalty": 0.0,
+              "impact_bonus": 0.0,
               "deaths_per_10m": 1.09,
               "outcome_adj": -1.5,
               "pillar_impacts": [
@@ -1992,7 +2028,7 @@
                 {
                   "pillar": "macro_vision",
                   "label": "CS, Vision & Macro",
-                  "score": 73.6,
+                  "score": 73.7,
                   "weight_pct": 14.3,
                   "impact_vs_avg": 1.2
                 },
@@ -2006,9 +2042,9 @@
                 {
                   "pillar": "combat",
                   "label": "Combat & KDA",
-                  "score": 91.1,
+                  "score": 89.1,
                   "weight_pct": 31.0,
-                  "impact_vs_avg": 8.1
+                  "impact_vs_avg": 7.5
                 }
               ],
               "levers": [],
@@ -2016,10 +2052,10 @@
               "has_timeline": false
             },
             "pillars": {
-              "combat": 91.1,
+              "combat": 89.1,
               "damage": 79.2,
               "utility": 50.8,
-              "macro_vision": 73.6
+              "macro_vision": 73.7
             }
           },
           "Bot": {
@@ -2033,17 +2069,19 @@
             "cs": 278,
             "vision": 29,
             "turret_damage": 5400,
-            "rating": 80.8,
-            "role_rating": 80.5,
-            "archetype_rating": 81.2,
+            "rating": 80.1,
+            "role_rating": 79.8,
+            "archetype_rating": 80.5,
             "grade": "S",
             "archetype": "marksman",
             "parent_class": "Marksman",
             "archetype_label": "Marksman",
-            "highlight": "Ace in Defeat",
-            "short_tip": "✓ Clean game — Ace in Defeat",
+            "highlight": "Hypercarry DPS",
+            "short_tip": "✓ Clean game — Hypercarry DPS",
             "coaching": {
               "death_penalty": 0.0,
+              "throw_penalty": 0.0,
+              "impact_bonus": 0.0,
               "deaths_per_10m": 0.82,
               "outcome_adj": -1.5,
               "pillar_impacts": [
@@ -2069,26 +2107,26 @@
                   "impact_vs_avg": 2.3
                 },
                 {
+                  "pillar": "combat",
+                  "label": "Combat & KDA",
+                  "score": 96.9,
+                  "weight_pct": 26.8,
+                  "impact_vs_avg": 8.6
+                },
+                {
                   "pillar": "damage",
                   "label": "Damage Output",
                   "score": 88.1,
                   "weight_pct": 38.1,
                   "impact_vs_avg": 8.8
-                },
-                {
-                  "pillar": "combat",
-                  "label": "Combat & KDA",
-                  "score": 99.4,
-                  "weight_pct": 26.8,
-                  "impact_vs_avg": 9.2
                 }
               ],
               "levers": [],
-              "short_tip": "✓ Clean game — Ace in Defeat",
+              "short_tip": "✓ Clean game — Hypercarry DPS",
               "has_timeline": false
             },
             "pillars": {
-              "combat": 99.4,
+              "combat": 96.9,
               "damage": 88.1,
               "objective": 48.0,
               "utility": 53.4,
@@ -2107,9 +2145,9 @@
             "vision": 68,
             "effective_heal_shield": 10200,
             "save_ally_from_death": 2,
-            "rating": 66.0,
-            "role_rating": 66.1,
-            "archetype_rating": 65.8,
+            "rating": 66.3,
+            "role_rating": 66.5,
+            "archetype_rating": 66.1,
             "grade": "A",
             "archetype": "enchanter",
             "parent_class": "Controller",
@@ -2118,6 +2156,8 @@
             "short_tip": "✓ Clean game — Clutch Guardian",
             "coaching": {
               "death_penalty": 0.0,
+              "throw_penalty": 0.0,
+              "impact_bonus": 0.0,
               "deaths_per_10m": 1.09,
               "outcome_adj": -1.5,
               "pillar_impacts": [
@@ -2145,9 +2185,9 @@
                 {
                   "pillar": "combat",
                   "label": "Combat & KDA",
-                  "score": 87.4,
+                  "score": 89.1,
                   "weight_pct": 22.9,
-                  "impact_vs_avg": 5.1
+                  "impact_vs_avg": 5.5
                 }
               ],
               "levers": [],
@@ -2155,7 +2195,7 @@
               "has_timeline": false
             },
             "pillars": {
-              "combat": 87.4,
+              "combat": 89.1,
               "damage": 44.0,
               "utility": 61.1,
               "macro_vision": 66.6
@@ -2164,7 +2204,7 @@
         },
         "is_remake": false,
         "mvp": "João",
-        "mvp_rating": 80.8
+        "mvp_rating": 80.1
       },
       {
         "match_id": "NA1_510008",
@@ -2188,9 +2228,9 @@
             "damage_mitigated": 33400,
             "effective_heal_shield": 6400,
             "save_ally_from_death": 4,
-            "rating": 88.5,
-            "role_rating": 92.6,
-            "archetype_rating": 84.1,
+            "rating": 88.7,
+            "role_rating": 92.8,
+            "archetype_rating": 84.3,
             "grade": "S+",
             "archetype": "warden",
             "parent_class": "Tank",
@@ -2199,6 +2239,8 @@
             "short_tip": "✓ Clean game — Clutch Guardian",
             "coaching": {
               "death_penalty": 0.0,
+              "throw_penalty": 0.0,
+              "impact_bonus": 0.0,
               "deaths_per_10m": 0.34,
               "outcome_adj": 2.5,
               "pillar_impacts": [
@@ -2212,9 +2254,9 @@
                 {
                   "pillar": "macro_vision",
                   "label": "CS, Vision & Macro",
-                  "score": 77.1,
+                  "score": 79.1,
                   "weight_pct": 12.7,
-                  "impact_vs_avg": 1.5
+                  "impact_vs_avg": 1.8
                 },
                 {
                   "pillar": "damage",
@@ -2226,7 +2268,7 @@
                 {
                   "pillar": "combat",
                   "label": "Combat & KDA",
-                  "score": 97.6,
+                  "score": 97.4,
                   "weight_pct": 22.8,
                   "impact_vs_avg": 7.4
                 },
@@ -2243,11 +2285,11 @@
               "has_timeline": false
             },
             "pillars": {
-              "combat": 97.6,
+              "combat": 97.4,
               "damage": 96.9,
               "frontline": 92.7,
               "utility": 58.6,
-              "macro_vision": 77.1
+              "macro_vision": 79.1
             }
           },
           "Jungle": {
@@ -2264,9 +2306,9 @@
             "dragon_takedowns": 3,
             "baron_takedowns": 1,
             "rift_herald_takedowns": 1,
-            "rating": 85.1,
-            "role_rating": 83.9,
-            "archetype_rating": 86.6,
+            "rating": 84.1,
+            "role_rating": 83.0,
+            "archetype_rating": 85.6,
             "grade": "S",
             "archetype": "diver",
             "parent_class": "Fighter",
@@ -2275,6 +2317,8 @@
             "short_tip": "✓ Clean game — Objective Commander",
             "coaching": {
               "death_penalty": 0.0,
+              "throw_penalty": 0.0,
+              "impact_bonus": 0.0,
               "deaths_per_10m": 0.68,
               "outcome_adj": 2.5,
               "pillar_impacts": [
@@ -2309,9 +2353,9 @@
                 {
                   "pillar": "combat",
                   "label": "Combat & KDA",
-                  "score": 96.1,
+                  "score": 92.8,
                   "weight_pct": 27.9,
-                  "impact_vs_avg": 8.7
+                  "impact_vs_avg": 7.8
                 }
               ],
               "levers": [],
@@ -2319,7 +2363,7 @@
               "has_timeline": false
             },
             "pillars": {
-              "combat": 96.1,
+              "combat": 92.8,
               "damage": 85.3,
               "objective": 72.0,
               "utility": 73.9,
@@ -2338,9 +2382,9 @@
             "vision": 30,
             "solo_kills": 2,
             "pick_kill_with_ally": 6,
-            "rating": 84.5,
-            "role_rating": 84.5,
-            "archetype_rating": 84.6,
+            "rating": 84.7,
+            "role_rating": 84.7,
+            "archetype_rating": 84.7,
             "grade": "S",
             "archetype": "burst",
             "parent_class": "Mage",
@@ -2349,6 +2393,8 @@
             "short_tip": "✓ Clean game — Hypercarry DPS",
             "coaching": {
               "death_penalty": 0.0,
+              "throw_penalty": 0.0,
+              "impact_bonus": 0.0,
               "deaths_per_10m": 0.34,
               "outcome_adj": 2.5,
               "pillar_impacts": [
@@ -2362,9 +2408,9 @@
                 {
                   "pillar": "macro_vision",
                   "label": "CS, Vision & Macro",
-                  "score": 82.9,
+                  "score": 83.8,
                   "weight_pct": 14.3,
-                  "impact_vs_avg": 2.6
+                  "impact_vs_avg": 2.7
                 },
                 {
                   "pillar": "damage",
@@ -2389,7 +2435,7 @@
               "combat": 100.0,
               "damage": 82.5,
               "utility": 41.0,
-              "macro_vision": 82.9
+              "macro_vision": 83.8
             }
           },
           "Bot": {
@@ -2404,9 +2450,9 @@
             "vision": 27,
             "turret_damage": 7800,
             "turret_takedowns": 3,
-            "rating": 89.1,
-            "role_rating": 89.8,
-            "archetype_rating": 88.3,
+            "rating": 89.2,
+            "role_rating": 89.9,
+            "archetype_rating": 88.4,
             "grade": "S+",
             "archetype": "marksman",
             "secondary_archetype": "catcher",
@@ -2416,6 +2462,8 @@
             "short_tip": "✓ Clean game — Hypercarry DPS",
             "coaching": {
               "death_penalty": 0.0,
+              "throw_penalty": 0.0,
+              "impact_bonus": 0.0,
               "deaths_per_10m": 0.34,
               "outcome_adj": 2.5,
               "pillar_impacts": [
@@ -2436,9 +2484,9 @@
                 {
                   "pillar": "macro_vision",
                   "label": "CS, Vision & Macro",
-                  "score": 82.7,
+                  "score": 83.2,
                   "weight_pct": 16.8,
-                  "impact_vs_avg": 3.0
+                  "impact_vs_avg": 3.1
                 },
                 {
                   "pillar": "combat",
@@ -2464,7 +2512,7 @@
               "damage": 94.5,
               "objective": 55.0,
               "utility": 75.8,
-              "macro_vision": 82.7
+              "macro_vision": 83.2
             }
           },
           "Support": {
@@ -2481,9 +2529,9 @@
             "damage_mitigated": 31200,
             "cc_score": 56,
             "immobilize_and_kill_with_ally": 11,
-            "rating": 87.6,
-            "role_rating": 86.5,
-            "archetype_rating": 89.0,
+            "rating": 87.5,
+            "role_rating": 86.4,
+            "archetype_rating": 88.9,
             "grade": "S",
             "archetype": "vanguard",
             "parent_class": "Tank",
@@ -2492,6 +2540,8 @@
             "short_tip": "✓ Clean game — Unkillable Frontline",
             "coaching": {
               "death_penalty": 0.0,
+              "throw_penalty": 0.0,
+              "impact_bonus": 0.0,
               "deaths_per_10m": 0.68,
               "outcome_adj": 2.5,
               "pillar_impacts": [
@@ -2519,9 +2569,9 @@
                 {
                   "pillar": "combat",
                   "label": "Combat & KDA",
-                  "score": 94.3,
+                  "score": 93.7,
                   "weight_pct": 21.4,
-                  "impact_vs_avg": 6.3
+                  "impact_vs_avg": 6.1
                 },
                 {
                   "pillar": "frontline",
@@ -2536,7 +2586,7 @@
               "has_timeline": false
             },
             "pillars": {
-              "combat": 94.3,
+              "combat": 93.7,
               "damage": 61.1,
               "frontline": 91.9,
               "utility": 82.3,
@@ -2546,7 +2596,7 @@
         },
         "is_remake": false,
         "mvp": "João",
-        "mvp_rating": 89.1
+        "mvp_rating": 89.2
       },
       {
         "match_id": "NA1_510007",
@@ -2571,9 +2621,9 @@
             "turret_damage": 11800,
             "turret_takedowns": 5,
             "solo_kills": 3,
-            "rating": 88.1,
+            "rating": 88.0,
             "role_rating": 87.8,
-            "archetype_rating": 88.4,
+            "archetype_rating": 88.3,
             "grade": "S+",
             "archetype": "skirmisher",
             "parent_class": "Slayer",
@@ -2582,6 +2632,8 @@
             "short_tip": "✓ Clean game — Unkillable Frontline",
             "coaching": {
               "death_penalty": 0.0,
+              "throw_penalty": 0.0,
+              "impact_bonus": 0.0,
               "deaths_per_10m": 0.62,
               "outcome_adj": 2.5,
               "pillar_impacts": [
@@ -2595,7 +2647,7 @@
                 {
                   "pillar": "macro_vision",
                   "label": "CS, Vision & Macro",
-                  "score": 81.7,
+                  "score": 81.0,
                   "weight_pct": 8.0,
                   "impact_vs_avg": 1.3
                 },
@@ -2623,7 +2675,7 @@
                 {
                   "pillar": "combat",
                   "label": "Combat & KDA",
-                  "score": 100.0,
+                  "score": 99.9,
                   "weight_pct": 24.7,
                   "impact_vs_avg": 8.6
                 }
@@ -2633,12 +2685,12 @@
               "has_timeline": false
             },
             "pillars": {
-              "combat": 100.0,
+              "combat": 99.9,
               "damage": 84.9,
               "objective": 72.0,
               "frontline": 97.9,
               "utility": 48.5,
-              "macro_vision": 81.7
+              "macro_vision": 81.0
             }
           },
           "Jungle": {
@@ -2656,9 +2708,9 @@
             "dragon_takedowns": 3,
             "baron_takedowns": 1,
             "cc_score": 49,
-            "rating": 78.9,
-            "role_rating": 76.6,
-            "archetype_rating": 81.8,
+            "rating": 79.0,
+            "role_rating": 76.7,
+            "archetype_rating": 81.9,
             "grade": "A+",
             "archetype": "vanguard",
             "parent_class": "Tank",
@@ -2667,6 +2719,8 @@
             "short_tip": "↑ Objective pressure (48/100)",
             "coaching": {
               "death_penalty": 0.0,
+              "throw_penalty": 0.0,
+              "impact_bonus": 0.0,
               "deaths_per_10m": 0.62,
               "outcome_adj": 2.5,
               "pillar_impacts": [
@@ -2687,9 +2741,9 @@
                 {
                   "pillar": "macro_vision",
                   "label": "CS, Vision & Macro",
-                  "score": 75.8,
+                  "score": 76.9,
                   "weight_pct": 9.1,
-                  "impact_vs_avg": 1.0
+                  "impact_vs_avg": 1.1
                 },
                 {
                   "pillar": "damage",
@@ -2735,7 +2789,7 @@
               "objective": 48.4,
               "frontline": 91.6,
               "utility": 60.2,
-              "macro_vision": 75.8
+              "macro_vision": 76.9
             }
           },
           "Mid": {
@@ -2749,9 +2803,9 @@
             "cs": 230,
             "vision": 31,
             "cc_score": 33,
-            "rating": 87.1,
-            "role_rating": 87.1,
-            "archetype_rating": 87.1,
+            "rating": 86.7,
+            "role_rating": 86.7,
+            "archetype_rating": 86.8,
             "grade": "S",
             "archetype": "artillery",
             "parent_class": "Mage",
@@ -2760,6 +2814,8 @@
             "short_tip": "✓ Clean game — Hypercarry DPS",
             "coaching": {
               "death_penalty": 0.0,
+              "throw_penalty": 0.0,
+              "impact_bonus": 0.0,
               "deaths_per_10m": 0.62,
               "outcome_adj": 2.5,
               "pillar_impacts": [
@@ -2773,9 +2829,9 @@
                 {
                   "pillar": "macro_vision",
                   "label": "CS, Vision & Macro",
-                  "score": 81.5,
+                  "score": 82.2,
                   "weight_pct": 15.4,
-                  "impact_vs_avg": 2.5
+                  "impact_vs_avg": 2.6
                 },
                 {
                   "pillar": "damage",
@@ -2787,9 +2843,9 @@
                 {
                   "pillar": "combat",
                   "label": "Combat & KDA",
-                  "score": 100.0,
+                  "score": 98.3,
                   "weight_pct": 28.9,
-                  "impact_vs_avg": 10.1
+                  "impact_vs_avg": 9.6
                 }
               ],
               "levers": [],
@@ -2797,10 +2853,10 @@
               "has_timeline": false
             },
             "pillars": {
-              "combat": 100.0,
+              "combat": 98.3,
               "damage": 85.1,
               "utility": 52.7,
-              "macro_vision": 81.5
+              "macro_vision": 82.2
             }
           },
           "Bot": {
@@ -2815,9 +2871,9 @@
             "vision": 32,
             "cc_score": 38,
             "pick_kill_with_ally": 5,
-            "rating": 89.5,
-            "role_rating": 89.5,
-            "archetype_rating": 89.6,
+            "rating": 89.7,
+            "role_rating": 89.7,
+            "archetype_rating": 89.8,
             "grade": "S+",
             "archetype": "marksman",
             "parent_class": "Marksman",
@@ -2826,6 +2882,8 @@
             "short_tip": "✓ Clean game — Map Omnipresence",
             "coaching": {
               "death_penalty": 0.0,
+              "throw_penalty": 0.0,
+              "impact_bonus": 0.0,
               "deaths_per_10m": 0.62,
               "outcome_adj": 2.5,
               "pillar_impacts": [
@@ -2839,9 +2897,9 @@
                 {
                   "pillar": "macro_vision",
                   "label": "CS, Vision & Macro",
-                  "score": 83.3,
+                  "score": 84.4,
                   "weight_pct": 18.0,
-                  "impact_vs_avg": 3.3
+                  "impact_vs_avg": 3.5
                 },
                 {
                   "pillar": "damage",
@@ -2866,7 +2924,7 @@
               "combat": 100.0,
               "damage": 81.3,
               "utility": 73.2,
-              "macro_vision": 83.3
+              "macro_vision": 84.4
             }
           },
           "Support": {
@@ -2894,6 +2952,8 @@
             "short_tip": "✓ Clean game — Unkillable Frontline",
             "coaching": {
               "death_penalty": 0.0,
+              "throw_penalty": 0.0,
+              "impact_bonus": 0.0,
               "deaths_per_10m": 0.94,
               "outcome_adj": 2.5,
               "pillar_impacts": [
@@ -2921,7 +2981,7 @@
                 {
                   "pillar": "combat",
                   "label": "Combat & KDA",
-                  "score": 93.4,
+                  "score": 93.5,
                   "weight_pct": 21.4,
                   "impact_vs_avg": 6.1
                 },
@@ -2938,7 +2998,7 @@
               "has_timeline": false
             },
             "pillars": {
-              "combat": 93.4,
+              "combat": 93.5,
               "damage": 49.2,
               "frontline": 90.1,
               "utility": 79.4,
@@ -2948,7 +3008,7 @@
         },
         "is_remake": false,
         "mvp": "Leo",
-        "mvp_rating": 89.5
+        "mvp_rating": 89.7
       },
       {
         "match_id": "NA1_510006",
@@ -2971,9 +3031,9 @@
             "damage_taken": 26800,
             "damage_mitigated": 34100,
             "cc_score": 39,
-            "rating": 88.7,
-            "role_rating": 90.6,
-            "archetype_rating": 86.5,
+            "rating": 88.4,
+            "role_rating": 90.2,
+            "archetype_rating": 86.3,
             "grade": "S+",
             "archetype": "vanguard",
             "parent_class": "Tank",
@@ -2982,6 +3042,8 @@
             "short_tip": "✓ Clean game — Unkillable Frontline",
             "coaching": {
               "death_penalty": 0.0,
+              "throw_penalty": 0.0,
+              "impact_bonus": 0.0,
               "deaths_per_10m": 0.38,
               "outcome_adj": 2.5,
               "pillar_impacts": [
@@ -2995,9 +3057,9 @@
                 {
                   "pillar": "macro_vision",
                   "label": "CS, Vision & Macro",
-                  "score": 79.7,
+                  "score": 80.4,
                   "weight_pct": 9.7,
-                  "impact_vs_avg": 1.4
+                  "impact_vs_avg": 1.5
                 },
                 {
                   "pillar": "damage",
@@ -3009,9 +3071,9 @@
                 {
                   "pillar": "combat",
                   "label": "Combat & KDA",
-                  "score": 92.1,
+                  "score": 90.6,
                   "weight_pct": 24.4,
-                  "impact_vs_avg": 6.6
+                  "impact_vs_avg": 6.3
                 },
                 {
                   "pillar": "frontline",
@@ -3026,11 +3088,11 @@
               "has_timeline": false
             },
             "pillars": {
-              "combat": 92.1,
+              "combat": 90.6,
               "damage": 93.7,
               "frontline": 94.4,
               "utility": 54.0,
-              "macro_vision": 79.7
+              "macro_vision": 80.4
             }
           },
           "Jungle": {
@@ -3047,9 +3109,9 @@
             "dragon_takedowns": 3,
             "rift_herald_takedowns": 1,
             "solo_kills": 2,
-            "rating": 87.5,
-            "role_rating": 86.0,
-            "archetype_rating": 89.6,
+            "rating": 87.4,
+            "role_rating": 85.8,
+            "archetype_rating": 89.4,
             "grade": "S",
             "archetype": "diver",
             "parent_class": "Fighter",
@@ -3058,6 +3120,8 @@
             "short_tip": "✓ Clean game — Hypercarry DPS",
             "coaching": {
               "death_penalty": 0.0,
+              "throw_penalty": 0.0,
+              "impact_bonus": 0.0,
               "deaths_per_10m": 0.75,
               "outcome_adj": 2.5,
               "pillar_impacts": [
@@ -3071,9 +3135,9 @@
                 {
                   "pillar": "macro_vision",
                   "label": "CS, Vision & Macro",
-                  "score": 81.4,
+                  "score": 81.0,
                   "weight_pct": 10.1,
-                  "impact_vs_avg": 1.7
+                  "impact_vs_avg": 1.6
                 },
                 {
                   "pillar": "objective",
@@ -3092,9 +3156,9 @@
                 {
                   "pillar": "combat",
                   "label": "Combat & KDA",
-                  "score": 100.0,
+                  "score": 99.6,
                   "weight_pct": 27.9,
-                  "impact_vs_avg": 9.8
+                  "impact_vs_avg": 9.7
                 }
               ],
               "levers": [],
@@ -3102,11 +3166,11 @@
               "has_timeline": false
             },
             "pillars": {
-              "combat": 100.0,
+              "combat": 99.6,
               "damage": 90.7,
               "objective": 72.0,
               "utility": 75.2,
-              "macro_vision": 81.4
+              "macro_vision": 81.0
             }
           },
           "Mid": {
@@ -3120,9 +3184,9 @@
             "cs": 204,
             "vision": 27,
             "pick_kill_with_ally": 6,
-            "rating": 83.0,
-            "role_rating": 83.0,
-            "archetype_rating": 83.0,
+            "rating": 82.1,
+            "role_rating": 82.0,
+            "archetype_rating": 82.1,
             "grade": "S",
             "archetype": "burst",
             "parent_class": "Mage",
@@ -3131,6 +3195,8 @@
             "short_tip": "✓ Clean game — Solid Contributor",
             "coaching": {
               "death_penalty": 0.0,
+              "throw_penalty": 0.0,
+              "impact_bonus": 0.0,
               "deaths_per_10m": 0.38,
               "outcome_adj": 2.5,
               "pillar_impacts": [
@@ -3144,9 +3210,9 @@
                 {
                   "pillar": "macro_vision",
                   "label": "CS, Vision & Macro",
-                  "score": 84.5,
+                  "score": 85.1,
                   "weight_pct": 14.3,
-                  "impact_vs_avg": 2.8
+                  "impact_vs_avg": 2.9
                 },
                 {
                   "pillar": "damage",
@@ -3158,9 +3224,9 @@
                 {
                   "pillar": "combat",
                   "label": "Combat & KDA",
-                  "score": 95.7,
+                  "score": 92.5,
                   "weight_pct": 31.0,
-                  "impact_vs_avg": 9.5
+                  "impact_vs_avg": 8.5
                 }
               ],
               "levers": [],
@@ -3168,10 +3234,10 @@
               "has_timeline": false
             },
             "pillars": {
-              "combat": 95.7,
+              "combat": 92.5,
               "damage": 81.5,
               "utility": 40.5,
-              "macro_vision": 84.5
+              "macro_vision": 85.1
             }
           },
           "Bot": {
@@ -3186,9 +3252,9 @@
             "vision": 24,
             "turret_damage": 8900,
             "turret_takedowns": 4,
-            "rating": 90.1,
-            "role_rating": 89.8,
-            "archetype_rating": 90.4,
+            "rating": 90.0,
+            "role_rating": 89.7,
+            "archetype_rating": 90.3,
             "grade": "S+",
             "archetype": "marksman",
             "parent_class": "Marksman",
@@ -3197,6 +3263,8 @@
             "short_tip": "✓ Clean game — Hypercarry DPS",
             "coaching": {
               "death_penalty": 0.0,
+              "throw_penalty": 0.0,
+              "impact_bonus": 0.0,
               "deaths_per_10m": 0.38,
               "outcome_adj": 2.5,
               "pillar_impacts": [
@@ -3224,9 +3292,9 @@
                 {
                   "pillar": "combat",
                   "label": "Combat & KDA",
-                  "score": 100.0,
+                  "score": 99.7,
                   "weight_pct": 26.8,
-                  "impact_vs_avg": 9.4
+                  "impact_vs_avg": 9.3
                 },
                 {
                   "pillar": "damage",
@@ -3241,7 +3309,7 @@
               "has_timeline": false
             },
             "pillars": {
-              "combat": 100.0,
+              "combat": 99.7,
               "damage": 95.1,
               "objective": 55.0,
               "utility": 66.2,
@@ -3260,9 +3328,9 @@
             "vision": 62,
             "effective_heal_shield": 9600,
             "save_ally_from_death": 2,
-            "rating": 80.5,
-            "role_rating": 80.9,
-            "archetype_rating": 80.1,
+            "rating": 80.3,
+            "role_rating": 80.7,
+            "archetype_rating": 79.9,
             "grade": "S",
             "archetype": "enchanter",
             "parent_class": "Controller",
@@ -3271,6 +3339,8 @@
             "short_tip": "✓ Clean game — Clutch Guardian",
             "coaching": {
               "death_penalty": 0.0,
+              "throw_penalty": 0.0,
+              "impact_bonus": 0.0,
               "deaths_per_10m": 0.38,
               "outcome_adj": 2.5,
               "pillar_impacts": [
@@ -3298,9 +3368,9 @@
                 {
                   "pillar": "combat",
                   "label": "Combat & KDA",
-                  "score": 95.0,
+                  "score": 94.2,
                   "weight_pct": 22.9,
-                  "impact_vs_avg": 6.9
+                  "impact_vs_avg": 6.7
                 }
               ],
               "levers": [],
@@ -3308,7 +3378,7 @@
               "has_timeline": false
             },
             "pillars": {
-              "combat": 95.0,
+              "combat": 94.2,
               "damage": 63.4,
               "utility": 70.2,
               "macro_vision": 79.1
@@ -3317,7 +3387,7 @@
         },
         "is_remake": false,
         "mvp": "João",
-        "mvp_rating": 90.1
+        "mvp_rating": 90.0
       },
       {
         "match_id": "NA1_510005",
@@ -3340,10 +3410,10 @@
             "damage_taken": 33400,
             "damage_mitigated": 39800,
             "cc_score": 31,
-            "rating": 72.9,
-            "role_rating": 74.6,
-            "archetype_rating": 71.1,
-            "grade": "A",
+            "rating": 73.6,
+            "role_rating": 75.3,
+            "archetype_rating": 71.6,
+            "grade": "A+",
             "archetype": "vanguard",
             "parent_class": "Tank",
             "archetype_label": "Vanguard",
@@ -3351,6 +3421,8 @@
             "short_tip": "✓ Clean game — Unkillable Frontline",
             "coaching": {
               "death_penalty": 0.0,
+              "throw_penalty": 0.0,
+              "impact_bonus": 0.0,
               "deaths_per_10m": 1.49,
               "outcome_adj": -1.5,
               "pillar_impacts": [
@@ -3364,16 +3436,16 @@
                 {
                   "pillar": "macro_vision",
                   "label": "CS, Vision & Macro",
-                  "score": 66.2,
+                  "score": 66.0,
                   "weight_pct": 9.7,
                   "impact_vs_avg": 0.1
                 },
                 {
                   "pillar": "combat",
                   "label": "Combat & KDA",
-                  "score": 68.2,
+                  "score": 71.0,
                   "weight_pct": 24.4,
-                  "impact_vs_avg": 0.8
+                  "impact_vs_avg": 1.5
                 },
                 {
                   "pillar": "damage",
@@ -3395,11 +3467,11 @@
               "has_timeline": false
             },
             "pillars": {
-              "combat": 68.2,
+              "combat": 71.0,
               "damage": 87.8,
               "frontline": 90.2,
               "utility": 39.6,
-              "macro_vision": 66.2
+              "macro_vision": 66.0
             }
           },
           "Jungle": {
@@ -3414,9 +3486,9 @@
             "vision": 28,
             "damage_taken": 31800,
             "dragon_takedowns": 1,
-            "rating": 46.7,
-            "role_rating": 43.9,
-            "archetype_rating": 50.1,
+            "rating": 46.9,
+            "role_rating": 44.1,
+            "archetype_rating": 50.3,
             "grade": "C",
             "archetype": "diver",
             "parent_class": "Fighter",
@@ -3425,6 +3497,8 @@
             "short_tip": "↑ Objective pressure (11/100)",
             "coaching": {
               "death_penalty": 0.0,
+              "throw_penalty": 0.0,
+              "impact_bonus": 0.0,
               "deaths_per_10m": 1.79,
               "outcome_adj": -1.5,
               "pillar_impacts": [
@@ -3452,16 +3526,16 @@
                 {
                   "pillar": "macro_vision",
                   "label": "CS, Vision & Macro",
-                  "score": 64.4,
+                  "score": 64.0,
                   "weight_pct": 8.6,
                   "impact_vs_avg": -0.1
                 },
                 {
                   "pillar": "combat",
                   "label": "Combat & KDA",
-                  "score": 67.4,
+                  "score": 68.4,
                   "weight_pct": 23.8,
-                  "impact_vs_avg": 0.6
+                  "impact_vs_avg": 0.8
                 },
                 {
                   "pillar": "damage",
@@ -3499,12 +3573,12 @@
               "has_timeline": false
             },
             "pillars": {
-              "combat": 67.4,
+              "combat": 68.4,
               "damage": 74.3,
               "objective": 10.9,
               "frontline": 38.1,
               "utility": 49.2,
-              "macro_vision": 64.4
+              "macro_vision": 64.0
             }
           },
           "Mid": {
@@ -3518,9 +3592,9 @@
             "cs": 212,
             "vision": 24,
             "solo_kills": 2,
-            "rating": 77.5,
-            "role_rating": 76.9,
-            "archetype_rating": 78.4,
+            "rating": 76.7,
+            "role_rating": 76.1,
+            "archetype_rating": 77.5,
             "grade": "A+",
             "archetype": "burst",
             "secondary_archetype": "skirmisher",
@@ -3530,6 +3604,8 @@
             "short_tip": "✓ Clean game — Solid Contributor",
             "coaching": {
               "death_penalty": 0.0,
+              "throw_penalty": 0.0,
+              "impact_bonus": 0.0,
               "deaths_per_10m": 1.49,
               "outcome_adj": -1.5,
               "pillar_impacts": [
@@ -3543,7 +3619,7 @@
                 {
                   "pillar": "macro_vision",
                   "label": "CS, Vision & Macro",
-                  "score": 70.3,
+                  "score": 70.2,
                   "weight_pct": 14.0,
                   "impact_vs_avg": 0.7
                 },
@@ -3557,9 +3633,9 @@
                 {
                   "pillar": "combat",
                   "label": "Combat & KDA",
-                  "score": 89.8,
+                  "score": 87.4,
                   "weight_pct": 32.7,
-                  "impact_vs_avg": 8.1
+                  "impact_vs_avg": 7.3
                 }
               ],
               "levers": [],
@@ -3567,10 +3643,10 @@
               "has_timeline": false
             },
             "pillars": {
-              "combat": 89.8,
+              "combat": 87.4,
               "damage": 83.0,
               "utility": 49.1,
-              "macro_vision": 70.3
+              "macro_vision": 70.2
             }
           },
           "Bot": {
@@ -3583,9 +3659,9 @@
             "damage": 25800,
             "cs": 229,
             "vision": 25,
-            "rating": 78.3,
-            "role_rating": 78.4,
-            "archetype_rating": 78.1,
+            "rating": 78.1,
+            "role_rating": 78.3,
+            "archetype_rating": 77.9,
             "grade": "A+",
             "archetype": "marksman",
             "secondary_archetype": "artillery",
@@ -3595,6 +3671,8 @@
             "short_tip": "✓ Clean game — Ace in Defeat",
             "coaching": {
               "death_penalty": 0.0,
+              "throw_penalty": 0.0,
+              "impact_bonus": 0.0,
               "deaths_per_10m": 1.19,
               "outcome_adj": -1.5,
               "pillar_impacts": [
@@ -3608,9 +3686,9 @@
                 {
                   "pillar": "macro_vision",
                   "label": "CS, Vision & Macro",
-                  "score": 75.4,
+                  "score": 75.8,
                   "weight_pct": 17.5,
-                  "impact_vs_avg": 1.8
+                  "impact_vs_avg": 1.9
                 },
                 {
                   "pillar": "damage",
@@ -3622,9 +3700,9 @@
                 {
                   "pillar": "combat",
                   "label": "Combat & KDA",
-                  "score": 88.6,
+                  "score": 87.8,
                   "weight_pct": 30.4,
-                  "impact_vs_avg": 7.2
+                  "impact_vs_avg": 6.9
                 }
               ],
               "levers": [],
@@ -3632,10 +3710,10 @@
               "has_timeline": false
             },
             "pillars": {
-              "combat": 88.6,
+              "combat": 87.8,
               "damage": 79.6,
               "utility": 54.8,
-              "macro_vision": 75.4
+              "macro_vision": 75.8
             }
           },
           "Support": {
@@ -3650,9 +3728,9 @@
             "vision": 64,
             "effective_heal_shield": 5400,
             "cc_score": 35,
-            "rating": 65.5,
-            "role_rating": 65.5,
-            "archetype_rating": 65.4,
+            "rating": 65.9,
+            "role_rating": 66.0,
+            "archetype_rating": 65.8,
             "grade": "A",
             "archetype": "catcher",
             "parent_class": "Controller",
@@ -3661,6 +3739,8 @@
             "short_tip": "✓ Clean game — Solid Contributor",
             "coaching": {
               "death_penalty": 0.0,
+              "throw_penalty": 0.0,
+              "impact_bonus": 0.0,
               "deaths_per_10m": 1.49,
               "outcome_adj": -1.5,
               "pillar_impacts": [
@@ -3688,9 +3768,9 @@
                 {
                   "pillar": "combat",
                   "label": "Combat & KDA",
-                  "score": 79.0,
+                  "score": 80.7,
                   "weight_pct": 25.0,
-                  "impact_vs_avg": 3.5
+                  "impact_vs_avg": 3.9
                 }
               ],
               "levers": [],
@@ -3698,7 +3778,7 @@
               "has_timeline": false
             },
             "pillars": {
-              "combat": 79.0,
+              "combat": 80.7,
               "damage": 46.0,
               "utility": 63.2,
               "macro_vision": 68.5
@@ -3707,7 +3787,7 @@
         },
         "is_remake": false,
         "mvp": "Leo",
-        "mvp_rating": 78.3
+        "mvp_rating": 78.1
       }
     ],
     "remake_matches": [],
@@ -3740,7 +3820,7 @@
         "losses": 1,
         "win_rate": 80.0,
         "kda": 11.11,
-        "avg_rating": 86.4,
+        "avg_rating": 86.0,
         "grade": "S",
         "mvps": 3,
         "main_role": "Bot",
@@ -3761,7 +3841,7 @@
             "kills": 14,
             "deaths": 2,
             "assists": 9,
-            "rating": 88.3,
+            "rating": 88.2,
             "grade": "S+",
             "highlight": "Hypercarry DPS",
             "short_tip": "✓ Clean game — Hypercarry DPS",
@@ -3777,7 +3857,7 @@
             "kills": 10,
             "deaths": 2,
             "assists": 8,
-            "rating": 83.5,
+            "rating": 82.6,
             "grade": "S",
             "highlight": "Hypercarry DPS",
             "short_tip": "✓ Clean game — Hypercarry DPS",
@@ -3793,10 +3873,10 @@
             "kills": 9,
             "deaths": 3,
             "assists": 6,
-            "rating": 80.8,
+            "rating": 80.1,
             "grade": "S",
-            "highlight": "Ace in Defeat",
-            "short_tip": "✓ Clean game — Ace in Defeat",
+            "highlight": "Hypercarry DPS",
+            "short_tip": "✓ Clean game — Hypercarry DPS",
             "is_mvp": true
           },
           {
@@ -3809,7 +3889,7 @@
             "kills": 12,
             "deaths": 1,
             "assists": 11,
-            "rating": 89.1,
+            "rating": 89.2,
             "grade": "S+",
             "highlight": "Hypercarry DPS",
             "short_tip": "✓ Clean game — Hypercarry DPS",
@@ -3825,7 +3905,7 @@
             "kills": 13,
             "deaths": 1,
             "assists": 8,
-            "rating": 90.1,
+            "rating": 90.0,
             "grade": "S+",
             "highlight": "Hypercarry DPS",
             "short_tip": "✓ Clean game — Hypercarry DPS",
@@ -3833,7 +3913,7 @@
           }
         ],
         "pillars_avg": {
-          "combat": 99.3,
+          "combat": 98.1,
           "damage": 91.3,
           "objective": 52.7,
           "frontline": 39.5,
@@ -3853,7 +3933,7 @@
             "avg_kills": 12.0,
             "avg_deaths": 2.0,
             "avg_assists": 7.7,
-            "avg_rating": 86.4,
+            "avg_rating": 86.1,
             "primary_role": "Bot"
           },
           {
@@ -3868,7 +3948,7 @@
             "avg_kills": 12.0,
             "avg_deaths": 1.0,
             "avg_assists": 11.0,
-            "avg_rating": 89.1,
+            "avg_rating": 89.2,
             "primary_role": "Bot"
           },
           {
@@ -3883,7 +3963,7 @@
             "avg_kills": 10.0,
             "avg_deaths": 2.0,
             "avg_assists": 8.0,
-            "avg_rating": 83.5,
+            "avg_rating": 82.6,
             "primary_role": "Bot"
           }
         ],
@@ -3896,7 +3976,7 @@
           "win_vs_loss": {
             "wins": {
               "games": 4,
-              "avg_rating": 87.8,
+              "avg_rating": 87.5,
               "deaths_per_10m": 0.52,
               "cspm": 8.0,
               "vspm": 0.87,
@@ -3907,7 +3987,7 @@
             },
             "losses": {
               "games": 1,
-              "avg_rating": 80.8,
+              "avg_rating": 80.1,
               "deaths_per_10m": 0.82,
               "cspm": 7.6,
               "vspm": 0.79,
@@ -3923,7 +4003,7 @@
             "primary_role": "Bot",
             "on_role_games": 5,
             "off_role_games": 0,
-            "on_role_avg": 86.4,
+            "on_role_avg": 86.0,
             "off_role_avg": null,
             "delta": null
           },
@@ -3933,7 +4013,7 @@
               "role": "Bot",
               "games": 3,
               "win_rate": 66.7,
-              "avg_rating": 86.4
+              "avg_rating": 86.1
             },
             "weakest_pick": null
           }
@@ -3962,7 +4042,7 @@
         "losses": 1,
         "win_rate": 80.0,
         "kda": 8.6,
-        "avg_rating": 85.5,
+        "avg_rating": 85.4,
         "grade": "S",
         "mvps": 1,
         "main_role": "Top",
@@ -3983,7 +4063,7 @@
             "kills": 3,
             "deaths": 1,
             "assists": 16,
-            "rating": 89.2,
+            "rating": 89.0,
             "grade": "S+",
             "highlight": "Unkillable Frontline",
             "short_tip": "✓ Clean game — Unkillable Frontline",
@@ -3999,7 +4079,7 @@
             "kills": 7,
             "deaths": 2,
             "assists": 8,
-            "rating": 84.0,
+            "rating": 83.0,
             "grade": "S",
             "highlight": "Unkillable Frontline",
             "short_tip": "✓ Clean game — Unkillable Frontline",
@@ -4015,7 +4095,7 @@
             "kills": 2,
             "deaths": 5,
             "assists": 10,
-            "rating": 77.3,
+            "rating": 78.1,
             "grade": "A+",
             "highlight": "Unkillable Frontline",
             "short_tip": "✓ Clean game — Unkillable Frontline",
@@ -4031,7 +4111,7 @@
             "kills": 4,
             "deaths": 1,
             "assists": 19,
-            "rating": 88.5,
+            "rating": 88.7,
             "grade": "S+",
             "highlight": "Clutch Guardian",
             "short_tip": "✓ Clean game — Clutch Guardian",
@@ -4047,7 +4127,7 @@
             "kills": 3,
             "deaths": 1,
             "assists": 14,
-            "rating": 88.7,
+            "rating": 88.4,
             "grade": "S+",
             "highlight": "Unkillable Frontline",
             "short_tip": "✓ Clean game — Unkillable Frontline",
@@ -4055,12 +4135,12 @@
           }
         ],
         "pillars_avg": {
-          "combat": 91.0,
+          "combat": 90.2,
           "damage": 92.5,
           "objective": 63.3,
           "frontline": 93.6,
           "utility": 57.9,
-          "macro_vision": 77.6
+          "macro_vision": 78.5
         },
         "champion_pool": [
           {
@@ -4075,7 +4155,7 @@
             "avg_kills": 2.7,
             "avg_deaths": 2.3,
             "avg_assists": 13.3,
-            "avg_rating": 85.1,
+            "avg_rating": 85.2,
             "primary_role": "Top"
           },
           {
@@ -4090,7 +4170,7 @@
             "avg_kills": 4.0,
             "avg_deaths": 1.0,
             "avg_assists": 19.0,
-            "avg_rating": 88.5,
+            "avg_rating": 88.7,
             "primary_role": "Top"
           },
           {
@@ -4105,7 +4185,7 @@
             "avg_kills": 7.0,
             "avg_deaths": 2.0,
             "avg_assists": 8.0,
-            "avg_rating": 84.0,
+            "avg_rating": 83.0,
             "primary_role": "Top"
           }
         ],
@@ -4118,7 +4198,7 @@
           "win_vs_loss": {
             "wins": {
               "games": 4,
-              "avg_rating": 87.6,
+              "avg_rating": 87.3,
               "deaths_per_10m": 0.44,
               "cspm": 6.7,
               "vspm": 0.87,
@@ -4129,7 +4209,7 @@
             },
             "losses": {
               "games": 1,
-              "avg_rating": 77.3,
+              "avg_rating": 78.1,
               "deaths_per_10m": 1.36,
               "cspm": 6.0,
               "vspm": 0.73,
@@ -4145,7 +4225,7 @@
             "primary_role": "Top",
             "on_role_games": 5,
             "off_role_games": 0,
-            "on_role_avg": 85.5,
+            "on_role_avg": 85.4,
             "off_role_avg": null,
             "delta": null
           },
@@ -4155,7 +4235,7 @@
               "role": "Top",
               "games": 3,
               "win_rate": 66.7,
-              "avg_rating": 85.1
+              "avg_rating": 85.2
             },
             "weakest_pick": null
           }
@@ -4184,7 +4264,7 @@
         "losses": 0,
         "win_rate": 100.0,
         "kda": 12.44,
-        "avg_rating": 85.2,
+        "avg_rating": 84.8,
         "grade": "S",
         "mvps": 1,
         "main_role": "Jungle",
@@ -4205,7 +4285,7 @@
             "kills": 8,
             "deaths": 2,
             "assists": 14,
-            "rating": 84.4,
+            "rating": 83.7,
             "grade": "S",
             "highlight": "Objective Commander",
             "short_tip": "✓ Clean game — Objective Commander",
@@ -4221,7 +4301,7 @@
             "kills": 5,
             "deaths": 2,
             "assists": 18,
-            "rating": 80.9,
+            "rating": 80.5,
             "grade": "S",
             "highlight": "Objective Commander",
             "short_tip": "✓ Clean game — Objective Commander",
@@ -4237,7 +4317,7 @@
             "kills": 4,
             "deaths": 1,
             "assists": 21,
-            "rating": 88.1,
+            "rating": 88.2,
             "grade": "S+",
             "highlight": "Objective Commander",
             "short_tip": "✓ Clean game — Objective Commander",
@@ -4253,7 +4333,7 @@
             "kills": 9,
             "deaths": 2,
             "assists": 12,
-            "rating": 85.1,
+            "rating": 84.1,
             "grade": "S",
             "highlight": "Objective Commander",
             "short_tip": "✓ Clean game — Objective Commander",
@@ -4269,7 +4349,7 @@
             "kills": 10,
             "deaths": 2,
             "assists": 11,
-            "rating": 87.5,
+            "rating": 87.4,
             "grade": "S",
             "highlight": "Hypercarry DPS",
             "short_tip": "✓ Clean game — Hypercarry DPS",
@@ -4277,12 +4357,12 @@
           }
         ],
         "pillars_avg": {
-          "combat": 97.2,
+          "combat": 95.4,
           "damage": 84.2,
           "objective": 72.0,
           "frontline": 88.9,
           "utility": 69.3,
-          "macro_vision": 79.7
+          "macro_vision": 80.0
         },
         "champion_pool": [
           {
@@ -4297,7 +4377,7 @@
             "avg_kills": 9.0,
             "avg_deaths": 2.0,
             "avg_assists": 12.3,
-            "avg_rating": 85.7,
+            "avg_rating": 85.1,
             "primary_role": "Jungle"
           },
           {
@@ -4312,7 +4392,7 @@
             "avg_kills": 4.0,
             "avg_deaths": 1.0,
             "avg_assists": 21.0,
-            "avg_rating": 88.1,
+            "avg_rating": 88.2,
             "primary_role": "Jungle"
           },
           {
@@ -4327,7 +4407,7 @@
             "avg_kills": 5.0,
             "avg_deaths": 2.0,
             "avg_assists": 18.0,
-            "avg_rating": 80.9,
+            "avg_rating": 80.5,
             "primary_role": "Jungle"
           }
         ],
@@ -4340,7 +4420,7 @@
           "win_vs_loss": {
             "wins": {
               "games": 5,
-              "avg_rating": 85.2,
+              "avg_rating": 84.8,
               "deaths_per_10m": 0.61,
               "cspm": 5.9,
               "vspm": 1.16,
@@ -4357,7 +4437,7 @@
             "primary_role": "Jungle",
             "on_role_games": 5,
             "off_role_games": 0,
-            "on_role_avg": 85.2,
+            "on_role_avg": 84.8,
             "off_role_avg": null,
             "delta": null
           },
@@ -4367,7 +4447,7 @@
               "role": "Jungle",
               "games": 3,
               "win_rate": 100.0,
-              "avg_rating": 85.7
+              "avg_rating": 85.1
             },
             "weakest_pick": null
           }
@@ -4433,7 +4513,7 @@
             "kills": 9,
             "deaths": 2,
             "assists": 14,
-            "rating": 89.5,
+            "rating": 89.7,
             "grade": "S+",
             "highlight": "Map Omnipresence",
             "short_tip": "✓ Clean game — Map Omnipresence",
@@ -4449,7 +4529,7 @@
             "kills": 6,
             "deaths": 4,
             "assists": 7,
-            "rating": 78.3,
+            "rating": 78.1,
             "grade": "A+",
             "highlight": "Ace in Defeat",
             "short_tip": "✓ Clean game — Ace in Defeat",
@@ -4457,12 +4537,12 @@
           }
         ],
         "pillars_avg": {
-          "combat": 96.2,
+          "combat": 95.9,
           "damage": 83.0,
           "objective": 49.6,
           "frontline": 0.0,
           "utility": 63.6,
-          "macro_vision": 78.7
+          "macro_vision": 79.1
         },
         "champion_pool": [
           {
@@ -4477,7 +4557,7 @@
             "avg_kills": 9.0,
             "avg_deaths": 2.0,
             "avg_assists": 14.0,
-            "avg_rating": 89.5,
+            "avg_rating": 89.7,
             "primary_role": "Bot"
           },
           {
@@ -4507,7 +4587,7 @@
             "avg_kills": 6.0,
             "avg_deaths": 4.0,
             "avg_assists": 7.0,
-            "avg_rating": 78.3,
+            "avg_rating": 78.1,
             "primary_role": "Bot"
           }
         ],
@@ -4520,7 +4600,7 @@
           "win_vs_loss": {
             "wins": {
               "games": 2,
-              "avg_rating": 87.4,
+              "avg_rating": 87.5,
               "deaths_per_10m": 0.45,
               "cspm": 7.3,
               "vspm": 0.87,
@@ -4531,7 +4611,7 @@
             },
             "losses": {
               "games": 1,
-              "avg_rating": 78.3,
+              "avg_rating": 78.1,
               "deaths_per_10m": 1.19,
               "cspm": 6.8,
               "vspm": 0.75,
@@ -4557,14 +4637,14 @@
               "role": "Bot",
               "games": 1,
               "win_rate": 100.0,
-              "avg_rating": 89.5
+              "avg_rating": 89.7
             },
             "weakest_pick": {
               "champion": "Varus",
               "role": "Bot",
               "games": 1,
               "win_rate": 0.0,
-              "avg_rating": 78.3
+              "avg_rating": 78.1
             }
           }
         }
@@ -4592,7 +4672,7 @@
         "losses": 1,
         "win_rate": 80.0,
         "kda": 12.5,
-        "avg_rating": 83.5,
+        "avg_rating": 83.3,
         "grade": "S",
         "mvps": 1,
         "main_role": "Mid",
@@ -4645,7 +4725,7 @@
             "kills": 6,
             "deaths": 4,
             "assists": 7,
-            "rating": 76.5,
+            "rating": 75.9,
             "grade": "A+",
             "highlight": "Solid Contributor",
             "short_tip": "✓ Clean game — Solid Contributor",
@@ -4661,7 +4741,7 @@
             "kills": 8,
             "deaths": 1,
             "assists": 14,
-            "rating": 84.5,
+            "rating": 84.7,
             "grade": "S",
             "highlight": "Hypercarry DPS",
             "short_tip": "✓ Clean game — Hypercarry DPS",
@@ -4677,7 +4757,7 @@
             "kills": 7,
             "deaths": 1,
             "assists": 13,
-            "rating": 83.0,
+            "rating": 82.1,
             "grade": "S",
             "highlight": "Solid Contributor",
             "short_tip": "✓ Clean game — Solid Contributor",
@@ -4685,12 +4765,12 @@
           }
         ],
         "pillars_avg": {
-          "combat": 97.4,
+          "combat": 96.3,
           "damage": 83.3,
           "objective": 47.0,
           "frontline": 45.2,
           "utility": 52.8,
-          "macro_vision": 82.0
+          "macro_vision": 82.5
         },
         "champion_pool": [
           {
@@ -4705,7 +4785,7 @@
             "avg_kills": 8.0,
             "avg_deaths": 1.0,
             "avg_assists": 13.0,
-            "avg_rating": 83.2,
+            "avg_rating": 82.9,
             "primary_role": "Mid"
           },
           {
@@ -4735,7 +4815,7 @@
             "avg_kills": 6.0,
             "avg_deaths": 4.0,
             "avg_assists": 7.0,
-            "avg_rating": 76.5,
+            "avg_rating": 75.9,
             "primary_role": "Mid"
           }
         ],
@@ -4748,7 +4828,7 @@
           "win_vs_loss": {
             "wins": {
               "games": 4,
-              "avg_rating": 85.3,
+              "avg_rating": 85.1,
               "deaths_per_10m": 0.35,
               "cspm": 7.6,
               "vspm": 1.01,
@@ -4759,7 +4839,7 @@
             },
             "losses": {
               "games": 1,
-              "avg_rating": 76.5,
+              "avg_rating": 75.9,
               "deaths_per_10m": 1.09,
               "cspm": 6.6,
               "vspm": 0.76,
@@ -4775,7 +4855,7 @@
             "primary_role": "Mid",
             "on_role_games": 5,
             "off_role_games": 0,
-            "on_role_avg": 83.5,
+            "on_role_avg": 83.3,
             "off_role_avg": null,
             "delta": null
           },
@@ -4785,205 +4865,9 @@
               "role": "Mid",
               "games": 3,
               "win_rate": 100.0,
-              "avg_rating": 83.2
+              "avg_rating": 82.9
             },
             "weakest_pick": null
-          }
-        }
-      },
-      {
-        "id": "8",
-        "name": "Chloe",
-        "discord_tag": "Chloe#0123",
-        "primary_role": "Mid",
-        "secondary_role": "Bot",
-        "fav_champs": [
-          "Viktor",
-          "Sylas",
-          "Hwei"
-        ],
-        "accounts": [
-          {
-            "puuid": "puuid-chloe-1",
-            "riot_id": "HweiArtist#NA1",
-            "linked_at": "2026-10-01T19:00:00"
-          }
-        ],
-        "games": 3,
-        "wins": 2,
-        "losses": 1,
-        "win_rate": 66.7,
-        "kda": 6.11,
-        "avg_rating": 82.5,
-        "grade": "S",
-        "mvps": 0,
-        "main_role": "Mid",
-        "kills": 24,
-        "deaths": 9,
-        "assists": 31,
-        "roles_played": {
-          "Mid": 3
-        },
-        "recent_matches": [
-          {
-            "match_id": "NA1_510010",
-            "date": "2026-11-08 21:30",
-            "mode": "Ranked 5s",
-            "result": "WIN",
-            "role": "Mid",
-            "champion": "Viktor",
-            "kills": 9,
-            "deaths": 2,
-            "assists": 10,
-            "rating": 82.8,
-            "grade": "S",
-            "highlight": "Hypercarry DPS",
-            "short_tip": "✓ Clean game — Hypercarry DPS",
-            "is_mvp": false
-          },
-          {
-            "match_id": "NA1_510007",
-            "date": "2026-11-06 22:15",
-            "mode": "Ranked Flex",
-            "result": "WIN",
-            "role": "Mid",
-            "champion": "Hwei",
-            "kills": 7,
-            "deaths": 2,
-            "assists": 15,
-            "rating": 87.1,
-            "grade": "S",
-            "highlight": "Hypercarry DPS",
-            "short_tip": "✓ Clean game — Hypercarry DPS",
-            "is_mvp": false
-          },
-          {
-            "match_id": "NA1_510005",
-            "date": "2026-11-04 20:20",
-            "mode": "Ranked Flex",
-            "result": "LOSS",
-            "role": "Mid",
-            "champion": "Sylas",
-            "kills": 8,
-            "deaths": 5,
-            "assists": 6,
-            "rating": 77.5,
-            "grade": "A+",
-            "highlight": "Solid Contributor",
-            "short_tip": "✓ Clean game — Solid Contributor",
-            "is_mvp": false
-          }
-        ],
-        "pillars_avg": {
-          "combat": 95.8,
-          "damage": 84.8,
-          "objective": 46.1,
-          "frontline": 0.0,
-          "utility": 54.3,
-          "macro_vision": 77.3
-        },
-        "champion_pool": [
-          {
-            "champion": "Hwei",
-            "role": "Mid",
-            "archetype": "artillery",
-            "games": 1,
-            "wins": 1,
-            "losses": 0,
-            "win_rate": 100.0,
-            "kda": 11.0,
-            "avg_kills": 7.0,
-            "avg_deaths": 2.0,
-            "avg_assists": 15.0,
-            "avg_rating": 87.1,
-            "primary_role": "Mid"
-          },
-          {
-            "champion": "Viktor",
-            "role": "Mid",
-            "archetype": "battlemage",
-            "games": 1,
-            "wins": 1,
-            "losses": 0,
-            "win_rate": 100.0,
-            "kda": 9.5,
-            "avg_kills": 9.0,
-            "avg_deaths": 2.0,
-            "avg_assists": 10.0,
-            "avg_rating": 82.8,
-            "primary_role": "Mid"
-          },
-          {
-            "champion": "Sylas",
-            "role": "Mid",
-            "archetype": "burst",
-            "games": 1,
-            "wins": 0,
-            "losses": 1,
-            "win_rate": 0.0,
-            "kda": 2.8,
-            "avg_kills": 8.0,
-            "avg_deaths": 5.0,
-            "avg_assists": 6.0,
-            "avg_rating": 77.5,
-            "primary_role": "Mid"
-          }
-        ],
-        "coaching": {
-          "player": "Chloe",
-          "games_analyzed": 3,
-          "wins": 2,
-          "losses": 1,
-          "top_focus_areas": [],
-          "win_vs_loss": {
-            "wins": {
-              "games": 2,
-              "avg_rating": 84.9,
-              "deaths_per_10m": 0.6,
-              "cspm": 7.3,
-              "vspm": 0.89,
-              "kp_pct": null,
-              "dpm": 986.0,
-              "gold_diff_15": null,
-              "cs_diff_15": null
-            },
-            "losses": {
-              "games": 1,
-              "avg_rating": 77.5,
-              "deaths_per_10m": 1.49,
-              "cspm": 6.3,
-              "vspm": 0.72,
-              "kp_pct": null,
-              "dpm": 788.0,
-              "gold_diff_15": null,
-              "cs_diff_15": null
-            },
-            "biggest_loss_drop": "Deaths jump from 0.6 to 1.5/10m in losses"
-          },
-          "death_profile": null,
-          "role_fit": {
-            "primary_role": "Mid",
-            "on_role_games": 3,
-            "off_role_games": 0,
-            "on_role_avg": 82.5,
-            "off_role_avg": null,
-            "delta": null
-          },
-          "champion_fit": {
-            "best_pick": {
-              "champion": "Hwei",
-              "role": "Mid",
-              "games": 1,
-              "win_rate": 100.0,
-              "avg_rating": 87.1
-            },
-            "weakest_pick": {
-              "champion": "Sylas",
-              "role": "Mid",
-              "games": 1,
-              "win_rate": 0.0,
-              "avg_rating": 77.5
-            }
           }
         }
       },
@@ -5010,7 +4894,7 @@
         "losses": 1,
         "win_rate": 80.0,
         "kda": 11.6,
-        "avg_rating": 81.9,
+        "avg_rating": 81.8,
         "grade": "S",
         "mvps": 0,
         "main_role": "Support",
@@ -5031,7 +4915,7 @@
             "kills": 1,
             "deaths": 1,
             "assists": 26,
-            "rating": 88.7,
+            "rating": 88.5,
             "grade": "S+",
             "highlight": "Clutch Guardian",
             "short_tip": "✓ Clean game — Clutch Guardian",
@@ -5047,7 +4931,7 @@
             "kills": 2,
             "deaths": 2,
             "assists": 22,
-            "rating": 86.6,
+            "rating": 86.4,
             "grade": "S",
             "highlight": "Clutch Guardian",
             "short_tip": "✓ Clean game — Clutch Guardian",
@@ -5063,7 +4947,7 @@
             "kills": 0,
             "deaths": 4,
             "assists": 16,
-            "rating": 66.0,
+            "rating": 66.3,
             "grade": "A",
             "highlight": "Clutch Guardian",
             "short_tip": "✓ Clean game — Clutch Guardian",
@@ -5079,7 +4963,7 @@
             "kills": 2,
             "deaths": 2,
             "assists": 23,
-            "rating": 87.6,
+            "rating": 87.5,
             "grade": "S",
             "highlight": "Unkillable Frontline",
             "short_tip": "✓ Clean game — Unkillable Frontline",
@@ -5095,7 +4979,7 @@
             "kills": 1,
             "deaths": 1,
             "assists": 23,
-            "rating": 80.5,
+            "rating": 80.3,
             "grade": "S",
             "highlight": "Clutch Guardian",
             "short_tip": "✓ Clean game — Clutch Guardian",
@@ -5103,12 +4987,12 @@
           }
         ],
         "pillars_avg": {
-          "combat": 93.4,
+          "combat": 93.3,
           "damage": 60.6,
           "objective": 0.0,
           "frontline": 91.9,
           "utility": 76.8,
-          "macro_vision": 78.1
+          "macro_vision": 78.0
         },
         "champion_pool": [
           {
@@ -5138,7 +5022,7 @@
             "avg_kills": 2.0,
             "avg_deaths": 2.0,
             "avg_assists": 23.0,
-            "avg_rating": 87.6,
+            "avg_rating": 87.5,
             "primary_role": "Support"
           },
           {
@@ -5153,7 +5037,7 @@
             "avg_kills": 2.0,
             "avg_deaths": 2.0,
             "avg_assists": 22.0,
-            "avg_rating": 86.6,
+            "avg_rating": 86.4,
             "primary_role": "Support"
           }
         ],
@@ -5166,7 +5050,7 @@
           "win_vs_loss": {
             "wins": {
               "games": 4,
-              "avg_rating": 85.8,
+              "avg_rating": 85.7,
               "deaths_per_10m": 0.52,
               "cspm": null,
               "vspm": 2.37,
@@ -5177,7 +5061,7 @@
             },
             "losses": {
               "games": 1,
-              "avg_rating": 66.0,
+              "avg_rating": 66.3,
               "deaths_per_10m": 1.09,
               "cspm": null,
               "vspm": 1.85,
@@ -5193,7 +5077,7 @@
             "primary_role": "Support",
             "on_role_games": 5,
             "off_role_games": 0,
-            "on_role_avg": 81.9,
+            "on_role_avg": 81.8,
             "off_role_avg": null,
             "delta": null
           },
@@ -5206,6 +5090,202 @@
               "avg_rating": 78.4
             },
             "weakest_pick": null
+          }
+        }
+      },
+      {
+        "id": "8",
+        "name": "Chloe",
+        "discord_tag": "Chloe#0123",
+        "primary_role": "Mid",
+        "secondary_role": "Bot",
+        "fav_champs": [
+          "Viktor",
+          "Sylas",
+          "Hwei"
+        ],
+        "accounts": [
+          {
+            "puuid": "puuid-chloe-1",
+            "riot_id": "HweiArtist#NA1",
+            "linked_at": "2026-10-01T19:00:00"
+          }
+        ],
+        "games": 3,
+        "wins": 2,
+        "losses": 1,
+        "win_rate": 66.7,
+        "kda": 6.11,
+        "avg_rating": 81.7,
+        "grade": "S",
+        "mvps": 0,
+        "main_role": "Mid",
+        "kills": 24,
+        "deaths": 9,
+        "assists": 31,
+        "roles_played": {
+          "Mid": 3
+        },
+        "recent_matches": [
+          {
+            "match_id": "NA1_510010",
+            "date": "2026-11-08 21:30",
+            "mode": "Ranked 5s",
+            "result": "WIN",
+            "role": "Mid",
+            "champion": "Viktor",
+            "kills": 9,
+            "deaths": 2,
+            "assists": 10,
+            "rating": 81.8,
+            "grade": "S",
+            "highlight": "Hypercarry DPS",
+            "short_tip": "✓ Clean game — Hypercarry DPS",
+            "is_mvp": false
+          },
+          {
+            "match_id": "NA1_510007",
+            "date": "2026-11-06 22:15",
+            "mode": "Ranked Flex",
+            "result": "WIN",
+            "role": "Mid",
+            "champion": "Hwei",
+            "kills": 7,
+            "deaths": 2,
+            "assists": 15,
+            "rating": 86.7,
+            "grade": "S",
+            "highlight": "Hypercarry DPS",
+            "short_tip": "✓ Clean game — Hypercarry DPS",
+            "is_mvp": false
+          },
+          {
+            "match_id": "NA1_510005",
+            "date": "2026-11-04 20:20",
+            "mode": "Ranked Flex",
+            "result": "LOSS",
+            "role": "Mid",
+            "champion": "Sylas",
+            "kills": 8,
+            "deaths": 5,
+            "assists": 6,
+            "rating": 76.7,
+            "grade": "A+",
+            "highlight": "Solid Contributor",
+            "short_tip": "✓ Clean game — Solid Contributor",
+            "is_mvp": false
+          }
+        ],
+        "pillars_avg": {
+          "combat": 93.2,
+          "damage": 84.8,
+          "objective": 46.1,
+          "frontline": 0.0,
+          "utility": 54.3,
+          "macro_vision": 77.4
+        },
+        "champion_pool": [
+          {
+            "champion": "Hwei",
+            "role": "Mid",
+            "archetype": "artillery",
+            "games": 1,
+            "wins": 1,
+            "losses": 0,
+            "win_rate": 100.0,
+            "kda": 11.0,
+            "avg_kills": 7.0,
+            "avg_deaths": 2.0,
+            "avg_assists": 15.0,
+            "avg_rating": 86.7,
+            "primary_role": "Mid"
+          },
+          {
+            "champion": "Viktor",
+            "role": "Mid",
+            "archetype": "battlemage",
+            "games": 1,
+            "wins": 1,
+            "losses": 0,
+            "win_rate": 100.0,
+            "kda": 9.5,
+            "avg_kills": 9.0,
+            "avg_deaths": 2.0,
+            "avg_assists": 10.0,
+            "avg_rating": 81.8,
+            "primary_role": "Mid"
+          },
+          {
+            "champion": "Sylas",
+            "role": "Mid",
+            "archetype": "burst",
+            "games": 1,
+            "wins": 0,
+            "losses": 1,
+            "win_rate": 0.0,
+            "kda": 2.8,
+            "avg_kills": 8.0,
+            "avg_deaths": 5.0,
+            "avg_assists": 6.0,
+            "avg_rating": 76.7,
+            "primary_role": "Mid"
+          }
+        ],
+        "coaching": {
+          "player": "Chloe",
+          "games_analyzed": 3,
+          "wins": 2,
+          "losses": 1,
+          "top_focus_areas": [],
+          "win_vs_loss": {
+            "wins": {
+              "games": 2,
+              "avg_rating": 84.2,
+              "deaths_per_10m": 0.6,
+              "cspm": 7.3,
+              "vspm": 0.89,
+              "kp_pct": null,
+              "dpm": 986.0,
+              "gold_diff_15": null,
+              "cs_diff_15": null
+            },
+            "losses": {
+              "games": 1,
+              "avg_rating": 76.7,
+              "deaths_per_10m": 1.49,
+              "cspm": 6.3,
+              "vspm": 0.72,
+              "kp_pct": null,
+              "dpm": 788.0,
+              "gold_diff_15": null,
+              "cs_diff_15": null
+            },
+            "biggest_loss_drop": "Deaths jump from 0.6 to 1.5/10m in losses"
+          },
+          "death_profile": null,
+          "role_fit": {
+            "primary_role": "Mid",
+            "on_role_games": 3,
+            "off_role_games": 0,
+            "on_role_avg": 81.7,
+            "off_role_avg": null,
+            "delta": null
+          },
+          "champion_fit": {
+            "best_pick": {
+              "champion": "Hwei",
+              "role": "Mid",
+              "games": 1,
+              "win_rate": 100.0,
+              "avg_rating": 86.7
+            },
+            "weakest_pick": {
+              "champion": "Sylas",
+              "role": "Mid",
+              "games": 1,
+              "win_rate": 0.0,
+              "avg_rating": 76.7
+            }
           }
         }
       },
@@ -5232,7 +5312,7 @@
         "losses": 1,
         "win_rate": 66.7,
         "kda": 4.1,
-        "avg_rating": 80.5,
+        "avg_rating": 80.6,
         "grade": "S",
         "mvps": 0,
         "main_role": "Top",
@@ -5253,7 +5333,7 @@
             "kills": 5,
             "deaths": 3,
             "assists": 11,
-            "rating": 80.4,
+            "rating": 80.1,
             "grade": "S",
             "highlight": "Unkillable Frontline",
             "short_tip": "✓ Clean game — Unkillable Frontline",
@@ -5269,7 +5349,7 @@
             "kills": 8,
             "deaths": 2,
             "assists": 6,
-            "rating": 88.1,
+            "rating": 88.0,
             "grade": "S+",
             "highlight": "Unkillable Frontline",
             "short_tip": "✓ Clean game — Unkillable Frontline",
@@ -5285,20 +5365,20 @@
             "kills": 2,
             "deaths": 5,
             "assists": 9,
-            "rating": 72.9,
-            "grade": "A",
+            "rating": 73.6,
+            "grade": "A+",
             "highlight": "Unkillable Frontline",
             "short_tip": "✓ Clean game — Unkillable Frontline",
             "is_mvp": false
           }
         ],
         "pillars_avg": {
-          "combat": 85.7,
+          "combat": 86.1,
           "damage": 85.2,
           "objective": 70.3,
           "frontline": 90.8,
           "utility": 45.2,
-          "macro_vision": 75.0
+          "macro_vision": 74.8
         },
         "champion_pool": [
           {
@@ -5313,7 +5393,7 @@
             "avg_kills": 8.0,
             "avg_deaths": 2.0,
             "avg_assists": 6.0,
-            "avg_rating": 88.1,
+            "avg_rating": 88.0,
             "primary_role": "Top"
           },
           {
@@ -5328,7 +5408,7 @@
             "avg_kills": 5.0,
             "avg_deaths": 3.0,
             "avg_assists": 11.0,
-            "avg_rating": 80.4,
+            "avg_rating": 80.1,
             "primary_role": "Top"
           },
           {
@@ -5343,7 +5423,7 @@
             "avg_kills": 2.0,
             "avg_deaths": 5.0,
             "avg_assists": 9.0,
-            "avg_rating": 72.9,
+            "avg_rating": 73.6,
             "primary_role": "Top"
           }
         ],
@@ -5356,7 +5436,7 @@
           "win_vs_loss": {
             "wins": {
               "games": 2,
-              "avg_rating": 84.2,
+              "avg_rating": 84.0,
               "deaths_per_10m": 0.75,
               "cspm": 7.1,
               "vspm": 0.76,
@@ -5367,7 +5447,7 @@
             },
             "losses": {
               "games": 1,
-              "avg_rating": 72.9,
+              "avg_rating": 73.6,
               "deaths_per_10m": 1.49,
               "cspm": 5.8,
               "vspm": 0.63,
@@ -5383,7 +5463,7 @@
             "primary_role": "Top",
             "on_role_games": 3,
             "off_role_games": 0,
-            "on_role_avg": 80.5,
+            "on_role_avg": 80.6,
             "off_role_avg": null,
             "delta": null
           },
@@ -5393,14 +5473,14 @@
               "role": "Top",
               "games": 1,
               "win_rate": 100.0,
-              "avg_rating": 88.1
+              "avg_rating": 88.0
             },
             "weakest_pick": {
               "champion": "Malphite",
               "role": "Top",
               "games": 1,
               "win_rate": 0.0,
-              "avg_rating": 72.9
+              "avg_rating": 73.6
             }
           }
         }
@@ -5428,7 +5508,7 @@
         "losses": 1,
         "win_rate": 66.7,
         "kda": 6.2,
-        "avg_rating": 77.5,
+        "avg_rating": 77.7,
         "grade": "A+",
         "mvps": 0,
         "main_role": "Support",
@@ -5481,7 +5561,7 @@
             "kills": 1,
             "deaths": 5,
             "assists": 14,
-            "rating": 65.5,
+            "rating": 65.9,
             "grade": "A",
             "highlight": "Solid Contributor",
             "short_tip": "✓ Clean game — Solid Contributor",
@@ -5489,7 +5569,7 @@
           }
         ],
         "pillars_avg": {
-          "combat": 89.9,
+          "combat": 90.5,
           "damage": 48.9,
           "objective": 0.0,
           "frontline": 90.1,
@@ -5539,7 +5619,7 @@
             "avg_kills": 1.0,
             "avg_deaths": 5.0,
             "avg_assists": 14.0,
-            "avg_rating": 65.5,
+            "avg_rating": 65.9,
             "primary_role": "Support"
           }
         ],
@@ -5563,7 +5643,7 @@
             },
             "losses": {
               "games": 1,
-              "avg_rating": 65.5,
+              "avg_rating": 65.9,
               "deaths_per_10m": 1.49,
               "cspm": null,
               "vspm": 1.91,
@@ -5579,7 +5659,7 @@
             "primary_role": "Support",
             "on_role_games": 3,
             "off_role_games": 0,
-            "on_role_avg": 77.5,
+            "on_role_avg": 77.7,
             "off_role_avg": null,
             "delta": null
           },
@@ -5596,7 +5676,7 @@
               "role": "Support",
               "games": 1,
               "win_rate": 0.0,
-              "avg_rating": 65.5
+              "avg_rating": 65.9
             }
           }
         }
@@ -5624,7 +5704,7 @@
         "losses": 2,
         "win_rate": 33.3,
         "kda": 3.57,
-        "avg_rating": 61.3,
+        "avg_rating": 61.7,
         "grade": "B",
         "mvps": 0,
         "main_role": "Jungle",
@@ -5645,7 +5725,7 @@
             "kills": 3,
             "deaths": 6,
             "assists": 12,
-            "rating": 58.3,
+            "rating": 59.1,
             "grade": "B",
             "highlight": "Unkillable Frontline",
             "short_tip": "↑ Objective pressure (11/100)",
@@ -5661,7 +5741,7 @@
             "kills": 4,
             "deaths": 2,
             "assists": 19,
-            "rating": 78.9,
+            "rating": 79.0,
             "grade": "A+",
             "highlight": "Unkillable Frontline",
             "short_tip": "↑ Objective pressure (48/100)",
@@ -5677,7 +5757,7 @@
             "kills": 5,
             "deaths": 6,
             "assists": 7,
-            "rating": 46.7,
+            "rating": 46.9,
             "grade": "C",
             "highlight": "Grey Screen Tourist",
             "short_tip": "↑ Objective pressure (11/100)",
@@ -5685,12 +5765,12 @@
           }
         ],
         "pillars_avg": {
-          "combat": 79.8,
+          "combat": 81.2,
           "damage": 83.6,
           "objective": 23.4,
           "frontline": 72.1,
           "utility": 52.9,
-          "macro_vision": 69.0
+          "macro_vision": 69.5
         },
         "champion_pool": [
           {
@@ -5705,7 +5785,7 @@
             "avg_kills": 4.0,
             "avg_deaths": 2.0,
             "avg_assists": 19.0,
-            "avg_rating": 78.9,
+            "avg_rating": 79.0,
             "primary_role": "Jungle"
           },
           {
@@ -5720,7 +5800,7 @@
             "avg_kills": 3.0,
             "avg_deaths": 6.0,
             "avg_assists": 12.0,
-            "avg_rating": 58.3,
+            "avg_rating": 59.1,
             "primary_role": "Jungle"
           },
           {
@@ -5735,7 +5815,7 @@
             "avg_kills": 5.0,
             "avg_deaths": 6.0,
             "avg_assists": 7.0,
-            "avg_rating": 46.7,
+            "avg_rating": 46.9,
             "primary_role": "Jungle"
           }
         ],
@@ -5771,7 +5851,7 @@
           "win_vs_loss": {
             "wins": {
               "games": 1,
-              "avg_rating": 78.9,
+              "avg_rating": 79.0,
               "deaths_per_10m": 0.62,
               "cspm": 5.4,
               "vspm": 1.16,
@@ -5782,7 +5862,7 @@
             },
             "losses": {
               "games": 2,
-              "avg_rating": 52.5,
+              "avg_rating": 53.0,
               "deaths_per_10m": 1.71,
               "cspm": 4.8,
               "vspm": 0.89,
@@ -5798,7 +5878,7 @@
             "primary_role": "Jungle",
             "on_role_games": 3,
             "off_role_games": 0,
-            "on_role_avg": 61.3,
+            "on_role_avg": 61.7,
             "off_role_avg": null,
             "delta": null
           },
@@ -5808,14 +5888,14 @@
               "role": "Jungle",
               "games": 1,
               "win_rate": 100.0,
-              "avg_rating": 78.9
+              "avg_rating": 79.0
             },
             "weakest_pick": {
               "champion": "Xin Zhao",
               "role": "Jungle",
               "games": 1,
               "win_rate": 0.0,
-              "avg_rating": 46.7
+              "avg_rating": 46.9
             }
           }
         }
@@ -5835,7 +5915,7 @@
           "synergy_score": 86.7,
           "tier": "S Tier",
           "tag": "2v8 Bot Kingdom",
-          "avg_duo_rating": 84.1,
+          "avg_duo_rating": 83.9,
           "coordination_score": 92.3,
           "favorite_combo": "Jinx + Lulu",
           "adc": "João",
@@ -5855,7 +5935,7 @@
           "tag": "2v8 Bot Kingdom",
           "avg_duo_rating": 81.0,
           "coordination_score": 87.3,
-          "favorite_combo": "Ashe + Nautilus",
+          "favorite_combo": "Varus + Rakan",
           "adc": "Leo",
           "support": "Sarah"
         }
@@ -5870,10 +5950,10 @@
           "losses": 0,
           "win_rate": 100.0,
           "combined_kda": 14.5,
-          "synergy_score": 90.1,
+          "synergy_score": 90.0,
           "tier": "S Tier",
           "tag": "Map Terror 2v2",
-          "avg_duo_rating": 84.9,
+          "avg_duo_rating": 84.5,
           "coordination_score": 85.3,
           "favorite_combo": "Ahri + Vi"
         },
@@ -5889,7 +5969,7 @@
           "synergy_score": 72.1,
           "tier": "A Tier",
           "tag": "Map Terror 2v2",
-          "avg_duo_rating": 85.4,
+          "avg_duo_rating": 85.0,
           "coordination_score": 93.2,
           "favorite_combo": "Viktor + Sejuani"
         },
@@ -5905,9 +5985,9 @@
           "synergy_score": 64.2,
           "tier": "B Tier",
           "tag": "Lethal Core",
-          "avg_duo_rating": 72.5,
+          "avg_duo_rating": 72.3,
           "coordination_score": 85.7,
-          "favorite_combo": "Hwei + Amumu"
+          "favorite_combo": "Sylas + Xin Zhao"
         },
         {
           "pair": "Elena (MID) & Alex (JNG)",
@@ -5921,7 +6001,7 @@
           "synergy_score": 50.9,
           "tier": "B Tier",
           "tag": "Objective Anchors",
-          "avg_duo_rating": 67.4,
+          "avg_duo_rating": 67.5,
           "coordination_score": 79.0,
           "favorite_combo": "Syndra + Zac"
         }
@@ -5936,10 +6016,10 @@
           "losses": 0,
           "win_rate": 100.0,
           "combined_kda": 12.38,
-          "synergy_score": 89.4,
+          "synergy_score": 89.3,
           "tier": "S Tier",
           "tag": "Topside Raidbosses",
-          "avg_duo_rating": 86.0,
+          "avg_duo_rating": 85.6,
           "coordination_score": 78.1,
           "favorite_combo": "Ornn + Vi"
         },
@@ -5971,9 +6051,9 @@
           "synergy_score": 61.6,
           "tier": "B Tier",
           "tag": "Lethal Core",
-          "avg_duo_rating": 71.7,
+          "avg_duo_rating": 71.9,
           "coordination_score": 85.3,
-          "favorite_combo": "Malphite + Xin Zhao"
+          "favorite_combo": "Jax + Amumu"
         },
         {
           "pair": "David (TOP) & Alex (JNG)",
@@ -5984,10 +6064,10 @@
           "losses": 1,
           "win_rate": 0.0,
           "combined_kda": 2.45,
-          "synergy_score": 50.4,
+          "synergy_score": 50.5,
           "tier": "B Tier",
           "tag": "Objective Anchors",
-          "avg_duo_rating": 67.8,
+          "avg_duo_rating": 68.6,
           "coordination_score": 92.6,
           "favorite_combo": "Ornn + Zac"
         }
@@ -6002,10 +6082,10 @@
           "losses": 0,
           "win_rate": 100.0,
           "combined_kda": 13.36,
-          "synergy_score": 90.4,
+          "synergy_score": 90.3,
           "tier": "S Tier",
           "tag": "Vision & Roam Lords",
-          "avg_duo_rating": 85.2,
+          "avg_duo_rating": 84.8,
           "coordination_score": 86.9,
           "favorite_combo": "Lulu + Vi"
         },
@@ -6021,7 +6101,7 @@
           "synergy_score": 72.2,
           "tier": "A Tier",
           "tag": "Vision & Roam Lords",
-          "avg_duo_rating": 85.5,
+          "avg_duo_rating": 85.6,
           "coordination_score": 94.9,
           "favorite_combo": "Thresh + Sejuani"
         },
@@ -6037,7 +6117,7 @@
           "synergy_score": 62.9,
           "tier": "B Tier",
           "tag": "Lethal Core",
-          "avg_duo_rating": 68.8,
+          "avg_duo_rating": 69.0,
           "coordination_score": 85.9,
           "favorite_combo": "Nautilus + Amumu"
         },
@@ -6053,7 +6133,7 @@
           "synergy_score": 52.1,
           "tier": "B Tier",
           "tag": "Objective Anchors",
-          "avg_duo_rating": 62.1,
+          "avg_duo_rating": 62.7,
           "coordination_score": 91.2,
           "favorite_combo": "Lulu + Zac"
         }
@@ -6075,7 +6155,7 @@
         "dpm": 770.0,
         "cspm": 6.1,
         "vspm": 1.12,
-        "avg_rating": 85.7,
+        "avg_rating": 85.1,
         "grade": "S",
         "primary_role": "Jungle",
         "roles": {
@@ -6101,7 +6181,7 @@
         "dpm": 899.0,
         "cspm": 7.5,
         "vspm": 1.01,
-        "avg_rating": 83.2,
+        "avg_rating": 82.9,
         "grade": "S",
         "primary_role": "Mid",
         "roles": {
@@ -6127,7 +6207,7 @@
         "dpm": 1126.0,
         "cspm": 8.0,
         "vspm": 0.83,
-        "avg_rating": 86.4,
+        "avg_rating": 86.1,
         "grade": "S",
         "primary_role": "Bot",
         "roles": {
@@ -6153,7 +6233,7 @@
         "dpm": 535.0,
         "cspm": 6.4,
         "vspm": 0.82,
-        "avg_rating": 85.1,
+        "avg_rating": 85.2,
         "grade": "S",
         "primary_role": "Top",
         "roles": {
@@ -6231,7 +6311,7 @@
         "dpm": 878.0,
         "cspm": 7.4,
         "vspm": 1.0,
-        "avg_rating": 89.5,
+        "avg_rating": 89.7,
         "grade": "S+",
         "primary_role": "Bot",
         "roles": {
@@ -6257,7 +6337,7 @@
         "dpm": 1014.0,
         "cspm": 7.6,
         "vspm": 0.92,
-        "avg_rating": 89.1,
+        "avg_rating": 89.2,
         "grade": "S+",
         "primary_role": "Bot",
         "roles": {
@@ -6283,7 +6363,7 @@
         "dpm": 517.0,
         "cspm": 6.2,
         "vspm": 0.95,
-        "avg_rating": 88.5,
+        "avg_rating": 88.7,
         "grade": "S+",
         "primary_role": "Top",
         "roles": {
@@ -6309,7 +6389,7 @@
         "dpm": 503.0,
         "cspm": 5.4,
         "vspm": 1.23,
-        "avg_rating": 88.1,
+        "avg_rating": 88.2,
         "grade": "S+",
         "primary_role": "Jungle",
         "roles": {
@@ -6335,7 +6415,7 @@
         "dpm": 825.0,
         "cspm": 7.6,
         "vspm": 0.75,
-        "avg_rating": 88.1,
+        "avg_rating": 88.0,
         "grade": "S+",
         "primary_role": "Top",
         "roles": {
@@ -6361,7 +6441,7 @@
         "dpm": 303.0,
         "cspm": 1.1,
         "vspm": 2.41,
-        "avg_rating": 87.6,
+        "avg_rating": 87.5,
         "grade": "S",
         "primary_role": "Support",
         "roles": {
@@ -6387,7 +6467,7 @@
         "dpm": 984.0,
         "cspm": 7.2,
         "vspm": 0.97,
-        "avg_rating": 87.1,
+        "avg_rating": 86.7,
         "grade": "S",
         "primary_role": "Mid",
         "roles": {
@@ -6413,7 +6493,7 @@
         "dpm": 289.0,
         "cspm": 1.0,
         "vspm": 2.36,
-        "avg_rating": 86.6,
+        "avg_rating": 86.4,
         "grade": "S",
         "primary_role": "Support",
         "roles": {
@@ -6491,7 +6571,7 @@
         "dpm": 875.0,
         "cspm": 7.1,
         "vspm": 0.79,
-        "avg_rating": 84.0,
+        "avg_rating": 83.0,
         "grade": "S",
         "primary_role": "Top",
         "roles": {
@@ -6500,32 +6580,6 @@
         "top_pilot": "David",
         "pilots": {
           "David": 1
-        }
-      },
-      {
-        "champion": "Kai'Sa",
-        "role": "Bot",
-        "archetype": "marksman",
-        "picks": 1,
-        "wins": 1,
-        "losses": 0,
-        "win_rate": 100.0,
-        "kda": 9.0,
-        "avg_kills": 10.0,
-        "avg_deaths": 2.0,
-        "avg_assists": 8.0,
-        "dpm": 979.0,
-        "cspm": 7.8,
-        "vspm": 0.82,
-        "avg_rating": 83.5,
-        "grade": "S",
-        "primary_role": "Bot",
-        "roles": {
-          "Bot": 1
-        },
-        "top_pilot": "João",
-        "pilots": {
-          "João": 1
         }
       },
       {
@@ -6555,6 +6609,32 @@
         }
       },
       {
+        "champion": "Kai'Sa",
+        "role": "Bot",
+        "archetype": "marksman",
+        "picks": 1,
+        "wins": 1,
+        "losses": 0,
+        "win_rate": 100.0,
+        "kda": 9.0,
+        "avg_kills": 10.0,
+        "avg_deaths": 2.0,
+        "avg_assists": 8.0,
+        "dpm": 979.0,
+        "cspm": 7.8,
+        "vspm": 0.82,
+        "avg_rating": 82.6,
+        "grade": "S",
+        "primary_role": "Bot",
+        "roles": {
+          "Bot": 1
+        },
+        "top_pilot": "João",
+        "pilots": {
+          "João": 1
+        }
+      },
+      {
         "champion": "Viktor",
         "role": "Mid",
         "archetype": "battlemage",
@@ -6569,7 +6649,7 @@
         "dpm": 988.0,
         "cspm": 7.4,
         "vspm": 0.82,
-        "avg_rating": 82.8,
+        "avg_rating": 81.8,
         "grade": "S",
         "primary_role": "Mid",
         "roles": {
@@ -6595,7 +6675,7 @@
         "dpm": 600.0,
         "cspm": 5.8,
         "vspm": 1.21,
-        "avg_rating": 80.9,
+        "avg_rating": 80.5,
         "grade": "S",
         "primary_role": "Jungle",
         "roles": {
@@ -6621,7 +6701,7 @@
         "dpm": 640.0,
         "cspm": 6.7,
         "vspm": 0.76,
-        "avg_rating": 80.4,
+        "avg_rating": 80.1,
         "grade": "S",
         "primary_role": "Top",
         "roles": {
@@ -6647,7 +6727,7 @@
         "dpm": 512.0,
         "cspm": 5.4,
         "vspm": 1.16,
-        "avg_rating": 78.9,
+        "avg_rating": 79.0,
         "grade": "A+",
         "primary_role": "Jungle",
         "roles": {
@@ -6673,7 +6753,7 @@
         "dpm": 770.0,
         "cspm": 6.8,
         "vspm": 0.75,
-        "avg_rating": 78.3,
+        "avg_rating": 78.1,
         "grade": "A+",
         "primary_role": "Bot",
         "roles": {
@@ -6699,7 +6779,7 @@
         "dpm": 788.0,
         "cspm": 6.3,
         "vspm": 0.72,
-        "avg_rating": 77.5,
+        "avg_rating": 76.7,
         "grade": "A+",
         "primary_role": "Mid",
         "roles": {
@@ -6725,7 +6805,7 @@
         "dpm": 728.0,
         "cspm": 6.6,
         "vspm": 0.76,
-        "avg_rating": 76.5,
+        "avg_rating": 75.9,
         "grade": "A+",
         "primary_role": "Mid",
         "roles": {
@@ -6751,8 +6831,8 @@
         "dpm": 442.0,
         "cspm": 5.8,
         "vspm": 0.63,
-        "avg_rating": 72.9,
-        "grade": "A",
+        "avg_rating": 73.6,
+        "grade": "A+",
         "primary_role": "Top",
         "roles": {
           "Top": 1
@@ -6777,7 +6857,7 @@
         "dpm": 176.0,
         "cspm": 0.8,
         "vspm": 1.91,
-        "avg_rating": 65.5,
+        "avg_rating": 65.9,
         "grade": "A",
         "primary_role": "Support",
         "roles": {
@@ -6803,7 +6883,7 @@
         "dpm": 432.0,
         "cspm": 4.8,
         "vspm": 0.95,
-        "avg_rating": 58.3,
+        "avg_rating": 59.1,
         "grade": "B",
         "primary_role": "Jungle",
         "roles": {
@@ -6829,7 +6909,7 @@
         "dpm": 534.0,
         "cspm": 4.9,
         "vspm": 0.84,
-        "avg_rating": 46.7,
+        "avg_rating": 46.9,
         "grade": "C",
         "primary_role": "Jungle",
         "roles": {
@@ -6847,84 +6927,84 @@
         "picks": 9,
         "wins": 6,
         "win_rate": 66.7,
-        "avg_rating": 80.6
+        "avg_rating": 80.8
       },
       {
         "archetype": "marksman",
         "picks": 8,
         "wins": 6,
         "win_rate": 75.0,
-        "avg_rating": 85.6
+        "avg_rating": 85.4
       },
       {
         "archetype": "burst",
         "picks": 6,
         "wins": 4,
         "win_rate": 66.7,
-        "avg_rating": 82.5
+        "avg_rating": 82.2
       },
       {
         "archetype": "diver",
         "picks": 5,
         "wins": 4,
         "win_rate": 80.0,
-        "avg_rating": 76.9
+        "avg_rating": 76.5
       },
       {
         "archetype": "enchanter",
         "picks": 4,
         "wins": 3,
         "win_rate": 75.0,
-        "avg_rating": 80.5
+        "avg_rating": 80.4
       },
       {
         "archetype": "catcher",
         "picks": 2,
         "wins": 1,
         "win_rate": 50.0,
-        "avg_rating": 74.2
+        "avg_rating": 74.4
       },
       {
         "archetype": "juggernaut",
         "picks": 1,
         "wins": 1,
         "win_rate": 100.0,
-        "avg_rating": 84.0
+        "avg_rating": 83.0
       },
       {
         "archetype": "specialist",
         "picks": 1,
         "wins": 1,
         "win_rate": 100.0,
-        "avg_rating": 80.4
+        "avg_rating": 80.1
       },
       {
         "archetype": "battlemage",
         "picks": 1,
         "wins": 1,
         "win_rate": 100.0,
-        "avg_rating": 82.8
+        "avg_rating": 81.8
       },
       {
         "archetype": "warden",
         "picks": 1,
         "wins": 1,
         "win_rate": 100.0,
-        "avg_rating": 88.5
+        "avg_rating": 88.7
       },
       {
         "archetype": "skirmisher",
         "picks": 1,
         "wins": 1,
         "win_rate": 100.0,
-        "avg_rating": 88.1
+        "avg_rating": 88.0
       },
       {
         "archetype": "artillery",
         "picks": 1,
         "wins": 1,
         "win_rate": 100.0,
-        "avg_rating": 87.1
+        "avg_rating": 86.7
       }
     ],
     "role_distribution": {
