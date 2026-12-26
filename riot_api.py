@@ -56,9 +56,9 @@ def _is_position_in_lane(pos_role: str, x: Optional[int], y: Optional[int]) -> b
     if x is None or y is None:
         return True
     if pos_role == "TOP":
-        return x < 4800 or y > 10000
+        return x < 4800 and y > 10000
     if pos_role == "BOTTOM" or pos_role == "UTILITY":
-        return y < 4800 or x > 10000
+        return y < 4800 and x > 10000
     if pos_role == "MIDDLE":
         return abs(x - y) <= 2800 and 3000 <= x <= 12000 and 3000 <= y <= 12000
     return False
@@ -73,6 +73,7 @@ def _is_any_lane_position(x: Optional[int], y: Optional[int]) -> bool:
         or _is_position_in_lane("MIDDLE", x, y)
         or _is_position_in_lane("BOTTOM", x, y)
     )
+
 
 REMAKE_MAX_DURATION_SEC = 300  # 5 minutes
 
