@@ -202,6 +202,29 @@ class TestPerformanceCoaching(unittest.TestCase):
         self.assertIn("⏱️ Laning & Death Timing (Timeline)", field_names)
         self.assertIn("🧭 Role & Champion Fit", field_names)
 
+        # Verify causal timeline averages appear in the Discord embed timeline field
+        tl_field = next(f for f in coach_embed.fields if f.name == "⏱️ Laning & Death Timing (Timeline)")
+        self.assertIn("Causal Impact / Game", tl_field.value)
+        self.assertIn("Pre-Bldg", tl_field.value)
+        self.assertIn("Traded", tl_field.value)
+        self.assertIn("Obj-Conv TD", tl_field.value)
+        self.assertIn("Early Roam TD", tl_field.value)
+
+        # Legacy death_profile without causal keys should omit the causal impact line
+        legacy_report = {
+            **report,
+            "death_profile": {
+                **report["death_profile"],
+                "pre_building_deaths_avg": None,
+                "trade_deaths_avg": None,
+                "objective_converting_takedowns_avg": None,
+                "early_roam_takedowns_avg": None,
+            },
+        }
+        legacy_embed = build_coach_embed(legacy_report)
+        legacy_tl_field = next(f for f in legacy_embed.fields if f.name == "⏱️ Laning & Death Timing (Timeline)")
+        self.assertNotIn("Causal Impact / Game", legacy_tl_field.value)
+
         # Verify /coach command is registered
         cmd_names = {cmd.name for cmd in bot.tree.get_commands()}
         self.assertIn("coach", cmd_names)
@@ -222,6 +245,96 @@ class TestPerformanceCoaching(unittest.TestCase):
         self.assertEqual(joao_prof["coaching"]["games_analyzed"], 2)
         self.assertIn("short_tip", joao_prof["recent_matches"][0])
         self.assertIn("coaching", payload["matches"][0]["lineup"]["Bot"])
+
+    def test_death_profile_aggregates_causal_timeline_metrics(self):
+        matches = [
+            {
+                "match_id": "NA1_TL_NEW_1",
+                "result": "WIN",
+                "duration_min": 30.0,
+                "lineup": {
+                    "Top": {
+                        "player": "João",
+                        "is_squad": True,
+                        "champion": "Ornn",
+                        "kills": 4,
+                        "deaths": 3,
+                        "assists": 10,
+                        "timeline": {
+                            "early_deaths": 1,
+                            "mid_deaths": 1,
+                            "late_deaths": 1,
+                            "pre_objective_deaths": 1,
+                            "pre_building_deaths": 2,
+                            "trade_deaths": 1,
+                            "objective_converting_takedowns": 3,
+                            "early_roam_takedowns": 2,
+                        },
+                    }
+                },
+            },
+            {
+                "match_id": "NA1_TL_NEW_2",
+                "result": "LOSS",
+                "duration_min": 28.0,
+                "lineup": {
+                    "Top": {
+                        "player": "João",
+                        "is_squad": True,
+                        "champion": "Ornn",
+                        "kills": 2,
+                        "deaths": 4,
+                        "assists": 5,
+                        "timeline": {
+                            "early_deaths": 1,
+                            "mid_deaths": 2,
+                            "late_deaths": 1,
+                            "pre_objective_deaths": 0,
+                            "pre_building_deaths": 0,
+                            "trade_deaths": 2,
+                            "objective_converting_takedowns": 1,
+                            "early_roam_takedowns": 0,
+                        },
+                    }
+                },
+            },
+            {
+                # Legacy timeline stored before the new causal keys existed
+                "match_id": "NA1_TL_LEGACY",
+                "result": "WIN",
+                "duration_min": 31.0,
+                "lineup": {
+                    "Top": {
+                        "player": "João",
+                        "is_squad": True,
+                        "champion": "Ornn",
+                        "kills": 3,
+                        "deaths": 2,
+                        "assists": 8,
+                        "timeline": {
+                            "early_deaths": 0,
+                            "mid_deaths": 1,
+                            "late_deaths": 1,
+                            "pre_objective_deaths": 0,
+                        },
+                    }
+                },
+            },
+        ]
+        report = build_player_coaching_report("João", matches)
+        dp = report["death_profile"]
+        self.assertIsNotNone(dp)
+        self.assertEqual(dp["games_with_timeline"], 3)
+        self.assertEqual(dp["pre_building_deaths_avg"], 1.0)
+        self.assertEqual(dp["trade_deaths_avg"], 1.5)
+        self.assertEqual(dp["objective_converting_takedowns_avg"], 2.0)
+        self.assertEqual(dp["early_roam_takedowns_avg"], 1.0)
+
+        legacy_only = build_player_coaching_report("João", matches[2:])["death_profile"]
+        self.assertIsNone(legacy_only["pre_building_deaths_avg"])
+        self.assertIsNone(legacy_only["trade_deaths_avg"])
+        self.assertIsNone(legacy_only["objective_converting_takedowns_avg"])
+        self.assertIsNone(legacy_only["early_roam_takedowns_avg"])
 
 
 if __name__ == "__main__":

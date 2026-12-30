@@ -2074,6 +2074,7 @@ def build_player_coaching_report(
     # 3. Timeline laning & death-timing profile
     tl_games = 0
     early_d, mid_d, late_d, pre_obj_d = 0, 0, 0, 0
+    pre_bldg_d_vals, trade_d_vals, obj_conv_td_vals, early_roam_td_vals = [], [], [], []
     gd10_vals, csd10_vals, gd15_vals, csd15_vals = [], [], [], []
     for _m, _r, p, _ev in appearances:
         tl = p.get("timeline") if isinstance(p.get("timeline"), dict) else None
@@ -2084,6 +2085,14 @@ def build_player_coaching_report(
         mid_d += int(tl.get("mid_deaths", 0))
         late_d += int(tl.get("late_deaths", 0))
         pre_obj_d += int(tl.get("pre_objective_deaths", 0))
+        if isinstance(tl.get("pre_building_deaths"), (int, float)) and not isinstance(tl.get("pre_building_deaths"), bool):
+            pre_bldg_d_vals.append(float(tl["pre_building_deaths"]))
+        if isinstance(tl.get("trade_deaths"), (int, float)) and not isinstance(tl.get("trade_deaths"), bool):
+            trade_d_vals.append(float(tl["trade_deaths"]))
+        if isinstance(tl.get("objective_converting_takedowns"), (int, float)) and not isinstance(tl.get("objective_converting_takedowns"), bool):
+            obj_conv_td_vals.append(float(tl["objective_converting_takedowns"]))
+        if isinstance(tl.get("early_roam_takedowns"), (int, float)) and not isinstance(tl.get("early_roam_takedowns"), bool):
+            early_roam_td_vals.append(float(tl["early_roam_takedowns"]))
         if isinstance(tl.get("gold_diff_10"), (int, float)):
             gd10_vals.append(float(tl["gold_diff_10"]))
         if isinstance(tl.get("cs_diff_10"), (int, float)):
@@ -2101,6 +2110,10 @@ def build_player_coaching_report(
             "mid_deaths_avg": round(mid_d / tl_games, 2),
             "late_deaths_avg": round(late_d / tl_games, 2),
             "pre_objective_deaths_avg": round(pre_obj_d / tl_games, 2),
+            "pre_building_deaths_avg": round(sum(pre_bldg_d_vals) / len(pre_bldg_d_vals), 2) if pre_bldg_d_vals else None,
+            "trade_deaths_avg": round(sum(trade_d_vals) / len(trade_d_vals), 2) if trade_d_vals else None,
+            "objective_converting_takedowns_avg": round(sum(obj_conv_td_vals) / len(obj_conv_td_vals), 2) if obj_conv_td_vals else None,
+            "early_roam_takedowns_avg": round(sum(early_roam_td_vals) / len(early_roam_td_vals), 2) if early_roam_td_vals else None,
             "avg_gold_diff_10": round(sum(gd10_vals) / len(gd10_vals), 0) if gd10_vals else None,
             "avg_cs_diff_10": round(sum(csd10_vals) / len(csd10_vals), 1) if csd10_vals else None,
             "avg_gold_diff_15": round(sum(gd15_vals) / len(gd15_vals), 0) if gd15_vals else None,
