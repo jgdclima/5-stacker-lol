@@ -40,6 +40,15 @@ Re-run `python3 setup_wizard.py` anytime to edit settings — saved secrets in `
    ```
 3. Optional NAS guide: see [DEPLOYMENT_SYNOLOGY.md](DEPLOYMENT_SYNOLOGY.md) for Synology Container Manager setup.
 
+### Option 3: 1-Click Google Cloud Deploy ($0/month Always Free)
+
+[![Open in Cloud Shell](https://gstatic.com/cloudssh/images/open-btn.svg)](https://shell.cloud.google.com/cloudshell/editor?cloudshell_git_repo=https://github.com/jgdclima/5-stacker-lol&cloudshell_tutorial=deploy/gcp/tutorial.md)
+
+Deploy 24/7 on Google Cloud's **Always Free** `e2-micro` tier (`us-central1`, `us-west1`, or `us-east1`, 30 GB persistent disk) with secrets stored in **GCP Secret Manager**:
+1. Click **Open in Cloud Shell** above to clone the repo and open the guided walkthrough ([deploy/gcp/tutorial.md](deploy/gcp/tutorial.md)).
+2. Run `./deploy/gcp/deploy.sh` — it prompts for your Discord Bot Token (and optional Riot/GitHub tokens), creates a least-privilege service account, provisions the `e2-micro` VM with Docker Compose, and keeps `data/league_stats.json` on persistent disk.
+3. Pull future updates anytime (without losing match history) via `./deploy/gcp/update.sh`.
+
 ### Privacy & Optional Anonymous Telemetry
 - Usage telemetry is **strictly opt-in (`telemetry.enabled: false` by default)**.
 - Local aggregate counts are saved to `data/usage_stats.json` (gitignored). When you explicitly opt in and set a collector URL in `setup_wizard.py`, the bot sends periodic anonymous heartbeats (command counts, error class names, feature flags, coarse roster size bucket, session/match totals — zero Discord IDs, names, Riot IDs, or IPs).

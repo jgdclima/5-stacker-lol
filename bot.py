@@ -2195,6 +2195,17 @@ def build_coach_embed(report: dict) -> discord.Embed:
             f"• **Deaths by Phase** ({dp['games_with_timeline']}G): Early `{dp['early_deaths_avg']}` • Mid `{dp['mid_deaths_avg']}` • Late `{dp['late_deaths_avg']}`",
             f"• **Pre-Objective Deaths (<60s)**: `{dp['pre_objective_deaths_avg']}` / game",
         ]
+        causal_parts = []
+        if dp.get("pre_building_deaths_avg") is not None:
+            causal_parts.append(f"Pre-Bldg `{dp['pre_building_deaths_avg']}`")
+        if dp.get("trade_deaths_avg") is not None:
+            causal_parts.append(f"Traded `{dp['trade_deaths_avg']}`")
+        if dp.get("objective_converting_takedowns_avg") is not None:
+            causal_parts.append(f"Obj-Conv TD `{dp['objective_converting_takedowns_avg']}`")
+        if dp.get("early_roam_takedowns_avg") is not None:
+            causal_parts.append(f"Early Roam TD `{dp['early_roam_takedowns_avg']}`")
+        if causal_parts:
+            tl_lines.append("• **Causal Impact / Game**: " + " • ".join(causal_parts))
         if dp.get("avg_gold_diff_15") is not None:
             gd15 = int(dp["avg_gold_diff_15"])
             csd15 = dp.get("avg_cs_diff_15")

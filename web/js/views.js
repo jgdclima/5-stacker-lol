@@ -801,6 +801,10 @@ export function openPlayerModal(data, playerName, compareName = '__SQUAD_AVG__',
             <span>Mid (14–25m): <strong style="color: var(--text-main);">${dp.mid_deaths_avg}</strong></span>
             <span>Late (25m+): <strong style="color: var(--loss-red);">${dp.late_deaths_avg}</strong></span>
             <span>Pre-Obj (&lt;60s): <strong style="color: var(--gold-bright);">${dp.pre_objective_deaths_avg}</strong></span>
+            ${dp.pre_building_deaths_avg != null ? `<span>Pre-Bldg (&lt;45s): <strong style="color: var(--gold-bright);">${dp.pre_building_deaths_avg}</strong></span>` : ''}
+            ${dp.trade_deaths_avg != null ? `<span>Traded Deaths: <strong style="color: var(--text-main);">${dp.trade_deaths_avg}</strong></span>` : ''}
+            ${dp.objective_converting_takedowns_avg != null ? `<span>Obj-Conv TD: <strong style="color: var(--win-green);">${dp.objective_converting_takedowns_avg}</strong></span>` : ''}
+            ${dp.early_roam_takedowns_avg != null ? `<span>Early Roam TD: <strong style="color: var(--cyan-bright);">${dp.early_roam_takedowns_avg}</strong></span>` : ''}
             ${dp.avg_gold_diff_15 != null ? `<span>@15m Diff: <strong style="color: ${dp.avg_gold_diff_15 >= 0 ? 'var(--win-green)' : 'var(--loss-red)'};">${dp.avg_gold_diff_15 >= 0 ? '+' : ''}${dp.avg_gold_diff_15}g${dp.avg_cs_diff_15 != null ? ` (${dp.avg_cs_diff_15 >= 0 ? '+' : ''}${dp.avg_cs_diff_15} CS)` : ''}</strong></span>` : ''}
           </div>
         </div>
